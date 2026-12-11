@@ -1,0 +1,102 @@
+<script>
+  // Drives the plumhq.com navbar without Webflow's runtime (webflow.js and
+  // IX2 are not bundled): the mobile panel and its accordion, the bar's
+  // scrolled state, and the measured bar height that the report's contents
+  // rail and anchor offsets use. The class contract is styled in
+  // plum-chrome/chrome.css; the report fit in plum-chrome/soeb-fit.css.
+  (function () {
+    var root = document.querySelector('.navbar.w-nav');
+    if (!root) return;
+    var bar = root.querySelector('.nav') || root;
+    var button = root.querySelector('.nav-hamburger');
+    var menu = root.querySelector('.nav-menu');
+    var html = document.documentElement;
+    var DESKTOP = 992; // the chrome's own breakpoint (hover dropdowns above it)
+
+    // Mobile panel.
+    function setOpen(open) {
+      root.classList.toggle('nav--menu-open', open);
+      if (button) button.setAttribute('aria-expanded', open ? 'true' : 'false');
+      html.style.overflow = open ? 'hidden' : '';
+    }
+    if (button && menu) {
+      menu.id = menu.id || 'plum-nav-menu';
+      button.setAttribute('role', 'button');
+      button.setAttribute('tabindex', '0');
+      button.setAttribute('aria-label', 'Menu');
+      button.setAttribute('aria-controls', menu.id);
+      button.setAttribute('aria-expanded', 'false');
+      button.addEventListener('click', function () { setOpen(!root.classList.contains('nav--menu-open')); });
+      button.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); button.click(); }
+      });
+      menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+      addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && root.classList.contains('nav--menu-open')) { setOpen(false); button.focus(); }
+      });
+    }
+
+    // Mobile accordion. Above the breakpoint the dropdowns open on hover and
+    // focus (CSS); below it there is no hover, so a tap toggles the item.
+    var items = [].slice.call(root.querySelectorAll('.nav-item'));
+    function closeItems() {
+      items.forEach(function (o) {
+        o.classList.remove('nav-item--open');
+        var l = o.querySelector('.nav-item-link');
+        if (l) l.setAttribute('aria-expanded', 'false');
+      });
+    }
+    items.forEach(function (item) {
+      var link = item.querySelector('.nav-item-link');
+      if (!link || !item.querySelector('.nav-item-dropdown')) return;
+      link.setAttribute('role', 'button');
+      link.setAttribute('tabindex', '0');
+      link.setAttribute('aria-expanded', 'false');
+      function toggle(e) {
+        if (innerWidth >= DESKTOP) return;
+        e.preventDefault();
+        var open = !item.classList.contains('nav-item--open');
+        closeItems();
+        if (open) { item.classList.add('nav-item--open'); link.setAttribute('aria-expanded', 'true'); }
+      }
+      link.addEventListener('click', toggle);
+      link.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') toggle(e); });
+    });
+
+    // Transparent over the cover; solid once the report rolls up under the
+    // bar. The cover is sticky, so measure <main>, which scrolls.
+    var main = document.querySelector('main');
+    function onScroll() {
+      var past = main ? main.getBoundingClientRect().top <= bar.offsetHeight : scrollY > 24;
+      root.classList.toggle('nav--scrolled', past);
+    }
+    // Publish the bar's real height for the contents rail and scroll-padding.
+    function measure() {
+      var h = Math.round((root.querySelector('.nav-container-3') || bar).getBoundingClientRect().height);
+      if (h > 0) html.style.setProperty('--chrome-nav-h', h + 'px');
+    }
+    var queued = false;
+    addEventListener('scroll', function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function () { queued = false; onScroll(); });
+    }, { passive: true });
+    addEventListener('resize', function () {
+      if (innerWidth >= DESKTOP) { closeItems(); if (root.classList.contains('nav--menu-open')) setOpen(false); }
+      measure();
+      onScroll();
+    }, { passive: true });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+    measure();
+    onScroll();
+
+    // The pinned contents rail steps aside for the site footer, as the report
+    // already has it do for the cover (see soeb-fit.css).
+    var footer = document.querySelector('.footer-section');
+    if (footer && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        document.body.classList.toggle('at-footer', entries[0].isIntersecting);
+      }).observe(footer);
+    }
+  })();
+</script>

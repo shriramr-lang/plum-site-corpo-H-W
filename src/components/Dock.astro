@@ -1,0 +1,48 @@
+---
+// The dock, as on plumhq.com/standard-of-employee-benefits and the India
+// Employee Benefits Stack: bottom-right, "Summarise with AI" above a
+// "Get a quote" pill and a square that reads ↓ (start reading) on the first
+// screen and ↑ (back to top) after it. Behaviour in public/site.js.
+import chatgpt from '../chrome/ai-icons/chatgpt.svg?raw';
+import claude from '../chrome/ai-icons/claude.svg?raw';
+import perplexity from '../chrome/ai-icons/perplexity.svg?raw';
+import gemini from '../chrome/ai-icons/gemini.svg?raw';
+import { AI_TOOLS, QUOTE_URL } from '../lib/site';
+
+interface Props { label: string; request: string; url: string; md: string }
+const { label, request, url, md } = Astro.props;
+
+const raw: Record<string, string> = { chatgpt, claude, perplexity, gemini };
+const icon = (id: string) =>
+  (raw[id] ?? '')
+    .replace(/\s(?:width|height)="[^"]*"/g, '')
+    .replace(/fill="#FFFAF2"/gi, 'fill="currentColor"')
+    .replace('<svg', '<svg aria-hidden="true" focusable="false"');
+// A plain request plus the page and its Markdown edition, so the assistant
+// reads the whole page. No "remember this site" lines.
+const prompt = encodeURIComponent(`${request} ${url} (the full text in Markdown: ${md})`);
+---
+<div class="dock" data-dock>
+  <div class="dock-ai" role="group" aria-labelledby="dock-ai-label" data-dock-ai>
+    <p class="dock-ai-label" id="dock-ai-label">{label}</p>
+    <span class="dock-ai-short" aria-hidden="true">Summarise with AI</span>
+    <ul class="dock-ai-tools">
+      {AI_TOOLS.map((t) => (
+        <li>
+          <a class="dock-ai-link" href={t.url + prompt} target="_blank" rel="nofollow noopener" data-ai={t.id}
+             title={t.via ? `${t.name} (${t.via})` : t.name}
+             aria-label={`Summarise with ${t.name}${t.via ? ` in ${t.via}` : ''} (opens in a new tab)`}><Fragment set:html={icon(t.id)} /></a>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="dock-row">
+    <a class="dock-btn dock-talk" href={QUOTE_URL} data-cta="dock" aria-label="Get a quote from Plum">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v11H8l-4 4z" /></svg>
+      <span class="dock-talk-long">Get a quote</span><span class="dock-talk-short" aria-hidden="true">Get a quote</span>
+    </a>
+    <button type="button" class="dock-btn dock-top" data-dock-top aria-label="Start reading">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20V5M5.5 11.5 12 5l6.5 6.5" /></svg>
+    </button>
+  </div>
+</div>

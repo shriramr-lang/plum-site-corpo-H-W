@@ -1,0 +1,14 @@
+---
+// The sticky section strip under the hero, as on the India Employee Benefits
+// Stack: every part of the page in one horizontal line, the current one
+// underlined. Plain in-page links, so it works without JS; site.js adds the scrollspy.
+interface Props { items: { id: string; label: string }[] }
+const { items } = Astro.props;
+---
+<nav class="section-nav" aria-label="On this page">
+  <div class="section-nav-wrap">
+    <ul class="section-nav-list">
+      {items.map((it) => <li><a href={`#${it.id}`}>{it.label}</a></li>)}
+    </ul>
+  </div>
+</nav>

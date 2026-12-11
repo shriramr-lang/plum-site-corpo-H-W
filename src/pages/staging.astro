@@ -1,0 +1,47 @@
+---
+// Review mode only: every page and its status, as in the artifact's staging
+// table (Part, ID, page, level, status, phase). 404 once published.
+import Page from '../layouts/Page.astro';
+import GuideTabs from '../components/GuideTabs.astro';
+import { pages, home } from '../lib/content';
+import { href, REVIEW, PUBLISHED, MODIFIED } from '../lib/site';
+
+if (!REVIEW) return new Response(null, { status: 404, headers: { 'Cache-Control': 'no-store' } });
+const rows = [
+  { part: home.staging.part ?? 'Shared', id: home.staging.id ?? 'UMB-00', title: home.title, url: href(''), level: home.staging.level ?? 'Main guide', status: 'full', label: home.staging.statusLabel ?? 'Full draft', phase: home.staging.phase ?? 'Phase 1' },
+  ...home.parts.map((p) => ({ part: p.part, id: p.id, title: p.title, url: `${href('')}#${p.hash}`, level: p.level, status: 'section', label: p.statusLabel, phase: p.phase })),
+  ...pages.map((p) => ({ part: p.part, id: p.id, title: p.h1Text, url: href(p.path), level: p.level, status: p.status, label: p.statusLabel, phase: p.phase })),
+].sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
+const full = pages.filter((p) => p.status === 'full').length + 1;
+const outlines = pages.length - full + 1;
+---
+<Page title="Staging: every page and its status" description="Every page of the Corporate Health and Wellness in India draft, with its part, level, status and phase. For internal review."
+  path="staging" og={{ image: 'og/guide.jpg', alt: 'Corporate Health and Wellness in India' }} sections={[]} noindex
+  status="Review index" datePublished={PUBLISHED} dateModified={MODIFIED} bodyClass="is-page is-staging"
+  ai={{ label: 'Summarise this guide with AI', request: 'Summarise this guide to corporate health and wellness in India for an HR team:' }}>
+  <header slot="hero" class="ibs-hero ibs-hero--page">
+    <div class="ibs-hero-wrap">
+      <GuideTabs current="" />
+      <div class="ibs-hero-copy">
+        <div class="ibs-hero-title"><p class="hero-k">Internal review</p><h1>Staging: every page and its status</h1></div>
+        <div class="ibs-hero-side"><p class="ibs-lede">{pages.length + 1} pages built: {full} full drafts and hubs, {outlines} outline pages, plus {home.parts.length} Parts that live inside the main guide. Nothing here is on plumhq.com.</p></div>
+      </div>
+    </div>
+  </header>
+  <div class="tablewrap" tabindex="0">
+    <table class="stack staging-table">
+      <thead><tr><th>Part</th><th>ID</th><th>Page</th><th>Level</th><th>Status</th><th>Phase</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td data-l="Part">{r.part}</td><td data-l="ID">{r.id}</td>
+            <td data-l="Page"><a href={r.url}>{r.title}</a></td>
+            <td data-l="Level">{r.level}</td>
+            <td data-l="Status"><span class:list={['tag', `tag--${r.status}`]}>{r.label}</span></td>
+            <td data-l="Phase">{r.phase}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Page>

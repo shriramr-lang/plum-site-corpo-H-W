@@ -1,0 +1,248 @@
+{
+ "title": "Corporate Health and Wellness in India: the complete guide",
+ "ownDescription": "Everything HR needs on employee healthcare in India: the labour codes, group insurance, check-ups, TeleHealth, mental health and preventive care.",
+ "h1": "Corporate <em>Health and Wellness</em> in India",
+ "h1Text": "Corporate Health and Wellness in India",
+ "lede": "The complete guide for Indian HR teams: what the law asks of you, what to offer, what it costs, and how to get people to use it.",
+ "meta": "By <span class=\"todo\">Name, role</span>, Plum · Medically reviewed by <span class=\"todo\">doctor reviewer</span> · Updated 11 December 2026 · 45-minute read · Built on Plum data from 15,312 health plans and 5.2 lakh claims (<a href=\"https://www.plumhq.com/standard-of-employee-benefits\">The Standard of Employee Benefits 2026–27</a>)",
+ "stats": [
+  {
+   "value": "11.4% · 35.5%",
+   "label": "of Indian adults have diabetes and hypertension",
+   "source": "<a href=\"https://www.downtoearth.org.in/news/health/india-s-diabetes-epidemic-just-got-more-grim-lancet-report-reveals-why-89946\">ICMR-INDIAB, 2023</a>"
+  },
+  {
+   "value": "70–92%",
+   "label": "of people with mental disorders in India do not get proper treatment",
+   "source": "<a href=\"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188003\">National Mental Health Survey, via PIB</a>"
+  },
+  {
+   "value": "71%",
+   "label": "of employees screened at Plum health camps were at moderate risk of chronic disease",
+   "source": "<span class=\"verify\">Verify</span> <a href=\"https://www.plumhq.com/employee-health-report-2025\">Plum Employee Health Report 2025</a>"
+  }
+ ],
+ "figcaption": "Insurance pays for hospital stays. The layers above it are the care employees use every week.",
+ "cards": [
+  {
+   "color": "#ffbf21",
+   "path": "health-check-ups",
+   "title": "Annual health check-ups",
+   "text": "Who needs one, what to test at each age, and how to get people to book.",
+   "small": "14-minute guide"
+  },
+  {
+   "color": "#429cd8",
+   "path": "telehealth",
+   "title": "TeleHealth",
+   "text": "Doctor access for employees and families, compared with OPD cover and clinic visits.",
+   "small": "13-minute guide"
+  },
+  {
+   "color": "#ff4052",
+   "path": "mental-health",
+   "title": "Mental health at work",
+   "text": "EAPs, therapy platforms, manager training and how to tell if support is used.",
+   "small": "13-minute guide"
+  },
+  {
+   "color": "#92bd33",
+   "path": "preventive-care",
+   "title": "Preventive care",
+   "text": "Diabetes, heart health and lifestyle risks, caught early and followed up.",
+   "small": "12-minute guide"
+  }
+ ],
+ "toc": [
+  {
+   "id": "key-facts",
+   "label": "Key facts",
+   "part": null,
+   "name": "Key facts"
+  },
+  {
+   "id": "the-law",
+   "label": "Part 1: The law: what employers must provide",
+   "part": 1,
+   "name": "The law: what employers must provide"
+  },
+  {
+   "id": "group-health-insurance",
+   "label": "Part 2: Group health insurance",
+   "part": 2,
+   "name": "Group health insurance"
+  },
+  {
+   "id": "check-ups",
+   "label": "Part 3: Annual health check-ups",
+   "part": 3,
+   "name": "Annual health check-ups"
+  },
+  {
+   "id": "telehealth",
+   "label": "Part 4: TeleHealth and doctor consultations",
+   "part": 4,
+   "name": "TeleHealth and doctor consultations"
+  },
+  {
+   "id": "mental-health",
+   "label": "Part 5: Mental health at work",
+   "part": 5,
+   "name": "Mental health at work"
+  },
+  {
+   "id": "preventive-care",
+   "label": "Part 6: Preventive care and chronic health",
+   "part": 6,
+   "name": "Preventive care and chronic health"
+  },
+  {
+   "id": "womens-health",
+   "label": "Part 7: Women's health at work",
+   "part": 7,
+   "name": "Women's health at work"
+  },
+  {
+   "id": "programmes",
+   "label": "Part 8: Building a wellness programme",
+   "part": 8,
+   "name": "Building a wellness programme"
+  },
+  {
+   "id": "benefits",
+   "label": "Part 9: Employee health benefits by company size",
+   "part": 9,
+   "name": "Employee health benefits by company size"
+  },
+  {
+   "id": "costs",
+   "label": "Part 10: Costs, claims and ROI",
+   "part": 10,
+   "name": "Costs, claims and ROI"
+  },
+  {
+   "id": "by-company-type",
+   "label": "Part 11: Healthcare by company type",
+   "part": 11,
+   "name": "Healthcare by company type"
+  },
+  {
+   "id": "benchmarks",
+   "label": "Part 12: Benchmarks and research",
+   "part": 12,
+   "name": "Benchmarks and research"
+  },
+  {
+   "id": "quick-answers",
+   "label": "Quick answers",
+   "part": null,
+   "name": "Quick answers"
+  },
+  {
+   "id": "sources",
+   "label": "Sources",
+   "part": null,
+   "name": "Sources"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is corporate wellness?",
+   "a": "The health support an employer gives beyond salary: insurance, check-ups, doctor access, mental health and preventive care, and the policies that make people use them. See Part 8."
+  },
+  {
+   "q": "Is an annual health check-up mandatory for employees in India?",
+   "a": "For workers above 40, the labour codes provide for a free annual check-up. The central rules apply it to dock work, mines and construction; state rules decide for other workplaces. See Part 1."
+  },
+  {
+   "q": "Is group health insurance mandatory?",
+   "a": "Not for most private employers; employees earning up to ₹21,000 a month are covered through ESIC. See Part 1."
+  },
+  {
+   "q": "What does group health insurance usually leave out?",
+   "a": "Day-to-day outpatient care such as doctor visits, tests and medicines, unless OPD cover is added. See Part 2."
+  },
+  {
+   "q": "Is teleconsultation legal in India?",
+   "a": "Yes. Registered medical practitioners can consult and prescribe remotely under the Telemedicine Practice Guidelines of March 2020. See Part 4."
+  },
+  {
+   "q": "What is an EAP?",
+   "a": "An employee assistance programme: a counselling service the employer pays for, usually a helpline plus a few short-term sessions. See Part 5."
+  },
+  {
+   "q": "How long is maternity leave in India?",
+   "a": "Up to 26 weeks' paid leave, of which up to 8 weeks can come before delivery; 12 weeks for adopting and commissioning mothers. See Part 7."
+  },
+  {
+   "q": "Can HR see employees' health data?",
+   "a": "HR should see only what it needs, such as how many people use a service. With Plum, HR sees usage, never consultation or therapy notes. See Part 1."
+  },
+  {
+   "q": "How much GST applies to group health insurance?",
+   "a": "18%. Individual health policies have been exempt since 22 September 2025. See Part 2."
+  },
+  {
+   "q": "What should a small company offer first?",
+   "a": "Group health insurance for employees and families, then TeleHealth and mental health support. See Part 9."
+  }
+ ],
+ "words": 2468,
+ "minutes": 45,
+ "description": "Everything HR needs on employee healthcare in India: the labour codes, group insurance, check-ups, TeleHealth, mental health and preventive care.",
+ "parts": [
+  {
+   "part": "Part 8",
+   "id": "PRG-00",
+   "title": "How to build a corporate wellness program in India",
+   "level": "Part of the main guide (no separate page)",
+   "statusLabel": "Section of the main guide",
+   "phase": "Phase 1",
+   "hash": "programmes"
+  },
+  {
+   "part": "Part 9",
+   "id": "BEN-00",
+   "title": "Employee health benefits in India: what to offer, and how",
+   "level": "Part of the main guide (no separate page)",
+   "statusLabel": "Section of the main guide",
+   "phase": "Phase 1",
+   "hash": "benefits"
+  },
+  {
+   "part": "Part 2",
+   "id": "INS-00",
+   "title": "Group health insurance in India: the complete guide for employers",
+   "level": "Part of the main guide (no separate page)",
+   "statusLabel": "Section of the main guide",
+   "phase": "Phase 1",
+   "hash": "group-health-insurance"
+  },
+  {
+   "part": "Part 7",
+   "id": "WOM-00",
+   "title": "Women's health at work",
+   "level": "Part of the main guide (no separate page)",
+   "statusLabel": "Section of the main guide",
+   "phase": "Phase 1",
+   "hash": "womens-health"
+  },
+  {
+   "part": "Part 11",
+   "id": "SEG-00",
+   "title": "Employee healthcare by company type",
+   "level": "Part of the main guide (no separate page)",
+   "statusLabel": "Section of the main guide",
+   "phase": "Phase 1",
+   "hash": "by-company-type"
+  }
+ ],
+ "staging": {
+  "part": "Shared",
+  "id": "UMB-00",
+  "title": "Corporate Health and Wellness in India: the complete guide",
+  "level": "Main guide",
+  "statusLabel": "Full draft",
+  "phase": "Phase 1"
+ }
+}

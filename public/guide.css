@@ -1,0 +1,437 @@
+/* ─────────────────────────────────────────────────────────────────────────
+   CORPORATE HEALTH AND WELLNESS IN INDIA — base styles
+   ─────────────────────────────────────────────────────────────────────────
+   Fonts, tokens, type and the shared components (section labels, callouts,
+   tables, the accordion, the colophon), taken from the India Employee
+   Benefits Stack (plumhq.com/india-benefits-stack) so the two guides read as
+   one family. The layout around the guide and the components particular to
+   this guide are in site.css.
+   ───────────────────────────────────────────────────────────────────────── */
+
+/* FONTS
+
+   Display serif: GT Alpina (Grilli Type), self-hosted from the licensed
+   webfont builds. Only Light (300) and Light Italic (300) were supplied as
+   woff2/woff, so those are the only two faces served. Regular (400) and Bold
+   (700) arrived as desktop ttf/otf only and are deliberately NOT used: the
+   desktop licence does not cover webfont delivery. The display rules use 300
+   as a result — see the note in the README about restoring 400.
+
+   Body sans: Figtree (SIL OFL 1.1), standing in for Passenger Sans, which is
+   commercial and has no webfont licence confirmed. Variable, so one file per
+   subset covers 400-700.
+
+   latin-ext is required for Figtree because the page uses the rupee sign
+   (U+20B9) throughout. GT Alpina ships a full 1281-glyph charset unsubsetted.
+   Nothing is loaded from a third-party host.
+   ──────────────────────────────────────────────────────────────────────── */
+
+@font-face {
+  font-family: 'GT Alpina';
+  /* supplied as woff only; woff2 would save ~19KB if the foundry has it */
+  src: url('fonts/GT-Alpina-Standard-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'GT Alpina';
+  src: url('fonts/GT-Alpina-Standard-Light.woff2') format('woff2'),
+       url('fonts/GT-Alpina-Standard-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'GT Alpina';
+  src: url('fonts/GT-Alpina-Standard-Light-Italic.woff2') format('woff2'),
+       url('fonts/GT-Alpina-Standard-Light-Italic.woff') format('woff');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+/* Passenger Sans — brand sans, licensed woff2 builds (300/400/500/600), the
+   same faces the plumhq.com chrome (plum-chrome/chrome.css) expects. The
+   Bold/Black woff files stay for the 700 rules the guide uses. */
+@font-face { font-family: 'Passenger Sans'; src: url('fonts/PassengerSans-Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Passenger Sans'; src: url('fonts/PassengerSans-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Passenger Sans'; src: url('fonts/PassengerSans-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Passenger Sans'; src: url('fonts/PassengerSans-Semibold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Passenger Sans'; src: url('fonts/PassengerSans-Black.woff') format('woff'); font-weight: 700; font-style: normal; font-display: swap; }
+/* IBM Plex Mono (SIL OFL 1.1), self-hosted: the arrivals board and eyebrows. */
+@font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('fonts/IBMPlexMono-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+/* Rupee sign. No Passenger Sans file supplied - web or desktop, any weight -
+   contains U+20B9, and the page uses it 103 times. Rather than let all of
+   them fall back to whatever system font the visitor happens to have, this
+   face pins U+20B9 to Figtree. It is listed FIRST in --font-sans: a face is
+   only eligible for codepoints inside its unicode-range, so every other
+   character falls straight through to Passenger Sans. Figtree is variable, so
+   the rupee sign tracks the surrounding weight instead of being stuck at one.
+
+   If a Passenger Sans build with U+20B9 ever arrives, delete this block and
+   drop 'Plum Rupee' from the token below. */
+@font-face {
+  font-family: 'Plum Rupee';
+  src: url('fonts/Figtree-Variable-latin-ext.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+20B9;
+}
+
+/* Figtree also stays as the fallback behind Passenger Sans. */
+@font-face {
+  font-family: 'Figtree';
+  src: url('fonts/Figtree-Variable-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ── TOKENS ─────────────────────────────────────────────────────────── */
+:root {
+  /* Surfaces.
+     --cream-deep was #F5EEE0, 10.5% darker than the page cream. Across its 15
+     uses — every table's zebra striping and first column, plus card hovers —
+     that much separation read as beige panels rather than a quiet tint, and
+     flattened the whole page. Now 5.3% down: still a clearly trackable stripe,
+     roughly half the weight. --cream-warm (#EDE3D0, one use, .stat-box) was
+     duller still and moved by the same proportion. Text contrast improves
+     slightly on both — ink goes 14.24:1 to 15.02:1 on the striping. */
+  --cream:          #FFFAF2;
+  --cream-deep:     #FAF4EA;   /* table striping, first columns, card hovers */
+  --cream-warm:     #F6EFE2;   /* .stat-box only */
+
+  /* Brand red */
+  --plum-red:       #FF4052;
+  --plum-red-deep:  #D9283A;
+  --plum-red-press: #B8202F;
+
+  /* Severity scale */
+  --sev-blush:      #FFE7EA;
+  --sev-pink:       #FFD9DC;
+  --sev-coral:      #FF9FA8;
+
+  /* Foreground */
+  --fg-1:           #3A0E2B;
+  --fg-2:           #6B3A58;
+  --fg-muted:       #9B7A8A;
+  --fg-on-red:      #FFFAF2;
+
+  /* Rules */
+  --line-lav:       #C7B1C0;
+  --line-lav-2:     #DDD0D8;
+
+  /* Legacy aliases used throughout content (map to system) */
+  --ink:            var(--fg-1);
+  --ink-mid:        var(--fg-2);
+  --ink-muted:      var(--fg-muted);
+  --surface:        var(--cream);
+  --white:          #FFFAF2;
+  --rule:           var(--line-lav-2);
+
+  /* Accent colours — mapped to severity scale for data components */
+  --accent-teal:         #0F6E56;
+  --accent-teal-light:   #E6F5EF;
+  --accent-teal-mid:     #1D9E75;
+  --accent-coral:        var(--plum-red);
+  --accent-coral-light:  var(--sev-blush);
+  --accent-blue:         #185FA5;
+  --accent-blue-light:   #E6F1FB;
+  --accent-amber:        #BA7517;
+  --accent-amber-light:  #FAEEDA;
+  --accent-purple:       #534AB7;
+  --accent-purple-light: #EEEDFE;
+  --mandatory-border:    var(--plum-red);
+  --recommended-bg:      #E6F5EF;
+
+  /* Typography */
+  --font-display:   'GT Alpina', Georgia, serif;
+  --font-sans:      'Plum Rupee', 'Passenger Sans', 'Figtree', system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-cta:     0 4px 24px rgba(58,14,43,.10);
+  --shadow-hover:   0 8px 32px rgba(58,14,43,.13);
+
+  /* Radius */
+  --r-card:         7px;
+}
+
+/* ── RESET ──────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  font-size: 17.5px;
+  line-height: 1.75;
+  color: var(--fg-1);
+  background: var(--cream);
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* ── ARROW-TIPPED RULE ───────────────────────────────────────────────── */
+.rule-section {
+  display: flex;
+  align-items: center;
+  margin: 64px 0 0;
+  user-select: none;
+}
+.rule-line { flex: 1; height: 1px; background: var(--plum-red); }
+.rule-arr-l { width:0; height:0; border-top:4px solid transparent; border-bottom:4px solid transparent; border-right:6px solid var(--plum-red); }
+.rule-arr-r { width:0; height:0; border-top:4px solid transparent; border-bottom:4px solid transparent; border-left:6px solid var(--plum-red); }
+
+/* ── LAYOUT ──────────────────────────────────────────────────────────── */
+.page-body {
+  min-width: 0;
+  padding: 48px 0 80px;
+}
+
+/* Text runs the full content column, end to end with the tables, cards
+   and callouts around it (the column is already capped by --col). */
+
+
+/* ── SECTION HEADER ──────────────────────────────────────────────────── */
+section { margin-bottom: 0; }
+
+.section-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--plum-red);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-label span { display: none; } /* remove old teal line */
+
+section { padding-top: 48px; }
+
+h2 {
+  text-wrap: balance;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3.2vw, 36px);
+  font-weight: 400;
+  letter-spacing: -.04em;
+  line-height: 1.15;
+  color: var(--fg-1);
+  margin-bottom: 10px;
+}
+
+.section-intro {
+  text-wrap: pretty;
+  font-family: var(--font-sans);
+  font-size: 17.5px;
+  line-height: 1.78;
+  color: var(--fg-2);
+  margin-bottom: 28px;
+}
+
+
+/* ── CALLOUTS ────────────────────────────────────────────────────────── */
+.callout {
+  border-radius: var(--r-card);
+  padding: 16px 20px;
+  margin: 20px 0;
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.7;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.callout-icon { font-size: 15px; flex-shrink: 0; margin-top: 2px; }
+.callout strong { font-weight: 600; }
+
+.callout-teal  { background: var(--accent-teal-light); border-left: 2px solid var(--accent-teal); color: #084F3C; }
+.callout-amber { background: var(--accent-amber-light); border-left: 2px solid var(--accent-amber); color: #633806; }
+.callout-coral { background: var(--sev-blush); border-left: 2px solid var(--plum-red); color: #8B1C26; }
+.callout-blue  { background: var(--accent-blue-light); border-left: 2px solid var(--accent-blue); color: #0D3A6A; }
+
+
+/* ── TABLES ──────────────────────────────────────────────────────────── */
+/* shared table base */
+.statutory-table,
+.data-table,
+.bench-table,
+.city-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  background: var(--cream);
+  border: 1px solid var(--line-lav);
+  border-radius: var(--r-card);
+  overflow: hidden;
+}
+
+/* dark aubergine headers */
+.statutory-table thead th,
+.city-table thead th {
+  background: var(--fg-1);
+  color: rgba(255,250,242,.72);
+  padding: 10px 13px;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.statutory-table td,
+.city-table td {
+  padding: 12px 14px;
+  border-bottom: 0.5px solid var(--line-lav-2);
+  color: var(--fg-1);
+  vertical-align: top;
+  line-height: 1.6;
+  font-size: 14.5px;
+}
+.statutory-table tr:last-child td,
+.city-table tr:last-child td { border-bottom: none; }
+.statutory-table tr:nth-child(even) td { background: var(--cream-deep); }
+/* Row labels (th scope=row) get the same cell treatment as td: padding,
+   border, striping, top alignment. Without it the first column sat flush
+   against the table edge and out of line with its row. */
+.statutory-table tbody th,
+.city-table tbody th {
+  padding: 12px 14px;
+  border-bottom: 0.5px solid var(--line-lav-2);
+  color: var(--fg-1);
+  vertical-align: top;
+  line-height: 1.5;
+  font-size: 14.5px;
+  text-align: left;
+}
+.statutory-table tr:last-child th,
+.city-table tr:last-child th { border-bottom: none; }
+.statutory-table tr:nth-child(even) th,
+.city-table tr:nth-child(even) th { background: var(--cream-deep); }
+.city-table tr:nth-child(even) td { background: var(--cream-deep); }
+
+.dot-mandatory   { color: var(--plum-red); font-weight: 600; }
+.dot-recommended { color: var(--accent-teal); font-weight: 600; }
+
+/* ── DEEP-DIVE ACCORDION SECTIONS ───────────────────────────────────── */
+
+/* Section accordion — distinct from the existing broker questions accordion */
+.deep-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid var(--line-lav);
+  border-radius: var(--r-card);
+  overflow: hidden;
+  margin-top: 28px;
+}
+.deep-accordion details {
+  border-bottom: 1px solid var(--line-lav);
+  background: var(--cream);
+}
+.deep-accordion details:last-child { border-bottom: none; }
+.deep-accordion details[open] { background: var(--cream-deep); }
+
+.deep-accordion summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  gap: 16px;
+  transition: color .15s;
+}
+.deep-accordion summary::-webkit-details-marker { display: none; }
+.deep-accordion summary:hover { color: var(--plum-red); }
+
+.acc-summary-inner { flex: 1; }
+.acc-summary-label {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--plum-red);
+  margin-bottom: 4px;
+}
+.acc-summary-title {
+  font-family: var(--font-display);
+  font-size: clamp(17px, 2.2vw, 22px);
+  font-weight: 400;
+  letter-spacing: -.02em;
+  color: var(--fg-1);
+  line-height: 1.25;
+}
+/* Card and accordion titles are real headings (h3/h4) for the outline; keep their look. */
+h3.acc-summary-title, h4.acc-summary-title, h3.bd-title { margin: 0; }
+h4.policy-name, h4.allowance-name { margin-top: 0; }
+.acc-summary-sub {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  color: var(--fg-muted);
+  margin-top: 3px;
+  line-height: 1.4;
+}
+.deep-acc-indicator {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border: 1px solid var(--plum-red);
+  color: var(--plum-red);
+  font-size: 18px;
+  font-weight: 300;
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .2s ease-out, background .15s;
+  border-radius: 0;
+  line-height: 1;
+}
+/* Child combinators, not descendants: Part 2's "How to buy a group health
+   policy" panel contains its own accordion, and as a descendant selector this
+   rule matched every indicator inside an open panel — so all four nested
+   summaries rendered the rotated "close" glyph while still closed. Each
+   indicator must answer to its own <details> only. */
+.deep-accordion details[open] > summary > .deep-acc-indicator {
+  transform: rotate(45deg);
+  background: var(--plum-red);
+  color: var(--fg-on-red);
+}
+
+.deep-acc-body {
+  padding: 24px 24px 28px;
+  border-top: 0.5px solid var(--line-lav);
+}
+
+/* Body prose inside deep accordion */
+.deep-acc-body p {
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  color: var(--fg-2);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+.deep-acc-body p:last-child { margin-bottom: 0; }
+.deep-acc-body p strong { color: var(--fg-1); font-weight: 600; }
+
+/* ── COLOPHON ────────────────────────────────────────────────────────────
+   The guide's own footer was replaced by the site footer lifted from
+   plumhq.com, which carries no room for the sources list or the regulatory
+   disclaimer. Both are substantive, so they moved here, at the end of the
+   article where they still read as part of the document. */
+.guide-colophon {
+  margin-top: 72px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line-lav);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--fg-muted);
+}
+.guide-colophon p { margin-bottom: 8px; }
+.guide-colophon strong { color: var(--fg-2); font-weight: 600; }
+.guide-colophon-sources { font-size: 12px; line-height: 1.65; }
+

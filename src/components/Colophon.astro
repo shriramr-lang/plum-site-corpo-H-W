@@ -1,0 +1,15 @@
+---
+// The artifact's own footer, kept at the end of the guide: the plumhq.com
+// footer below it carries the IRDAI registration line, but not this guide's
+// disclaimer or its links.
+import { href, LAW_DATE } from '../lib/site';
+---
+<footer class="guide-colophon">
+  <p><strong>Corporate Health and Wellness in India.</strong> A Plum guide for HR teams. General information, not legal, tax or medical advice. Laws stated as of {LAW_DATE}.</p>
+  <p class="colophon-links">
+    <a href={href('')}>The main guide</a> ·
+    <a href={href('research')}>Research and reports</a> ·
+    <a href={href('experts/medical-review-policy')}>Medical review policy</a> ·
+    <a href="https://www.plumhq.com/india-benefits-stack">The India Employee Benefits Stack</a>
+  </p>
+</footer>

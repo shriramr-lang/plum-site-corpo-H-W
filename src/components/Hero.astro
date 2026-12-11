@@ -1,0 +1,36 @@
+---
+// Coral hero for every page but the main guide: breadcrumbs, the title, the
+// meta line (author, reviewer, date, reading time), search, and the guide's
+// sections as tabs on its lower edge. Sits outside <main> so the plumhq.com
+// navbar stays transparent over it and turns solid when the page reaches it.
+import type { Page } from '../lib/content';
+import { crumbLabel, render, sectionOf } from '../lib/content';
+import { href } from '../lib/site';
+import Search from './Search.astro';
+import GuideTabs from './GuideTabs.astro';
+interface Props { page: Page }
+const { page } = Astro.props;
+const kicker = page.status === 'outline' ? `Outline · ${page.phase || 'planned'}` : page.level && !/^Part of/.test(page.level) ? page.level : '';
+---
+<header class="ibs-hero ibs-hero--page">
+  <div class="ibs-hero-wrap">
+    <GuideTabs current={sectionOf(page)} />
+    <div class="ibs-hero-copy">
+      <nav class="ibs-crumbs" aria-label="Breadcrumb">
+        <ol>
+          {page.crumbs.map((c) => <li><a href={href(c.path) + c.hash}>{crumbLabel(c)}</a></li>)}
+          <li><span aria-current="page">{page.h1Text.length > 48 ? 'This page' : page.h1Text}</span></li>
+        </ol>
+      </nav>
+      <div class="ibs-hero-title">
+        {kicker && <p class="hero-k">{kicker}</p>}
+        <h1 set:html={page.h1} />
+      </div>
+      <div class="ibs-hero-side">
+        {page.lede && <p class="ibs-lede" set:html={render(page.lede)} />}
+        {page.meta && <p class="hero-meta" set:html={render(page.meta)} />}
+        <Search />
+      </div>
+    </div>
+  </div>
+</header>

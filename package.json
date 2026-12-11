@@ -1,0 +1,29 @@
+{
+  "name": "corporate-health-and-wellness",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Corporate Health and Wellness in India, Plum's guide for HR teams, served at plumhq.com/corporate-health-and-wellness on Webflow Cloud",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev --base /corporate-health-and-wellness",
+    "build": "astro build --base /corporate-health-and-wellness",
+    "preview": "astro preview --base /corporate-health-and-wellness",
+    "import": "node scripts/import-artifact.mjs",
+    "assets": "node scripts/version-assets.mjs",
+    "og": "node scripts/make-og.mjs",
+    "check": "node scripts/check-build.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.3.5"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "linkedom": "^0.18.5",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}

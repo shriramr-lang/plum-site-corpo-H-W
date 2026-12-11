@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.share/
+.vercel/
+.wrangler/
+*.log
+.DS_Store
+.claude/launch.json

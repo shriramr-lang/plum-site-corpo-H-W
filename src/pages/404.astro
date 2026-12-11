@@ -1,0 +1,20 @@
+---
+import Page from '../layouts/Page.astro';
+import GuideTabs from '../components/GuideTabs.astro';
+import { href, PUBLISHED, MODIFIED } from '../lib/site';
+---
+<Page title="Page not found | Plum" description="This page of Plum's guide to corporate health and wellness in India does not exist, or is not published yet."
+  path="404" og={{ image: 'og/guide.jpg', alt: 'Corporate Health and Wellness in India' }} sections={[]} noindex
+  datePublished={PUBLISHED} dateModified={MODIFIED} bodyClass="is-page is-404"
+  ai={{ label: 'Summarise this guide with AI', request: 'Summarise this guide to corporate health and wellness in India for an HR team:' }}>
+  <header slot="hero" class="ibs-hero ibs-hero--page">
+    <div class="ibs-hero-wrap">
+      <GuideTabs current="" />
+      <div class="ibs-hero-copy">
+        <div class="ibs-hero-title"><h1>Page not found</h1></div>
+        <div class="ibs-hero-side"><p class="ibs-lede">This page doesn't exist, or isn't published yet.</p></div>
+      </div>
+    </div>
+  </header>
+  <p class="notfound">Start from <a href={href('')}>the main guide</a>, or go to <a href="https://www.plumhq.com/">plumhq.com</a>.</p>
+</Page>

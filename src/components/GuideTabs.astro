@@ -1,0 +1,14 @@
+---
+// The guide's own sections (the artifact's header menu), as a row of pills
+// at the top of every hero; the current section is filled.
+import { SECTIONS, href } from '../lib/site';
+interface Props { current: string; home?: boolean }
+const { current, home } = Astro.props;
+---
+<nav class="guide-tabs" aria-label="Guide sections">
+  <ul>
+    {SECTIONS.map((s) => (
+      <li><a href={href(s.key)} aria-current={(home ? s.key === '' : s.key === current && s.key !== '') ? 'page' : undefined} class:list={{ 'is-section': !home && s.key === current }}>{s.label}</a></li>
+    ))}
+  </ul>
+</nav>

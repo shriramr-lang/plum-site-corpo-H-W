@@ -1,0 +1,13 @@
+---
+// "Search the guide": an input over the search index (search.json, fetched
+// the first time the box gets focus). Results are plain links. site.js.
+interface Props { tone?: 'on-red' | 'plain' }
+const { tone = 'on-red' } = Astro.props;
+---
+<div class:list={['gsearch', `gsearch--${tone}`]} data-gsearch role="search">
+  <label class="sr-only" for={`q-${tone}`}>Search the guide</label>
+  <svg class="gsearch-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+  <input id={`q-${tone}`} type="search" placeholder="Search the guide" autocomplete="off" spellcheck="false"
+    role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls={`res-${tone}`} />
+  <ul class="gsearch-results" id={`res-${tone}`} role="listbox" hidden></ul>
+</div>

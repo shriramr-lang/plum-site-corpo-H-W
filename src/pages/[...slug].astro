@@ -1,0 +1,50 @@
+---
+// Every page of the guide but the main one: section hubs, guides, deep
+// dives, glossary terms, tools, research, and (in review mode) outlines.
+//
+// getStaticPaths lists the pages for a local static build. On Webflow Cloud
+// pages render on request and getStaticPaths is not consulted, so an unknown
+// path (or an outline once published) answers 404 here.
+import Page from '../layouts/Page.astro';
+import Hero from '../components/Hero.astro';
+import ShareBar from '../components/ShareBar.astro';
+import { livePages, pageByPath, isLive, rawBody, render, stripLabel, crumbLabel } from '../lib/content';
+import { canonical, PUBLISHED, MODIFIED, SECTIONS } from '../lib/site';
+import { graph } from '../lib/schema';
+
+export function getStaticPaths() {
+  return livePages().map((p) => ({ params: { slug: p.path } }));
+}
+
+const slug = (Astro.params.slug ?? '').replace(/^\/|\/$/g, '');
+const page = pageByPath(slug);
+if (!page || !isLive(page)) {
+  return new Response(null, { status: 404, headers: { 'Cache-Control': 'no-store' } });
+}
+const outline = page.status === 'outline';
+const title = page.title.length <= 53 ? `${page.title} | Plum` : page.title;
+const url = canonical(page.path);
+const ogKey = SECTIONS.some((s) => s.key && s.key === page.section) ? page.section : 'guide';
+const og = { image: `og/${ogKey}.jpg`, alt: `${page.h1Text}: Corporate Health and Wellness in India, a Plum guide for HR teams` };
+const sections = page.sections.map((s) => ({ id: s.id, label: stripLabel(s.label) }));
+const crumbs = [
+  { name: 'Corporate Health and Wellness in India', path: '' },
+  ...page.crumbs.filter((c) => c.path && !c.hash).map((c) => ({ name: crumbLabel(c), path: c.path })),
+  { name: page.h1Text, path: page.path },
+];
+const ld = outline ? undefined : graph({
+  path: page.path, title, headline: page.h1Text, description: page.description,
+  datePublished: PUBLISHED, dateModified: MODIFIED, image: canonical(og.image), imageAlt: og.alt,
+  crumbs, faq: page.faq, partOf: true, wordCount: page.words,
+  sections: page.sections.map((s) => ({ id: s.id, name: s.label })),
+  term: page.section === 'glossary' && page.path.includes('/') ? { name: page.h1Text, description: page.description } : undefined,
+});
+---
+<Page title={title} description={page.description} path={page.path} og={og} graph={ld} markdown={`md/${page.path}.md`}
+  sections={sections} noindex={outline} status={page.statusLabel} datePublished={PUBLISHED} dateModified={MODIFIED}
+  bodyClass={`is-page is-${page.status}`}
+  ai={{ label: 'Summarise this page with AI', request: 'Summarise this page for an HR team in India:' }}>
+  <Hero slot="hero" page={page} />
+  {!outline && <div class="page-tools"><ShareBar title={title} url={url} /></div>}
+  <article class:list={['article', `article--${page.status}`]} set:html={render(rawBody(page.path))} />
+</Page>

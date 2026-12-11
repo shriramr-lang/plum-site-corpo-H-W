@@ -1,0 +1,13 @@
+---
+// The call to action at the foot of every page, in the artifact's words.
+// "Get a quote" is plumhq.com's own quote form; data-cta tells the clicks apart.
+import { QUOTE_URL } from '../lib/site';
+---
+<section class="cta-band" id="talk" aria-labelledby="talk-title">
+  <div>
+    <p class="cta-k">Plum's healthcare team</p>
+    <h2 class="cta-h" id="talk-title">Talk to Plum's healthcare team</h2>
+    <p class="cta-b">Tell us your team size and what you want to cover. We will show you what companies like yours offer, and what it would cost.</p>
+  </div>
+  <a class="cta-btn" href={QUOTE_URL} data-cta="cta_band">Get a quote</a>
+</section>

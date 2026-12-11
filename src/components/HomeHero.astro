@@ -1,0 +1,75 @@
+---
+// The main guide's coral hero: the title and lede side by side, then the
+// stack board, the page's centrepiece (the counterpart of the India Employee
+// Benefits Stack's arrivals board). The board draws the employee health stack
+// layer by layer, and every row is a real link: the four guides, then the two
+// Parts of this page that the stack stands on. Hovering a row lights its layer.
+import { home, render } from '../lib/content';
+import { href } from '../lib/site';
+import Search from './Search.astro';
+import GuideTabs from './GuideTabs.astro';
+
+const card = (p: string) => home.cards.find((c) => c.path === p);
+const part = (id: string) => home.toc.find((t) => t.id === id);
+const mins = (s?: string) => (s ? (s.match(/(\d+)-minute/) || [])[1] : '');
+const rows = [
+  { layer: 5, part: 6, name: card('preventive-care')?.title ?? 'Preventive care', url: href('preventive-care'), read: mins(card('preventive-care')?.small), c: '#92bd33' },
+  { layer: 4, part: 5, name: card('mental-health')?.title ?? 'Mental health at work', url: href('mental-health'), read: mins(card('mental-health')?.small), c: '#ff4052' },
+  { layer: 3, part: 4, name: card('telehealth')?.title ?? 'TeleHealth', url: href('telehealth'), read: mins(card('telehealth')?.small), c: '#429cd8' },
+  { layer: 2, part: 3, name: card('health-check-ups')?.title ?? 'Annual health check-ups', url: href('health-check-ups'), read: mins(card('health-check-ups')?.small), c: '#ffbf21' },
+  { layer: 1, part: 2, name: part('group-health-insurance')?.name ?? 'Group health insurance', url: '#group-health-insurance', read: '', c: '#ffebdb' },
+  { layer: 0, part: 1, name: (part('the-law')?.name ?? 'The law').split(':')[0] + ': the legal floor', url: '#the-law', read: '', c: '#C7B1C0' },
+];
+const flaps = (t: string, w: number) =>
+  Array.from({ length: w }, (_, i) => {
+    const ch = (t[i] ?? ' ').toUpperCase();
+    return `<span class="flap">${ch === ' ' ? '' : ch}</span>`;
+  }).join('');
+// The artifact's isometric stack, without its labels (the rows carry them).
+const slab = (y: number, top: string, left: string, right: string, layer: number) =>
+  `<g class="layer" data-layer="${layer}" transform="translate(0,${y})"><polygon fill="${top}" points="210,0 380,85 210,170 40,85"/><polygon fill="${left}" points="40,85 210,170 210,204 40,119"/><polygon fill="${right}" points="210,170 380,85 380,119 210,204"/></g>`;
+const svg = `<svg class="stackfig" viewBox="28 34 364 448" aria-hidden="true" focusable="false">` +
+  `<g class="layer" data-layer="0" transform="translate(0,300)"><polygon fill="#4A1F3C" points="210,0 392,91 210,182 28,91"/><polygon fill="#3A1830" points="28,91 210,182 210,190 28,99"/><polygon fill="#2F1428" points="210,182 392,91 392,99 210,190"/></g>` +
+  slab(262, '#ffebdb', '#f2c8ab', '#e2ab89', 1) + slab(208, '#ffbf21', '#e7a50a', '#c98c00', 2) + slab(154, '#5fb0e6', '#429cd8', '#2c7fb6', 3) +
+  slab(100, '#ff6a78', '#ff4052', '#d42a3d', 4) + slab(46, '#a9d04d', '#92bd33', '#6f9520', 5) + `</svg>`;
+const ARROW = `<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></svg>`;
+---
+<header class="ibs-hero ibs-hero--home">
+  <div class="ibs-hero-wrap">
+    <GuideTabs current="" home />
+    <div class="ibs-hero-copy">
+      <div class="ibs-hero-title"><h1 set:html={home.h1} /></div>
+      <div class="ibs-hero-side">
+        <p class="ibs-lede" set:html={render(home.lede)} />
+        <p class="hero-meta" set:html={render(home.meta)} />
+        <Search />
+      </div>
+    </div>
+    <div class="board" data-board translate="no">
+      <div class="board-title">
+        <span class="board-title-flaps" aria-hidden="true" set:html={flaps('THE EMPLOYEE HEALTH STACK', 25)} />
+        <span class="sr-only">The employee health stack: group health insurance at the base, then check-ups, TeleHealth, mental health and preventive care, on the legal floor of Part 1</span>
+      </div>
+      <div class="board-body">
+        <figure class="board-fig"><Fragment set:html={svg} /></figure>
+        <div class="board-list">
+          <div class="board-cols" aria-hidden="true"><span>Part</span><span>Layer</span><span>Read</span></div>
+          <ol class="board-rows">
+            {rows.map((r) => (
+              <li>
+                <a class="row" href={r.url} data-layer={r.layer} style={`--c:${r.c}`}>
+                  <span class="row-part" aria-hidden="true" set:html={flaps(String(r.part).padStart(2, '0'), 2)} />
+                  <span class="row-sw" aria-hidden="true"></span>
+                  <span class="row-name"><span class="sr-only">Part {r.part}: </span>{r.name}</span>
+                  <span class="row-read">{r.read ? <Fragment set:html={flaps(`${r.read}M`, 3)} /> : <span class="row-in">In this guide</span>}</span>
+                  <span class="go" set:html={ARROW} />
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p class="board-note">{home.figcaption}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

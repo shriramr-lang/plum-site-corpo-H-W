@@ -1,0 +1,51 @@
+---
+// The main guide: the stack board in the hero, the key numbers, the four
+// guides, then the twelve Parts, the quick answers and the sources.
+import Page from '../layouts/Page.astro';
+import HomeHero from '../components/HomeHero.astro';
+import ShareBar from '../components/ShareBar.astro';
+import { home, rawBody, render, stripLabel } from '../lib/content';
+import { canonical, href, PUBLISHED, MODIFIED } from '../lib/site';
+import { graph } from '../lib/schema';
+
+const title = home.title;
+const url = canonical('');
+const og = { image: 'og/guide.jpg', alt: 'Corporate Health and Wellness in India: the employee health stack, from the legal floor to preventive care' };
+const sections = home.toc.map((t) => ({ id: t.id, label: stripLabel(t.label) }));
+const ld = graph({
+  path: '', title, headline: home.h1Text, description: home.description,
+  datePublished: PUBLISHED, dateModified: MODIFIED, image: canonical(og.image), imageAlt: og.alt,
+  crumbs: [{ name: 'Corporate Health and Wellness in India', path: '' }],
+  about: ['Corporate wellness', 'Group health insurance', 'Employee health benefits', 'Labour codes', 'Mental health at work', 'Preventive healthcare'],
+  faq: home.faq, citeSoeb: true, wordCount: home.words,
+  sections: home.toc.map((t) => ({ id: t.id, name: t.label })),
+});
+---
+<Page title={title} description={home.description} path="" og={og} graph={ld} markdown="index.md" sections={sections}
+  status={home.staging.statusLabel ?? 'Full draft'} datePublished={PUBLISHED} dateModified={MODIFIED} bodyClass="is-home"
+  ai={{ label: 'Summarise this guide with AI', request: 'Summarise this guide to corporate health and wellness in India for an HR team:' }}>
+  <HomeHero slot="hero" />
+  <div class="hub-head">
+    <p class="hub-head-note">The employee health stack, layer by layer: what the law asks, what to offer, what it costs, and how to get people to use it.</p>
+    <ShareBar title={title} url={url} />
+  </div>
+  <ul class="stat-cards" aria-label="Key numbers">
+    {home.stats.map((s) => (
+      <li class="stat-card"><span class="stat-value">{s.value}</span><span class="stat-label">{s.label}</span><span class="stat-src" set:html={render(s.source)} /></li>
+    ))}
+  </ul>
+  <section id="guides" class="guides" aria-labelledby="guides-h">
+    <div class="section-label">The four guides</div>
+    <h2 id="guides-h">The care employees use every week</h2>
+    <ul class="guide-cards">
+      {home.cards.map((c) => (
+        <li><a class="guide-card" href={href(c.path)} style={`--c:${c.color}`}>
+          <span class="guide-card-k">{c.small}</span>
+          <span class="guide-card-t">{c.title}</span>
+          <span class="guide-card-s">{c.text}</span>
+        </a></li>
+      ))}
+    </ul>
+  </section>
+  <article class="article article--home" set:html={render(rawBody(''))} />
+</Page>

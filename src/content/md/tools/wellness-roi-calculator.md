@@ -1,0 +1,41 @@
+# Wellness ROI calculator
+
+> Wellness ROI calculator: a planned page in Plum's guide to corporate health and wellness in India.
+
+- Page: https://www.plumhq.com/corporate-health-and-wellness/tools/wellness-roi-calculator
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Status: outline (a planned page; the brief below is for the writer)
+- General information, not legal, tax or medical advice.
+
+**Outline page.** This page is planned for Phase 3 (Aug–Oct 2027). The outline, keywords and sources below brief the writer; the final page replaces them.
+
+## Brief
+
+<table class="stack stack--rows"><tbody><tr><th>Format</th><td>Calculator with stated assumptions</td></tr><tr><th>Funnel stage</th><td>MOFU</td></tr><tr><th>Primary keyword</th><td>wellness roi calculator</td></tr><tr><th>Plum data, experts and stories</th><td>Employee Health Report model (labelled)</td></tr><tr><th>Evidence or source needed</th><td>Model assumptions shown</td></tr></tbody></table>
+
+## Planned outline
+
+1.  What the tool answers, in one line
+2.  Inputs HR enters
+3.  What it calculates, with every assumption shown
+4.  The result, with a next step and a link to the deep dive
+5.  Method note and sources
+
+### How Plum does this
+
+[Healthcare bundle](https://www.plumhq.com/get-quote): Insurance and healthcare services in one plan, sized to your team.
+
+[To do: IRDAI line before publishing]
+
+[Get a quote](https://www.plumhq.com/get-quote)Name, work email, phone, team size
+
+## Related
+
+-   [Tools and calculators for HR (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/tools)
+-   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi)
+-   [40+ check-up rule checker (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/40-plus-rule-checker)
+-   [Health check-up cost calculator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/health-check-up-cost-calculator)
+-   [Health benefits usage benchmark (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/usage-benchmark)
+-   [EAP usage calculator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/eap-usage-calculator)
+-   [Group health insurance premium estimator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/premium-estimator)
+-   [Wellness budget planner (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/wellness-budget-planner)

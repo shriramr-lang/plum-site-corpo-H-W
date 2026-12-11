@@ -1,0 +1,12 @@
+---
+// Review mode only (REVIEW in src/lib/site.ts): a thin bar under the navbar
+// that says this is a draft and links to every page's status.
+import { href } from '../lib/site';
+interface Props { status?: string }
+const { status } = Astro.props;
+---
+<div class="review-wrap"><div class="review-bar" role="note">
+  <span class="review-long">Staging draft for internal review. Not indexed, not linked from plumhq.com.</span><span class="review-short">Staging draft, not indexed.</span>
+  {status && <span class="review-status">This page: {status}</span>}
+  <a href={href('staging')}>All pages and status</a>
+</div></div>
