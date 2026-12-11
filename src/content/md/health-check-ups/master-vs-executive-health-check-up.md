@@ -2,8 +2,8 @@
 
 > What master, executive and full body health check-ups usually include, why the names vary by lab, and how employers should compare packages.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/master-vs-executive-health-check-up
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-check-ups/master-vs-executive-health-check-up
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -22,13 +22,13 @@ These are typical patterns, not definitions; every lab defines its own packages.
 ## How to compare packages
 
 1.  Ask for the full test list of each package.
-2.  Map the tests to what each age band needs ([tests by age](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)).
+2.  Map the tests to what each age band needs ([tests by age](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)).
 3.  Check what a doctor review includes.
 4.  Compare price per test list, not per package name.
 
 More tests are not always better: they produce more borderline results that need explaining. A tight core panel with a doctor's review usually serves a workforce better than the biggest package. [To do: Plum doctor to review]
 
-See [corporate check-up packages and costs](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages).
+See [corporate check-up packages and costs](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages).
 
 ### How Plum does this
 
@@ -38,11 +38,11 @@ See [corporate check-up packages and costs](https://www.plumhq.com/corporate-hea
 
 ## Related
 
--   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)
--   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)
--   [How to increase health check-up uptake (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/increase-health-check-up-uptake)
--   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)
--   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/preventive-health-check-up)
--   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
--   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages)
--   [After the report: follow-up care that works (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-follow-up)
+-   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-wellness/health-check-ups)
+-   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)
+-   [How to increase health check-up uptake (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/increase-health-check-up-uptake)
+-   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)
+-   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/preventive-health-check-up)
+-   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
+-   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages)
+-   [After the report: follow-up care that works (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up)

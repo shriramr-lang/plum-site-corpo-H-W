@@ -2,8 +2,8 @@
 
 > Where the free annual health check-up for workers above 40 applies, by sector and by state, kept current by Plum with legal review.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -45,7 +45,7 @@
 
 Separately, the Labour Ministry launched a nationwide free annual health check-up initiative for workers aged 40 and above in May 2026, run through ESIC hospitals and facilities ([Morung Express](https://morungexpress.com/labour-reforms-centre-launches-free-annual-health-check-ups-for-workers-aged-40-and-above), [Vikaspedia](https://en.vikaspedia.in/viewcontent/health/health-campaigns/nationwide-free-annual-health-check-up-initiative)). It helps ESIC-insured workers; it does not replace an employer's own duty where that applies.
 
-Check a location quickly with the [40+ rule checker](https://www.plumhq.com/corporate-health-and-wellness/tools/40-plus-rule-checker).
+Check a location quickly with the [40+ rule checker](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker).
 
 ### How Plum does this
 
@@ -55,11 +55,11 @@ Check a location quickly with the [40+ rule checker](https://www.plumhq.com/corp
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)
--   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-code-implementation-dates)
--   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-codes-and-employee-health)
--   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained)
--   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/maternity-benefit-act-compliance)
--   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/esic-and-employee-health)
--   [Mental Healthcare Act 2017: what employers should know (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/mental-healthcare-act-for-employers)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)
+-   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-code-implementation-dates)
+-   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-codes-and-employee-health)
+-   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/osh-code-explained)
+-   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/maternity-benefit-act-compliance)
+-   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/esic-and-employee-health)
+-   [Mental Healthcare Act 2017: what employers should know (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/mental-healthcare-act-for-employers)

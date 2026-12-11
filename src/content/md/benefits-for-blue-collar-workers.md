@@ -2,8 +2,8 @@
 
 > Health benefits for frontline and blue-collar workers: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/benefits-for-blue-collar-workers
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/benefits-for-blue-collar-workers
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -36,11 +36,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Employee healthcare for manufacturing and plants (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-manufacturing)
--   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained)
--   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages)
--   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/types-of-employee-benefits)
--   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits)
--   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Employee healthcare for manufacturing and plants (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-manufacturing)
+-   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/osh-code-explained)
+-   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages)
+-   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-wellness/types-of-employee-benefits)
+-   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits)
+-   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)

@@ -20,7 +20,7 @@ import { hashes } from './version-assets.mjs';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(APP, 'dist');
-const MOUNT = '/corporate-health-and-wellness';
+const MOUNT = '/corporate-wellness';
 const ORIGIN = 'https://www.plumhq.com';
 const errors = [], warns = [], ok = [];
 const need = (cond, msg) => (cond ? ok.push(msg) : errors.push(msg));
@@ -130,8 +130,8 @@ for (const p of PAGES) {
   if (!REVIEW && !outline) need(todos === 0, `${tag}: no todo or verify markers on a published page${todos ? ` (${todos} left)` : ''}`);
 
   // Every link and asset under the mount resolves.
-  const refs = [...body.matchAll(/(?:href|src)="(\/corporate-health-and-wellness(?:\/[^"]*)?)"/g)].map((m) => m[1]).concat(
-    [...head.matchAll(/(?:href|src)="(\/corporate-health-and-wellness\/[^"#?]+\.(?:css|js|svg|png|jpg|avif|webp|woff2?|ico|xml|txt|md|json))(?:\?[^"]*)?"/g)].map((m) => m[1]));
+  const refs = [...body.matchAll(/(?:href|src)="(\/corporate-wellness(?:\/[^"]*)?)"/g)].map((m) => m[1]).concat(
+    [...head.matchAll(/(?:href|src)="(\/corporate-wellness\/[^"#?]+\.(?:css|js|svg|png|jpg|avif|webp|woff2?|ico|xml|txt|md|json))(?:\?[^"]*)?"/g)].map((m) => m[1]));
   for (const r of new Set(refs)) if (!resolvesTo(r)) { if (!brokenLinks.has(r)) brokenLinks.set(r, []); brokenLinks.get(r).push(tag); }
 }
 need(brokenLinks.size === 0, `every link and asset under the mount resolves${brokenLinks.size ? ` (broken: ${[...brokenLinks].slice(0, 12).map(([u, f]) => `${u} ← ${f[0]}${f.length > 1 ? ` +${f.length - 1}` : ''}`).join(', ')})` : ''}`);

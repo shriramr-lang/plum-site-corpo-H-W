@@ -2,8 +2,8 @@
 
 > Plum's Standard of Employee Benefits 2026–27: benchmarks from 15,312 health plans and 5.2 lakh claims, by company cohort.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/research/standard-of-employee-benefits
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/research/standard-of-employee-benefits
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -23,7 +23,7 @@ MNCs and GCCs that cover parents have a median sum insured of ₹7.5 lakh ([Indi
 
 [The Standard of Employee Benefits 2026–27](https://www.plumhq.com/standard-of-employee-benefits)
 
-Use it with [employee benefits benchmarks for India](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks) and [the health benefits stack by company size](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size).
+Use it with [employee benefits benchmarks for India](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks) and [the health benefits stack by company size](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size).
 
 ### How Plum does this
 
@@ -35,9 +35,9 @@ Use it with [employee benefits benchmarks for India](https://www.plumhq.com/corp
 
 ## Related
 
--   [Research and reports (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/research)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
--   [Employee health statistics for India, 2027 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-statistics-india)
--   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/used-benefits-report)
--   [Employee Health Report 2025 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-report)
--   [Methodology and data standards (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/methodology)
+-   [Research and reports (Hub page)](https://www.plumhq.com/corporate-wellness/research)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)
+-   [Employee health statistics for India, 2027 (Research page)](https://www.plumhq.com/corporate-wellness/research/employee-health-statistics-india)
+-   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-wellness/research/used-benefits-report)
+-   [Employee Health Report 2025 (Research page)](https://www.plumhq.com/corporate-wellness/research/employee-health-report)
+-   [Methodology and data standards (Research page)](https://www.plumhq.com/corporate-wellness/research/methodology)

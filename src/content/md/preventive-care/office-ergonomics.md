@@ -2,8 +2,8 @@
 
 > Office ergonomics and back pain: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/preventive-care/office-ergonomics
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/preventive-care/office-ergonomics
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -34,11 +34,11 @@
 
 ## Related
 
--   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/eye-strain-at-work)
--   [Desk Body Map (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/desk-body-map)
--   [Diabetes in the workforce: what employers can do (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/diabetes-at-work)
--   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/heart-health-at-work)
--   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/shift-work-and-health)
--   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health)
--   [Nutrition at work: canteens, snacks and policies (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/nutrition-at-work)
+-   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/eye-strain-at-work)
+-   [Desk Body Map (Tool)](https://www.plumhq.com/corporate-wellness/tools/desk-body-map)
+-   [Diabetes in the workforce: what employers can do (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/diabetes-at-work)
+-   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/heart-health-at-work)
+-   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/shift-work-and-health)
+-   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health)
+-   [Nutrition at work: canteens, snacks and policies (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/nutrition-at-work)

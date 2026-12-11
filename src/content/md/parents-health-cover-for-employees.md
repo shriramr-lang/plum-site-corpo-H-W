@@ -2,8 +2,8 @@
 
 > Health benefits for employees' parents: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/parents-health-cover-for-employees
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/parents-health-cover-for-employees
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -40,11 +40,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [How to read a blood test report (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/how-to-read-blood-test-report)
--   [What HR can and cannot see: health data privacy (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/employee-health-data-privacy)
--   [Covering parents in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/parents-in-group-health-insurance)
--   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/types-of-employee-benefits)
--   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits)
--   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [How to read a blood test report (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/how-to-read-blood-test-report)
+-   [What HR can and cannot see: health data privacy (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/employee-health-data-privacy)
+-   [Covering parents in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-wellness/parents-in-group-health-insurance)
+-   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-wellness/types-of-employee-benefits)
+-   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits)
+-   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)

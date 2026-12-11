@@ -2,8 +2,8 @@
 
 > The health awareness days and months HR teams in India can plan around in 2027, with ideas for each, from World Health Day to World Diabetes Day.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-awareness-calendar
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-awareness-calendar
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -42,19 +42,19 @@
 
 ## Seasons that matter in India
 
--   **Monsoon (June to September):** dengue, malaria and stomach infections ([seasonal health](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/seasonal-health-at-work)).
--   **Winter (November to January):** air pollution in north India ([air pollution](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health)).
--   **Flu season:** plan [vaccination drives](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/corporate-vaccination-drive) ahead of it.
+-   **Monsoon (June to September):** dengue, malaria and stomach infections ([seasonal health](https://www.plumhq.com/corporate-wellness/preventive-care/seasonal-health-at-work)).
+-   **Winter (November to January):** air pollution in north India ([air pollution](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health)).
+-   **Flu season:** plan [vaccination drives](https://www.plumhq.com/corporate-wellness/preventive-care/corporate-vaccination-drive) ahead of it.
 
 [To do: Downloadable calendar file]
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/mental-health)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
--   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/mental-health)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)
+-   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-program-roi)

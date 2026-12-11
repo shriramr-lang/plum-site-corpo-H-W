@@ -6,7 +6,7 @@
 
 export const ORIGIN = 'https://www.plumhq.com';
 /** Must match the mount path of the Webflow Cloud environment. */
-export const MOUNT = '/corporate-health-and-wellness';
+export const MOUNT = '/corporate-wellness';
 export const ROOT = `${ORIGIN}${MOUNT}`;
 
 /**

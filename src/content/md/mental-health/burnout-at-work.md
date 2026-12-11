@@ -2,8 +2,8 @@
 
 > What burnout is under WHO's ICD-11, the signs to look for, what causes it at work, and practical steps Indian employers can take.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/mental-health/burnout-at-work
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/mental-health/burnout-at-work
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -24,7 +24,7 @@ Burnout is included in ICD-11 as an occupational phenomenon, not a medical condi
 -   Longer hours with less to show for them.
 -   More sick days, or never taking leave at all.
 
-These signs can have other causes. Managers should ask, listen and point people to support, never diagnose. See the [manager's guide](https://www.plumhq.com/corporate-health-and-wellness/mental-health/manager-guide-mental-health).
+These signs can have other causes. Managers should ask, listen and point people to support, never diagnose. See the [manager's guide](https://www.plumhq.com/corporate-wellness/mental-health/manager-guide-mental-health).
 
 ## What causes it at work
 
@@ -56,11 +56,11 @@ Burnout is common enough that most teams will see it. If you or someone on your 
 
 ## Related
 
--   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/mental-health)
--   [Workplace stress: causes and how to manage it (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/workplace-stress)
--   [A manager's guide to mental health conversations (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/manager-guide-mental-health)
--   [What is an employee assistance programme (EAP)? (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/what-is-an-eap)
--   [EAP vs in-house counsellor vs therapy platform (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/eap-vs-therapy-platform)
--   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-policy)
--   [Mental health leave: policies and examples (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-leave)
--   [Measuring whether mental health support is used (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/measuring-mental-health-support)
+-   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/mental-health)
+-   [Workplace stress: causes and how to manage it (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/workplace-stress)
+-   [A manager's guide to mental health conversations (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/manager-guide-mental-health)
+-   [What is an employee assistance programme (EAP)? (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/what-is-an-eap)
+-   [EAP vs in-house counsellor vs therapy platform (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform)
+-   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-policy)
+-   [Mental health leave: policies and examples (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-leave)
+-   [Measuring whether mental health support is used (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/measuring-mental-health-support)

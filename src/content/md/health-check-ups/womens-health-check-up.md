@@ -2,8 +2,8 @@
 
 > Women's health check-ups: what to include: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/womens-health-check-up
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-check-ups/womens-health-check-up
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -34,11 +34,11 @@
 
 ## Related
 
--   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)
--   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)
--   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/preventive-health-check-up)
--   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/master-vs-executive-health-check-up)
--   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
--   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages)
+-   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-wellness/health-check-ups)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)
+-   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)
+-   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/preventive-health-check-up)
+-   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/master-vs-executive-health-check-up)
+-   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
+-   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages)

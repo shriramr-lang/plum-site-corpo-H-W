@@ -2,8 +2,8 @@
 
 > How TeleHealth works for employees in India, what the Telemedicine Practice Guidelines allow, how it compares with OPD cover and clinic visits, and how to…
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/telehealth
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/telehealth
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 6 minutes
 - General information, not legal, tax or medical advice.
 
@@ -41,10 +41,10 @@ AI systems may support a doctor but may not counsel patients or prescribe; only 
 | Teleconsultation | A doctor's consultation by phone, chat or video | The core service you are buying |
 | Telemedicine, TeleHealth | Medical care delivered remotely; TeleHealth also covers wider health services | Used loosely; check what the plan includes |
 | RMP | A registered medical practitioner | Only RMPs may consult and prescribe |
-| E-prescription | A prescription issued digitally after a teleconsultation | Valid at pharmacies; see [e-prescriptions](https://www.plumhq.com/corporate-health-and-wellness/telehealth/e-prescriptions) |
+| E-prescription | A prescription issued digitally after a teleconsultation | Valid at pharmacies; see [e-prescriptions](https://www.plumhq.com/corporate-wellness/telehealth/e-prescriptions) |
 | OPD | Outpatient department: care without a hospital admission | Usually not covered by group health insurance |
 | Specialist consult | A consultation with a dermatologist, gynaecologist, paediatrician and so on | Check which specialities a plan includes |
-| Second opinion | A specialist's review of an existing diagnosis | Valued for serious diagnoses; see [specialist access](https://www.plumhq.com/corporate-health-and-wellness/telehealth/specialist-access-and-second-opinions) |
+| Second opinion | A specialist's review of an existing diagnosis | Valued for serious diagnoses; see [specialist access](https://www.plumhq.com/corporate-wellness/telehealth/specialist-access-and-second-opinions) |
 
 ## What goes wrong
 
@@ -66,7 +66,7 @@ AI systems may support a doctor but may not counsel patients or prescribe; only 
 | Cost to the company | Fixed, per person or family | A premium that rises with use | None |
 | What HR sees | Usage, never notes | Claims data | Nothing |
 
-Detail: [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance) and [OPD cover, explained](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-cover-in-health-insurance).
+Detail: [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance) and [OPD cover, explained](https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance).
 
 ## Benchmarks from Plum data
 
@@ -83,22 +83,22 @@ Detail: [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.
 
 ## What it costs
 
-TeleHealth is usually priced per employee or per family per year, so the cost does not rise with each consultation. Plum's plans and pricing are set out in [TeleHealth plans and pricing](https://www.plumhq.com/corporate-health-and-wellness/telehealth/telehealth-pricing). [To do: Sales to approve pricing copy]
+TeleHealth is usually priced per employee or per family per year, so the cost does not rise with each consultation. Plum's plans and pricing are set out in [TeleHealth plans and pricing](https://www.plumhq.com/corporate-wellness/telehealth/telehealth-pricing). [To do: Sales to approve pricing copy]
 
 ## How to roll it out
 
 1.  **Decide who is covered:** employees only, or families and parents too.
-2.  **Check the provider:** registered doctors, specialities, languages, hours, speed and privacy (use the [provider checklist](https://www.plumhq.com/corporate-health-and-wellness/telehealth/how-to-choose-a-teleconsultation-provider)).
+2.  **Check the provider:** registered doctors, specialities, languages, hours, speed and privacy (use the [provider checklist](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider)).
 3.  **Launch it:** what it is, that it is free to use, that it is private, and how to start a consultation in one tap.
 4.  **Remind at moments of need:** monsoon and flu season, after a check-up, during onboarding.
 5.  **Track usage, not records:** monthly users, returning users, top reasons in aggregate.
 
 ## The wider stack
 
--   [Part 2: group health insurance](https://www.plumhq.com/corporate-health-and-wellness#group-health-insurance) for hospital care
--   [Part 3: check-ups](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups), where a doctor explains each report
--   [Part 5: mental health](https://www.plumhq.com/corporate-health-and-wellness/mental-health), since many consultations are about mental health
--   [Part 10: costs](https://www.plumhq.com/corporate-health-and-wellness#costs) for how outpatient care affects claims
+-   [Part 2: group health insurance](https://www.plumhq.com/corporate-wellness#group-health-insurance) for hospital care
+-   [Part 3: check-ups](https://www.plumhq.com/corporate-wellness/health-check-ups), where a doctor explains each report
+-   [Part 5: mental health](https://www.plumhq.com/corporate-wellness/mental-health), since many consultations are about mental health
+-   [Part 10: costs](https://www.plumhq.com/corporate-wellness#costs) for how outpatient care affects claims
 
 ## Questions
 
@@ -134,15 +134,15 @@ No. OPD cover reimburses outpatient bills; TeleHealth connects people to a docto
 
 ## Further reading
 
--   [What is teleconsultation, and is it allowed in India? (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-is-teleconsultation)
--   [OPD cover in health insurance, explained (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-cover-in-health-insurance)
--   [OPD full form and meaning (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form)
--   [Teleconsultation vs OPD insurance vs clinic visits (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance)
--   [How to choose a teleconsultation provider for employees (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
--   [Specialist access and second opinions for employees (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/specialist-access-and-second-opinions)
--   [E-prescriptions, explained (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/e-prescriptions)
--   [Doctor on call for employees' families (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/doctor-on-call-for-families)
--   [What HR can and cannot see: health data privacy (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/employee-health-data-privacy)
--   [Getting employees to use a doctor benefit (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/increase-telehealth-usage)
--   [What employees ask doctors: a data story (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-employees-ask-doctors)
--   [TeleHealth plans and pricing, explained (Outline)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/telehealth-pricing)
+-   [What is teleconsultation, and is it allowed in India? (Full draft)](https://www.plumhq.com/corporate-wellness/telehealth/what-is-teleconsultation)
+-   [OPD cover in health insurance, explained (Full draft)](https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance)
+-   [OPD full form and meaning (Full draft)](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form)
+-   [Teleconsultation vs OPD insurance vs clinic visits (Full draft)](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance)
+-   [How to choose a teleconsultation provider for employees (Full draft)](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
+-   [Specialist access and second opinions for employees (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/specialist-access-and-second-opinions)
+-   [E-prescriptions, explained (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/e-prescriptions)
+-   [Doctor on call for employees' families (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/doctor-on-call-for-families)
+-   [What HR can and cannot see: health data privacy (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/employee-health-data-privacy)
+-   [Getting employees to use a doctor benefit (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/increase-telehealth-usage)
+-   [What employees ask doctors: a data story (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/what-employees-ask-doctors)
+-   [TeleHealth plans and pricing, explained (Outline)](https://www.plumhq.com/corporate-wellness/telehealth/telehealth-pricing)

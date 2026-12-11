@@ -2,8 +2,8 @@
 
 > Lifestyle diseases in India: what employers should know: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/preventive-care/lifestyle-diseases
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/preventive-care/lifestyle-diseases
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -33,11 +33,11 @@
 
 ## Related
 
--   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [Employee health statistics for India, 2027 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-statistics-india)
--   [What Indian employees' check-ups reveal (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/employee-health-check-up-findings)
--   [Diabetes in the workforce: what employers can do (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/diabetes-at-work)
--   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/heart-health-at-work)
--   [Office ergonomics and back pain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/office-ergonomics)
--   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/eye-strain-at-work)
--   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/shift-work-and-health)
+-   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [Employee health statistics for India, 2027 (Research page)](https://www.plumhq.com/corporate-wellness/research/employee-health-statistics-india)
+-   [What Indian employees' check-ups reveal (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/employee-health-check-up-findings)
+-   [Diabetes in the workforce: what employers can do (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/diabetes-at-work)
+-   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/heart-health-at-work)
+-   [Office ergonomics and back pain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/office-ergonomics)
+-   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/eye-strain-at-work)
+-   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/shift-work-and-health)

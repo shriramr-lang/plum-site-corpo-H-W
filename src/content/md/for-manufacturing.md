@@ -2,8 +2,8 @@
 
 > Employee healthcare for manufacturing and plants: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/for-manufacturing
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/for-manufacturing
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -35,11 +35,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained)
--   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
--   [Health benefits for frontline and blue-collar workers (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/benefits-for-blue-collar-workers)
--   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-startups)
--   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-smes)
--   [Employee healthcare for GCCs and MNCs in India (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-gccs-and-mncs)
--   [Employee healthcare for IT and tech companies (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-tech-companies)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/osh-code-explained)
+-   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
+-   [Health benefits for frontline and blue-collar workers (Employee health benefits)](https://www.plumhq.com/corporate-wellness/benefits-for-blue-collar-workers)
+-   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-startups)
+-   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-smes)
+-   [Employee healthcare for GCCs and MNCs in India (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-gccs-and-mncs)
+-   [Employee healthcare for IT and tech companies (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-tech-companies)

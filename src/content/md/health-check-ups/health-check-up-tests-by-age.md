@@ -2,8 +2,8 @@
 
 > The tests a workplace health check-up should include at each age, for men and women, with a doctor's review. A guide for HR choosing a check-up panel.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -42,7 +42,7 @@ These matter because the conditions they find are common: among Indian adults, 1
 -   Whether a doctor reviews every report with the employee.
 -   How results reach employees, and confirmation that HR never sees them.
 
-See [what happens after the report](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-follow-up).
+See [what happens after the report](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up).
 
 ### How Plum does this
 
@@ -52,11 +52,11 @@ See [what happens after the report](https://www.plumhq.com/corporate-health-and-
 
 ## Related
 
--   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)
--   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/preventive-health-check-up)
--   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/master-vs-executive-health-check-up)
--   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)
--   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
--   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages)
--   [How to increase health check-up uptake (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/increase-health-check-up-uptake)
--   [After the report: follow-up care that works (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-follow-up)
+-   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-wellness/health-check-ups)
+-   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/preventive-health-check-up)
+-   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/master-vs-executive-health-check-up)
+-   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)
+-   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
+-   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages)
+-   [How to increase health check-up uptake (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/increase-health-check-up-uptake)
+-   [After the report: follow-up care that works (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up)

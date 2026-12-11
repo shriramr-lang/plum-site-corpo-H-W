@@ -2,8 +2,8 @@
 
 > Who needs an annual health check-up, what to test at each age, the 40+ rule under the labour codes, and how to get employees to book and follow up.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-check-ups
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-check-ups
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 7 minutes
 - General information, not legal, tax or medical advice.
 
@@ -15,7 +15,7 @@
 
 ## What HR is responsible for
 
-**The law.** The government said employers must give all workers above 40 a free annual health check-up when the labour codes took effect on 21 November 2025 ([Ministry of Labour](https://labour.gov.in/sites/default/files/pib2192463.pdf)). The central rules of 8 May 2026 apply this to dock work and building or construction, and the final rules dropped factories, which the draft had included ([PRS India](https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026), [Corporate Professionals](https://www.corporateprofessionals.com/articles/final-osh-rules-key-changes-employers-should-note/)). Most offices and factories follow their state's rules, so check the [state tracker](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker) or run the [40+ rule checker](https://www.plumhq.com/corporate-health-and-wellness/tools/40-plus-rule-checker). [To do: Legal sign-off]
+**The law.** The government said employers must give all workers above 40 a free annual health check-up when the labour codes took effect on 21 November 2025 ([Ministry of Labour](https://labour.gov.in/sites/default/files/pib2192463.pdf)). The central rules of 8 May 2026 apply this to dock work and building or construction, and the final rules dropped factories, which the draft had included ([PRS India](https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026), [Corporate Professionals](https://www.corporateprofessionals.com/articles/final-osh-rules-key-changes-employers-should-note/)). Most offices and factories follow their state's rules, so check the [state tracker](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker) or run the [40+ rule checker](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker). [To do: Legal sign-off]
 
 **Privacy.** A check-up report is the employee's health record. HR needs to know who has booked and who has finished, never what the report says. Under the DPDP Act, keep consent records and limit access; the main obligations under the DPDP Rules phase in by May 2027 ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)).
 
@@ -57,14 +57,14 @@
 | Privacy | Visible to colleagues | Private | Private |
 | Cost per person | Lowest | Middle | Highest |
 
-See [camps vs lab visits vs home collection](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits) for detail.
+See [camps vs lab visits vs home collection](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits) for detail.
 
 ## Benchmarks from Plum data
 
 -   71% of employees screened at Plum health camps were at moderate risk of chronic disease. [Verify]
 -   62% of them had no regular screening before. [Verify]
 
-Source: Plum Employee Health Report 2025, health camps covering about 2,000 employees ([report](https://www.plumhq.com/employee-health-report-2025)). Findings from the next edition will sit in [What Indian employees' check-ups reveal](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/employee-health-check-up-findings).
+Source: Plum Employee Health Report 2025, health camps covering about 2,000 employees ([report](https://www.plumhq.com/employee-health-report-2025)). Findings from the next edition will sit in [What Indian employees' check-ups reveal](https://www.plumhq.com/corporate-wellness/health-check-ups/employee-health-check-up-findings).
 
 ## In India today
 
@@ -80,25 +80,25 @@ Among Indian adults, 11.4% have diabetes, 15.3% have prediabetes, 35.5% have hyp
 
 ## What it costs
 
-Cost depends on the test panel, the collection method, the number of cities and whether parents are included. Prices vary widely by city and lab, so compare quotes on the same test list. [Corporate health check-up packages and costs](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages) sets out price ranges once sourced, and the [cost calculator](https://www.plumhq.com/corporate-health-and-wellness/tools/health-check-up-cost-calculator) estimates a budget.
+Cost depends on the test panel, the collection method, the number of cities and whether parents are included. Prices vary widely by city and lab, so compare quotes on the same test list. [Corporate health check-up packages and costs](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages) sets out price ranges once sourced, and the [cost calculator](https://www.plumhq.com/corporate-wellness/tools/health-check-up-cost-calculator) estimates a budget.
 
 ## How to roll it out
 
 1.  **Map your people** by age, location and work pattern, and check which rules apply.
 2.  **Choose the panel** by age and sex with a doctor, not by package name.
 3.  **Choose the method:** camp, lab, home, or a mix.
-4.  **Announce it well:** what is tested, that it is free, that results are private, and how to book. Use the [communication playbook](https://www.plumhq.com/corporate-health-and-wellness/benefits-communication-playbook).
+4.  **Announce it well:** what is tested, that it is free, that results are private, and how to book. Use the [communication playbook](https://www.plumhq.com/corporate-wellness/benefits-communication-playbook).
 5.  **Remind and follow up** until people finish; managers' support matters.
-6.  **Close the loop:** a doctor consultation for every report, and a plan for anyone at risk (see [preventive care](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)).
+6.  **Close the loop:** a doctor consultation for every report, and a plan for anyone at risk (see [preventive care](https://www.plumhq.com/corporate-wellness/preventive-care)).
 
-Download the [check-up programme checklist](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-checklist).
+Download the [check-up programme checklist](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-checklist).
 
 ## The wider stack
 
--   [Part 1: the law](https://www.plumhq.com/corporate-health-and-wellness#the-law) for the 40+ rule and other duties
--   [Part 4: TeleHealth](https://www.plumhq.com/corporate-health-and-wellness/telehealth) for the doctor who explains the report
--   [Part 6: preventive care](https://www.plumhq.com/corporate-health-and-wellness/preventive-care) for people the check-up flags
--   [Part 10: costs](https://www.plumhq.com/corporate-health-and-wellness#costs) for where check-ups fit in the budget
+-   [Part 1: the law](https://www.plumhq.com/corporate-wellness#the-law) for the 40+ rule and other duties
+-   [Part 4: TeleHealth](https://www.plumhq.com/corporate-wellness/telehealth) for the doctor who explains the report
+-   [Part 6: preventive care](https://www.plumhq.com/corporate-wellness/preventive-care) for people the check-up flags
+-   [Part 10: costs](https://www.plumhq.com/corporate-wellness#costs) for where check-ups fit in the budget
 
 ## Questions
 
@@ -120,11 +120,11 @@ Once a year is the norm for a workplace programme; a doctor may advise more ofte
 
 ### ### Should we cover employees' parents?
 
-Many employees value it, and parents are where much of the health risk sits. See [check-ups for parents](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-for-parents).
+Many employees value it, and parents are where much of the health risk sits. See [check-ups for parents](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-for-parents).
 
 ### ### What should happen after the report?
 
-A doctor should explain it, and anyone with flagged values should get a next step. See [after the report](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-follow-up).
+A doctor should explain it, and anyone with flagged values should get a next step. See [after the report](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up).
 
 ### How Plum does this
 
@@ -134,16 +134,16 @@ A doctor should explain it, and anyone with flagged values should get a next ste
 
 ## Further reading
 
--   [Is an annual health check-up mandatory for employees? The 40+ rule (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)
--   [What a good health check-up includes, by age (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)
--   [Preventive health check-ups, explained (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/preventive-health-check-up)
--   [Master vs executive vs full body check-up: what is the difference? (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/master-vs-executive-health-check-up)
--   [Health check-up camps vs lab visits vs home collection (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
--   [Corporate health check-up packages and costs (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages)
--   [How to increase health check-up uptake (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/increase-health-check-up-uptake)
--   [After the report: follow-up care that works (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-follow-up)
--   [Women's health check-ups: what to include (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/womens-health-check-up)
--   [Health check-ups for employees' parents (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-for-parents)
--   [How to read a blood test report (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/how-to-read-blood-test-report)
--   [Health check-up programme checklist for HR (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-checklist)
--   [What Indian employees' check-ups reveal (Outline)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/employee-health-check-up-findings)
+-   [Is an annual health check-up mandatory for employees? The 40+ rule (Full draft)](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)
+-   [What a good health check-up includes, by age (Full draft)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)
+-   [Preventive health check-ups, explained (Full draft)](https://www.plumhq.com/corporate-wellness/health-check-ups/preventive-health-check-up)
+-   [Master vs executive vs full body check-up: what is the difference? (Full draft)](https://www.plumhq.com/corporate-wellness/health-check-ups/master-vs-executive-health-check-up)
+-   [Health check-up camps vs lab visits vs home collection (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
+-   [Corporate health check-up packages and costs (Full draft)](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages)
+-   [How to increase health check-up uptake (Full draft)](https://www.plumhq.com/corporate-wellness/health-check-ups/increase-health-check-up-uptake)
+-   [After the report: follow-up care that works (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up)
+-   [Women's health check-ups: what to include (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/womens-health-check-up)
+-   [Health check-ups for employees' parents (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-for-parents)
+-   [How to read a blood test report (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/how-to-read-blood-test-report)
+-   [Health check-up programme checklist for HR (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-checklist)
+-   [What Indian employees' check-ups reveal (Outline)](https://www.plumhq.com/corporate-wellness/health-check-ups/employee-health-check-up-findings)

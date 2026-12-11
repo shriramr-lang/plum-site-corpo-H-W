@@ -2,8 +2,8 @@
 
 > What OPD (outpatient) cover is, why group health insurance usually leaves it out, how OPD add-ons work, and alternatives such as TeleHealth and health wallets.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-cover-in-health-insurance
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -11,7 +11,7 @@
 
 ## What OPD covers
 
-OPD stands for outpatient department. Outpatient care is anything that does not need a hospital admission: a doctor's consultation, blood tests, scans, prescribed medicines, dental and eye care. See [OPD full form](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form).
+OPD stands for outpatient department. Outpatient care is anything that does not need a hospital admission: a doctor's consultation, blood tests, scans, prescribed medicines, dental and eye care. See [OPD full form](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form).
 
 ## Why group insurance leaves it out
 
@@ -25,7 +25,7 @@ Group health insurance is built around hospitalisation (in-patient care). Outpat
 | TeleHealth | Unlimited or capped doctor consultations at a fixed cost | Does not pay for tests or medicines unless included |
 | Health wallet or flexible benefit | A yearly amount employees spend on care they choose | Unused balances and tax treatment |
 
-Many companies combine TeleHealth for consultations with a wallet or add-on for tests and medicines. Compare them in [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance).
+Many companies combine TeleHealth for consultations with a wallet or add-on for tests and medicines. Compare them in [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance).
 
 ## What to check in an OPD add-on
 
@@ -46,11 +46,11 @@ Many companies combine TeleHealth for consultations with a wallet or add-on for 
 
 ## Related
 
--   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/telehealth)
--   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees)
--   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/what-group-health-insurance-covers)
--   [What is teleconsultation, and is it allowed in India? (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-is-teleconsultation)
--   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form)
--   [Teleconsultation vs OPD insurance vs clinic visits (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance)
--   [How to choose a teleconsultation provider for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
--   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/specialist-access-and-second-opinions)
+-   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-wellness/telehealth)
+-   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees)
+-   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers)
+-   [What is teleconsultation, and is it allowed in India? (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/what-is-teleconsultation)
+-   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form)
+-   [Teleconsultation vs OPD insurance vs clinic visits (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance)
+-   [How to choose a teleconsultation provider for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
+-   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/specialist-access-and-second-opinions)

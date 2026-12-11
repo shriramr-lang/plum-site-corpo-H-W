@@ -2,8 +2,8 @@
 
 > Types of corporate wellness programs: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/types-of-wellness-programs
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -36,11 +36,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)
--   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/mental-health)
--   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
--   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-wellness/health-check-ups)
+-   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/mental-health)
+-   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)
+-   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-program-roi)

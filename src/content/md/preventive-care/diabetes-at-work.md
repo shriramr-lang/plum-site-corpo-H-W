@@ -2,8 +2,8 @@
 
 > Diabetes in the workforce: what employers can do: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/preventive-care/diabetes-at-work
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/preventive-care/diabetes-at-work
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -34,11 +34,11 @@
 
 ## Related
 
--   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)
--   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/heart-health-at-work)
--   [Office ergonomics and back pain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/office-ergonomics)
--   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/eye-strain-at-work)
--   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/shift-work-and-health)
--   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health)
--   [Nutrition at work: canteens, snacks and policies (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/nutrition-at-work)
+-   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)
+-   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/heart-health-at-work)
+-   [Office ergonomics and back pain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/office-ergonomics)
+-   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/eye-strain-at-work)
+-   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/shift-work-and-health)
+-   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health)
+-   [Nutrition at work: canteens, snacks and policies (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/nutrition-at-work)

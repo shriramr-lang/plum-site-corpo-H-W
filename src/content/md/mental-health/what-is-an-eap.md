@@ -2,8 +2,8 @@
 
 > What an employee assistance programme is, what EAPs usually include in India, their limits, and how they compare with therapy platforms.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/mental-health/what-is-an-eap
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/mental-health/what-is-an-eap
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -30,7 +30,7 @@ An EAP is quick to set up and gives everyone a place to call in a crisis. It sui
 
 ## EAP or therapy platform?
 
-A therapy platform lets people choose a therapist who fits them and keep seeing them. Compare the options in [EAP vs in-house counsellor vs therapy platform](https://www.plumhq.com/corporate-health-and-wellness/mental-health/eap-vs-therapy-platform), and use [how to choose a provider](https://www.plumhq.com/corporate-health-and-wellness/mental-health/how-to-choose-an-eap-provider).
+A therapy platform lets people choose a therapist who fits them and keep seeing them. Compare the options in [EAP vs in-house counsellor vs therapy platform](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform), and use [how to choose a provider](https://www.plumhq.com/corporate-wellness/mental-health/how-to-choose-an-eap-provider).
 
 ## Confidentiality
 
@@ -44,11 +44,11 @@ Whatever you choose, HR should see aggregated usage only. Confidentiality is wha
 
 ## Related
 
--   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/mental-health)
--   [EAP vs in-house counsellor vs therapy platform (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/eap-vs-therapy-platform)
--   [Burnout at work: signs, causes and what employers can do (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/burnout-at-work)
--   [Workplace stress: causes and how to manage it (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/workplace-stress)
--   [A manager's guide to mental health conversations (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/manager-guide-mental-health)
--   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-policy)
--   [Mental health leave: policies and examples (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-leave)
--   [Measuring whether mental health support is used (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/measuring-mental-health-support)
+-   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/mental-health)
+-   [EAP vs in-house counsellor vs therapy platform (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform)
+-   [Burnout at work: signs, causes and what employers can do (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/burnout-at-work)
+-   [Workplace stress: causes and how to manage it (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/workplace-stress)
+-   [A manager's guide to mental health conversations (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/manager-guide-mental-health)
+-   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-policy)
+-   [Mental health leave: policies and examples (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-leave)
+-   [Measuring whether mental health support is used (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/measuring-mental-health-support)

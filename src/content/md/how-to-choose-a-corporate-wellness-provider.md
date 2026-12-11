@@ -2,8 +2,8 @@
 
 > A buyer's guide for HR teams choosing a corporate wellness or employee health provider in India, with an RFP checklist on stated criteria.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/how-to-choose-a-corporate-wellness-provider
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/how-to-choose-a-corporate-wellness-provider
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -57,11 +57,11 @@ Weight what matters to you, score every provider on the same scale, and include 
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/specialist-access-and-second-opinions)
--   [Mental health first aid at work (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-first-aid)
--   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-providers)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/specialist-access-and-second-opinions)
+-   [Mental health first aid at work (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-first-aid)
+-   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-providers)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)

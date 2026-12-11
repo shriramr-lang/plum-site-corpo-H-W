@@ -2,8 +2,8 @@
 
 > Which health benefits to offer at each stage of company growth in India, from early startup to large enterprise, built in layers.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -28,7 +28,7 @@ OPD adoption rises with size: 9% of companies under 100 employees offer it, agai
 
 ## How to use this
 
-Start from where you are, add the next layer that most employees will use, and check usage before adding more. See [employee benefits benchmarks](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks) and the [Standard of Employee Benefits](https://www.plumhq.com/corporate-health-and-wellness/research/standard-of-employee-benefits).
+Start from where you are, add the next layer that most employees will use, and check usage before adding more. See [employee benefits benchmarks](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks) and the [Standard of Employee Benefits](https://www.plumhq.com/corporate-wellness/research/standard-of-employee-benefits).
 
 ### How Plum does this
 
@@ -40,11 +40,11 @@ Start from where you are, add the next layer that most employees will use, and c
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-startups)
--   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-smes)
--   [Employee healthcare for GCCs and MNCs in India (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-gccs-and-mncs)
--   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/types-of-employee-benefits)
--   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
--   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-startups)
+-   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-smes)
+-   [Employee healthcare for GCCs and MNCs in India (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-gccs-and-mncs)
+-   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-wellness/types-of-employee-benefits)
+-   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)
+-   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees)

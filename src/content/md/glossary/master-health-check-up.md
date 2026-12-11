@@ -2,8 +2,8 @@
 
 > Master health check-up: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/glossary/master-health-check-up
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/glossary/master-health-check-up
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -22,11 +22,11 @@
 
 ## Related
 
--   [Corporate wellness and health insurance glossary (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/glossary)
--   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/master-vs-executive-health-check-up)
--   [EAP (employee assistance programme) (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/eap)
--   [IPD (in-patient department) (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/ipd)
--   [TPA (third-party administrator) (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/tpa)
--   [Co-payment (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/co-payment)
--   [Room rent capping (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/room-rent-capping)
--   [Sum insured (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/sum-insured)
+-   [Corporate wellness and health insurance glossary (Hub page)](https://www.plumhq.com/corporate-wellness/glossary)
+-   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/master-vs-executive-health-check-up)
+-   [EAP (employee assistance programme) (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/eap)
+-   [IPD (in-patient department) (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/ipd)
+-   [TPA (third-party administrator) (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/tpa)
+-   [Co-payment (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/co-payment)
+-   [Room rent capping (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/room-rent-capping)
+-   [Sum insured (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/sum-insured)

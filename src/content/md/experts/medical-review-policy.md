@@ -2,8 +2,8 @@
 
 > How Plum's doctors review the health content in this guide, how often pages are updated, and how to report an error.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/experts/medical-review-policy
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/experts/medical-review-policy
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -42,5 +42,5 @@ It is general information for employers. Anyone with a health concern should spe
 
 ## Related
 
--   [Plum's doctors and clinical experts (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/experts)
--   [Ask the doctor: HR questions answered (Expert or trust page)](https://www.plumhq.com/corporate-health-and-wellness/experts/ask-the-doctor)
+-   [Plum's doctors and clinical experts (Hub page)](https://www.plumhq.com/corporate-wellness/experts)
+-   [Ask the doctor: HR questions answered (Expert or trust page)](https://www.plumhq.com/corporate-wellness/experts/ask-the-doctor)

@@ -2,8 +2,8 @@
 
 > Employee healthcare for GCCs and MNCs in India: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/for-gccs-and-mncs
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/for-gccs-and-mncs
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -35,11 +35,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
--   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-startups)
--   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-smes)
--   [Employee healthcare for manufacturing and plants (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-manufacturing)
--   [Employee healthcare for IT and tech companies (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-tech-companies)
--   [Employee healthcare for field and sales teams (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-field-teams)
--   [Employee healthcare for remote and hybrid teams (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-remote-teams)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)
+-   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-startups)
+-   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-smes)
+-   [Employee healthcare for manufacturing and plants (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-manufacturing)
+-   [Employee healthcare for IT and tech companies (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-tech-companies)
+-   [Employee healthcare for field and sales teams (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-field-teams)
+-   [Employee healthcare for remote and hybrid teams (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-remote-teams)

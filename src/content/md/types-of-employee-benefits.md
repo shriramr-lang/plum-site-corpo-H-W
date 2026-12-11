@@ -2,8 +2,8 @@
 
 > Every type of employee benefit in India, statutory and voluntary, with what each covers and how common it is.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/types-of-employee-benefits
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/types-of-employee-benefits
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -17,7 +17,7 @@
 | ESIC | Health cover for employees earning up to ₹21,000 a month | Code on Social Security, 2020 ([ESIC](https://esic.gov.in/coverage)) |
 | Gratuity | A lump sum on leaving after qualifying service | Code on Social Security, 2020 |
 | Maternity benefit | Up to 26 weeks' paid leave, crèche access | Code on Social Security, 2020 ([PIB](https://pib.gov.in/FactsheetDetails.aspx?Id=150473)) |
-| 40+ annual health check-up | Free for workers above 40, where the rules apply | OSH Code, 2020 ([the 40+ rule](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)) |
+| 40+ annual health check-up | Free for workers above 40, where the rules apply | OSH Code, 2020 ([the 40+ rule](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)) |
 
 [To do: Legal to review statutory list and thresholds]
 
@@ -39,7 +39,7 @@
 
 Among Indian companies, 16% offer OPD cover, 60% offer maternity cover and 14% offer group term life, against 60%, 95% and 30% of global startups in India (Plum State of Employee Benefits 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack)) [Verify].
 
-See [statutory vs voluntary benefits](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits) and [the health benefits stack by company size](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size).
+See [statutory vs voluntary benefits](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits) and [the health benefits stack by company size](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size).
 
 ### How Plum does this
 
@@ -51,11 +51,11 @@ See [statutory vs voluntary benefits](https://www.plumhq.com/corporate-health-an
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits)
--   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
--   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees)
--   [Health benefits for employees' parents (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/parents-health-cover-for-employees)
--   [Flexible benefits and health wallets, explained (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/flexible-benefits-and-health-wallets)
--   [Health benefits for frontline and blue-collar workers (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/benefits-for-blue-collar-workers)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits)
+-   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)
+-   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees)
+-   [Health benefits for employees' parents (Employee health benefits)](https://www.plumhq.com/corporate-wellness/parents-health-cover-for-employees)
+-   [Flexible benefits and health wallets, explained (Employee health benefits)](https://www.plumhq.com/corporate-wellness/flexible-benefits-and-health-wallets)
+-   [Health benefits for frontline and blue-collar workers (Employee health benefits)](https://www.plumhq.com/corporate-wellness/benefits-for-blue-collar-workers)

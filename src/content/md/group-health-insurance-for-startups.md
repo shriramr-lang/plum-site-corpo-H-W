@@ -2,8 +2,8 @@
 
 > How startups and small businesses in India can set up group health insurance: minimum group size, plan design on a budget, and what to add next.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-for-startups
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/group-health-insurance-for-startups
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -26,9 +26,9 @@ Most insurers need at least 7 employees for a group policy ([India Benefits Stac
 
 ## What to add next
 
-1.  **TeleHealth:** used every week, at a fixed cost per person ([TeleHealth guide](https://www.plumhq.com/corporate-health-and-wellness/telehealth)).
-2.  **Mental health support:** for founders and teams under pressure ([mental health guide](https://www.plumhq.com/corporate-health-and-wellness/mental-health)).
-3.  **Annual check-ups:** a core panel for everyone ([check-ups guide](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)).
+1.  **TeleHealth:** used every week, at a fixed cost per person ([TeleHealth guide](https://www.plumhq.com/corporate-wellness/telehealth)).
+2.  **Mental health support:** for founders and teams under pressure ([mental health guide](https://www.plumhq.com/corporate-wellness/mental-health)).
+3.  **Annual check-ups:** a core panel for everyone ([check-ups guide](https://www.plumhq.com/corporate-wellness/health-check-ups)).
 
 ## What small teams get wrong
 
@@ -36,7 +36,7 @@ Most insurers need at least 7 employees for a group policy ([India Benefits Stac
 -   Leaving out families, the reason many employees value cover.
 -   Never telling new joiners what they have.
 
-See [employee healthcare for startups](https://www.plumhq.com/corporate-health-and-wellness/for-startups).
+See [employee healthcare for startups](https://www.plumhq.com/corporate-wellness/for-startups).
 
 ### How Plum does this
 
@@ -48,11 +48,11 @@ See [employee healthcare for startups](https://www.plumhq.com/corporate-health-a
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-startups)
--   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-smes)
--   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/what-group-health-insurance-covers)
--   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-cost)
--   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/how-to-choose-group-health-insurance)
--   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-providers)
--   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/maternity-cover-group-health-insurance)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Employee healthcare for startups (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-startups)
+-   [Employee healthcare for small and mid-size businesses (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-smes)
+-   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers)
+-   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-cost)
+-   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-wellness/how-to-choose-group-health-insurance)
+-   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-providers)
+-   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance)

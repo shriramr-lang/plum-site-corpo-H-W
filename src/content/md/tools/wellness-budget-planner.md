@@ -2,8 +2,8 @@
 
 > Wellness budget planner: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/tools/wellness-budget-planner
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/tools/wellness-budget-planner
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -31,11 +31,11 @@
 
 ## Related
 
--   [Tools and calculators for HR (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/tools)
--   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/benefits-budget-planning)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
--   [40+ check-up rule checker (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/40-plus-rule-checker)
--   [Health check-up cost calculator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/health-check-up-cost-calculator)
--   [Health benefits usage benchmark (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/usage-benchmark)
--   [EAP usage calculator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/eap-usage-calculator)
--   [Group health insurance premium estimator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/premium-estimator)
+-   [Tools and calculators for HR (Hub page)](https://www.plumhq.com/corporate-wellness/tools)
+-   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/benefits-budget-planning)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)
+-   [40+ check-up rule checker (Tool)](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker)
+-   [Health check-up cost calculator (Tool)](https://www.plumhq.com/corporate-wellness/tools/health-check-up-cost-calculator)
+-   [Health benefits usage benchmark (Tool)](https://www.plumhq.com/corporate-wellness/tools/usage-benchmark)
+-   [EAP usage calculator (Tool)](https://www.plumhq.com/corporate-wellness/tools/eap-usage-calculator)
+-   [Group health insurance premium estimator (Tool)](https://www.plumhq.com/corporate-wellness/tools/premium-estimator)

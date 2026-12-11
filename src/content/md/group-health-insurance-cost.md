@@ -2,8 +2,8 @@
 
 > What drives the cost of group health insurance per employee in India: sum insured, family cover, age, claims, add-ons and GST, and how to compare quotes.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-cost
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/group-health-insurance-cost
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -33,7 +33,7 @@ The India median sum insured is ₹5 lakh, and MNCs and GCCs that cover parents 
 3.  Compare the terms, not just the price: caps, co-pays and waiting periods change what employees get.
 4.  Ask how claims are serviced: cashless speed and support.
 
-The [premium estimator](https://www.plumhq.com/corporate-health-and-wellness/tools/premium-estimator) will give a first estimate. [To do: Tool in Phase 2]
+The [premium estimator](https://www.plumhq.com/corporate-wellness/tools/premium-estimator) will give a first estimate. [To do: Tool in Phase 2]
 
 ### How Plum does this
 
@@ -45,11 +45,11 @@ The [premium estimator](https://www.plumhq.com/corporate-health-and-wellness/too
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Group health insurance premium estimator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/premium-estimator)
--   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/benefits-budget-planning)
--   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/what-group-health-insurance-covers)
--   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/how-to-choose-group-health-insurance)
--   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-providers)
--   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/maternity-cover-group-health-insurance)
--   [Sum insured, family floater and top-ups: plan design explained (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-plan-design)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Group health insurance premium estimator (Tool)](https://www.plumhq.com/corporate-wellness/tools/premium-estimator)
+-   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/benefits-budget-planning)
+-   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers)
+-   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-wellness/how-to-choose-group-health-insurance)
+-   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-providers)
+-   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance)
+-   [Sum insured, family floater and top-ups: plan design explained (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-plan-design)

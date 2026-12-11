@@ -2,8 +2,8 @@
 
 > What OPD benefits are, the ways to offer them (OPD insurance, TeleHealth, health wallets), how common they are in India, and how to choose.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -11,7 +11,7 @@
 
 ## Why OPD matters
 
-Most healthcare people use in a year is outpatient. Group health insurance pays for hospital stays, so without an OPD benefit, everyday care comes out of employees' pockets. See [OPD full form](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form).
+Most healthcare people use in a year is outpatient. Group health insurance pays for hospital stays, so without an OPD benefit, everyday care comes out of employees' pockets. See [OPD full form](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form).
 
 ## How common it is
 
@@ -32,7 +32,7 @@ Source: Plum data, via [India Benefits Stack](https://www.plumhq.com/india-benef
 | TeleHealth | Fast doctor access at a fixed cost | Tests and medicines only if included |
 | Health wallet | Employees choose what to spend on | Unused balances; tax treatment |
 
-Compare them in [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance).
+Compare them in [teleconsultation vs OPD insurance vs clinic visits](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance).
 
 ### How Plum does this
 
@@ -46,11 +46,11 @@ Compare them in [teleconsultation vs OPD insurance vs clinic visits](https://www
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form)
--   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-cost)
--   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/types-of-employee-benefits)
--   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits)
--   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
--   [Health benefits for employees' parents (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/parents-health-cover-for-employees)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form)
+-   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-cost)
+-   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-wellness/types-of-employee-benefits)
+-   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits)
+-   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)
+-   [Health benefits for employees' parents (Employee health benefits)](https://www.plumhq.com/corporate-wellness/parents-health-cover-for-employees)

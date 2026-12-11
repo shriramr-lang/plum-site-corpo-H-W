@@ -6,7 +6,7 @@ import { defineConfig } from 'astro/config';
 // adapter and switches `output` to 'server'. Its docs say not to declare any of
 // those here, so this file stays almost empty on purpose.
 //
-// Locally the npm scripts pass `--base /corporate-health-and-wellness`, so dev,
+// Locally the npm scripts pass `--base /corporate-wellness`, so dev,
 // preview and a static build reproduce the production URLs.
 //
 // No page has a `prerender` export: on Webflow Cloud every page renders on

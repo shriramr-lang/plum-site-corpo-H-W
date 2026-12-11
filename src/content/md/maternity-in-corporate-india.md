@@ -2,8 +2,8 @@
 
 > Plum DataLabs' Maternity in Corporate India edition, published November 2026: how Indian companies support new mothers, with the report's findings.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/maternity-in-corporate-india
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/maternity-in-corporate-india
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -23,9 +23,9 @@
 
 ## Related
 
--   [Maternity benefits in India: what the law requires](https://www.plumhq.com/corporate-health-and-wellness/maternity-benefits-in-india)
--   [Maternity cover in group health insurance](https://www.plumhq.com/corporate-health-and-wellness/maternity-cover-group-health-insurance)
--   [Women's health at work](https://www.plumhq.com/corporate-health-and-wellness#womens-health)
+-   [Maternity benefits in India: what the law requires](https://www.plumhq.com/corporate-wellness/maternity-benefits-in-india)
+-   [Maternity cover in group health insurance](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance)
+-   [Women's health at work](https://www.plumhq.com/corporate-wellness#womens-health)
 
 ### How Plum does this
 
@@ -37,10 +37,10 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Research and reports (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/research)
--   [Maternity benefits in India: what the law requires (Women's health at work)](https://www.plumhq.com/corporate-health-and-wellness/maternity-benefits-in-india)
--   [Fertility and IVF benefits for employees (Women's health at work)](https://www.plumhq.com/corporate-health-and-wellness/fertility-benefits)
--   [Menstrual leave policies in India (Women's health at work)](https://www.plumhq.com/corporate-health-and-wellness/menstrual-leave-policy)
--   [Menopause at work (Women's health at work)](https://www.plumhq.com/corporate-health-and-wellness/menopause-at-work)
--   [Returning to work after maternity (Women's health at work)](https://www.plumhq.com/corporate-health-and-wellness/return-to-work-after-maternity)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Research and reports (Hub page)](https://www.plumhq.com/corporate-wellness/research)
+-   [Maternity benefits in India: what the law requires (Women's health at work)](https://www.plumhq.com/corporate-wellness/maternity-benefits-in-india)
+-   [Fertility and IVF benefits for employees (Women's health at work)](https://www.plumhq.com/corporate-wellness/fertility-benefits)
+-   [Menstrual leave policies in India (Women's health at work)](https://www.plumhq.com/corporate-wellness/menstrual-leave-policy)
+-   [Menopause at work (Women's health at work)](https://www.plumhq.com/corporate-wellness/menopause-at-work)
+-   [Returning to work after maternity (Women's health at work)](https://www.plumhq.com/corporate-wellness/return-to-work-after-maternity)

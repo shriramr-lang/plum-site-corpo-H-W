@@ -2,8 +2,8 @@
 
 > The ROI of preventive healthcare: what we know: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/preventive-healthcare-roi
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/preventive-healthcare-roi
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -35,11 +35,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [The cost of employee healthcare in India (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/cost-of-employee-healthcare)
--   [Medical inflation in India, 2027 (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/medical-inflation-india)
--   [What drives group health claims (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/what-drives-group-health-claims)
--   [How to lower group health premiums without cutting cover (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/reduce-group-health-insurance-premium)
--   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/benefits-budget-planning)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-program-roi)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [The cost of employee healthcare in India (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/cost-of-employee-healthcare)
+-   [Medical inflation in India, 2027 (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/medical-inflation-india)
+-   [What drives group health claims (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/what-drives-group-health-claims)
+-   [How to lower group health premiums without cutting cover (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/reduce-group-health-insurance-premium)
+-   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/benefits-budget-planning)

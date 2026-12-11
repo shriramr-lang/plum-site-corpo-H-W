@@ -17,7 +17,7 @@
 
 ## Product decisions
 
-- [ ] Confirm the mount path `/corporate-health-and-wellness` (one constant in
+- [ ] Confirm the mount path `/corporate-wellness` (one constant in
       `src/lib/site.ts` plus the npm scripts and `scripts/check-build.mjs`) and that no
       Webflow page or CMS item already uses it.
 - [ ] The call to action goes to plumhq.com/get-quote. Swap in a HubSpot form if the
@@ -30,9 +30,9 @@
 
 - [ ] `REVIEW = false` in `src/lib/site.ts`; `npm run build && npm run check` ends “0 errors”.
 - [ ] GitHub branch for Webflow Cloud; Webflow Cloud app + environment, mount
-      `/corporate-health-and-wellness`; publish the Webflow site once.
-- [ ] `curl -sI "https://www.plumhq.com/corporate-health-and-wellness?cb=$RANDOM"` → 200.
-- [ ] robots.txt: `Sitemap: https://www.plumhq.com/corporate-health-and-wellness/sitemap.xml`.
+      `/corporate-wellness`; publish the Webflow site once.
+- [ ] `curl -sI "https://www.plumhq.com/corporate-wellness?cb=$RANDOM"` → 200.
+- [ ] robots.txt: `Sitemap: https://www.plumhq.com/corporate-wellness/sitemap.xml`.
 - [ ] Root llms.txt: add this guide. Publish the site.
 - [ ] Search Console: submit the sitemap, inspect the main guide, request indexing.
 - [ ] GTM: Custom Event trigger for `cta_click|ai_summary_click|share_click|search_select`

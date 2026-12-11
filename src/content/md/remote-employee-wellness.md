@@ -2,8 +2,8 @@
 
 > Wellness for remote and hybrid teams: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/remote-employee-wellness
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/remote-employee-wellness
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -35,11 +35,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Employee healthcare for remote and hybrid teams (Healthcare by company type)](https://www.plumhq.com/corporate-health-and-wellness/for-remote-teams)
--   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/telehealth)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
--   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Employee healthcare for remote and hybrid teams (Healthcare by company type)](https://www.plumhq.com/corporate-wellness/for-remote-teams)
+-   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-wellness/telehealth)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)
+-   [Measuring the ROI of a wellness program (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-program-roi)

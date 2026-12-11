@@ -2,8 +2,8 @@
 
 > The metrics HR should track for employee wellbeing programmes in India: usage, return rates, awareness and satisfaction, without tracking individuals.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/how-to-measure-employee-wellbeing
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/how-to-measure-employee-wellbeing
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -28,7 +28,7 @@ Over half of employees do not know what benefits they have, and 76% say the qual
 -   78% of employees who use Plum TeleHealth in a month come back (TeleHealth deck, Q1 FY27) [Verify].
 -   57.1% of people who start with a MindCare therapist come back for three or more sessions [Verify].
 
-Plum's [Used Benefits Report](https://www.plumhq.com/corporate-health-and-wellness/research/used-benefits-report) will publish usage benchmarks by service and company type.
+Plum's [Used Benefits Report](https://www.plumhq.com/corporate-wellness/research/used-benefits-report) will publish usage benchmarks by service and company type.
 
 ## Rules for measuring well
 
@@ -37,7 +37,7 @@ Plum's [Used Benefits Report](https://www.plumhq.com/corporate-health-and-wellne
 3.  **Look at returning users,** not only first-time use.
 4.  **Ask the people who do not use it** why not.
 
-See the [wellbeing survey template](https://www.plumhq.com/corporate-health-and-wellness/employee-wellbeing-survey) and [measuring the ROI of a wellness programme](https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi).
+See the [wellbeing survey template](https://www.plumhq.com/corporate-wellness/employee-wellbeing-survey) and [measuring the ROI of a wellness programme](https://www.plumhq.com/corporate-wellness/wellness-program-roi).
 
 ### How Plum does this
 
@@ -49,11 +49,11 @@ See the [wellbeing survey template](https://www.plumhq.com/corporate-health-and-
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/used-benefits-report)
--   [Health benefits usage benchmark (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/usage-benchmark)
--   [Employee wellbeing survey: questions and free template (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/employee-wellbeing-survey)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-wellness/research/used-benefits-report)
+-   [Health benefits usage benchmark (Tool)](https://www.plumhq.com/corporate-wellness/tools/usage-benchmark)
+-   [Employee wellbeing survey: questions and free template (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/employee-wellbeing-survey)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)

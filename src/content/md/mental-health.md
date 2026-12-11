@@ -2,8 +2,8 @@
 
 > How Indian employers can support mental health at work: what WHO recommends, EAPs versus therapy platforms, manager training, privacy and how to tell if…
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/mental-health
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/mental-health
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 6 minutes
 - General information, not legal, tax or medical advice.
 
@@ -30,7 +30,7 @@
 | Psychologist, therapist | A professional trained in psychological therapies | For ongoing support with a structured approach |
 | Psychiatrist | A medical doctor who can diagnose and prescribe | For conditions that may need medicine |
 | Burnout | An occupational phenomenon from chronic workplace stress that has not been managed, not a medical condition ([WHO](https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon)) | A work problem; fix the work, not only the person |
-| Mental health first aid | Training that helps colleagues notice distress and point people to help | Useful for managers; see [mental health first aid](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-first-aid) |
+| Mental health first aid | Training that helps colleagues notice distress and point people to help | Useful for managers; see [mental health first aid](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-first-aid) |
 
 ## What goes wrong
 
@@ -51,7 +51,7 @@
 | Languages and hours | Depends on the provider | One person's | Usually wide |
 | What HR sees | Usage reports | Whatever the counsellor shares | Usage, never session notes |
 
-Compare them in detail: [EAP vs in-house counsellor vs therapy platform](https://www.plumhq.com/corporate-health-and-wellness/mental-health/eap-vs-therapy-platform).
+Compare them in detail: [EAP vs in-house counsellor vs therapy platform](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform).
 
 ## Benchmarks from Plum data
 
@@ -79,20 +79,20 @@ Support is usually priced per employee per year, so cost stays flat as use grows
 
 ## How to roll it out
 
-1.  **Fix the work first:** look at workload, hours and manager behaviour (see [burnout](https://www.plumhq.com/corporate-health-and-wellness/mental-health/burnout-at-work)).
-2.  **Write a policy:** what support exists, confidentiality, leave and how to ask for help (see [policy guide](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-policy)).
+1.  **Fix the work first:** look at workload, hours and manager behaviour (see [burnout](https://www.plumhq.com/corporate-wellness/mental-health/burnout-at-work)).
+2.  **Write a policy:** what support exists, confidentiality, leave and how to ask for help (see [policy guide](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-policy)).
 3.  **Choose support people will use:** therapist choice, languages, hours and privacy.
 4.  **Train managers** to notice, ask and point people to help.
 5.  **Launch and repeat:** tell people it is free and private, and repeat at stressful moments of the year.
-6.  **Measure use:** how many people start, and how many come back (see [measuring support](https://www.plumhq.com/corporate-health-and-wellness/mental-health/measuring-mental-health-support)).
+6.  **Measure use:** how many people start, and how many come back (see [measuring support](https://www.plumhq.com/corporate-wellness/mental-health/measuring-mental-health-support)).
 
 ## The wider stack
 
--   [Part 1: the law](https://www.plumhq.com/corporate-health-and-wellness#the-law) for insurance cover and data privacy
--   [Part 4: TeleHealth](https://www.plumhq.com/corporate-health-and-wellness/telehealth), where many mental health questions first come up
--   [Part 8: building a programme](https://www.plumhq.com/corporate-health-and-wellness#programmes)
+-   [Part 1: the law](https://www.plumhq.com/corporate-wellness#the-law) for insurance cover and data privacy
+-   [Part 4: TeleHealth](https://www.plumhq.com/corporate-wellness/telehealth), where many mental health questions first come up
+-   [Part 8: building a programme](https://www.plumhq.com/corporate-wellness#programmes)
 
-**Coming in 2027:** Plum is working with HR leaders on [a report on workplace mental health in India](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-at-work-report). [To do: Final title and date]
+**Coming in 2027:** Plum is working with HR leaders on [a report on workplace mental health in India](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-at-work-report). [To do: Final title and date]
 
 ## Questions
 
@@ -118,7 +118,7 @@ Track how many people start and how many come back, and ask employees in surveys
 
 ### ### Should we offer mental health leave?
 
-Some companies do. See [mental health leave policies](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-leave).
+Some companies do. See [mental health leave policies](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-leave).
 
 ### How Plum does this
 
@@ -128,16 +128,16 @@ Some companies do. See [mental health leave policies](https://www.plumhq.com/cor
 
 ## Further reading
 
--   [What is an employee assistance programme (EAP)? (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/what-is-an-eap)
--   [EAP vs in-house counsellor vs therapy platform (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/eap-vs-therapy-platform)
--   [Burnout at work: signs, causes and what employers can do (Full draft)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/burnout-at-work)
--   [Workplace stress: causes and how to manage it (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/workplace-stress)
--   [A manager's guide to mental health conversations (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/manager-guide-mental-health)
--   [How to write a workplace mental health policy (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-policy)
--   [Mental health leave: policies and examples (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-leave)
--   [Measuring whether mental health support is used (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/measuring-mental-health-support)
--   [Why therapist fit matters (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/why-therapist-fit-matters)
--   [How to choose a mental health or EAP provider (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/how-to-choose-an-eap-provider)
--   [Mental health first aid at work (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-first-aid)
--   [Mental Health at Work: India Report 2027 (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-at-work-report)
--   [Therapists on workplace stress: interview series (Outline)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/therapist-interviews)
+-   [What is an employee assistance programme (EAP)? (Full draft)](https://www.plumhq.com/corporate-wellness/mental-health/what-is-an-eap)
+-   [EAP vs in-house counsellor vs therapy platform (Full draft)](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform)
+-   [Burnout at work: signs, causes and what employers can do (Full draft)](https://www.plumhq.com/corporate-wellness/mental-health/burnout-at-work)
+-   [Workplace stress: causes and how to manage it (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/workplace-stress)
+-   [A manager's guide to mental health conversations (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/manager-guide-mental-health)
+-   [How to write a workplace mental health policy (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-policy)
+-   [Mental health leave: policies and examples (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-leave)
+-   [Measuring whether mental health support is used (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/measuring-mental-health-support)
+-   [Why therapist fit matters (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/why-therapist-fit-matters)
+-   [How to choose a mental health or EAP provider (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/how-to-choose-an-eap-provider)
+-   [Mental health first aid at work (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-first-aid)
+-   [Mental Health at Work: India Report 2027 (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-at-work-report)
+-   [Therapists on workplace stress: interview series (Outline)](https://www.plumhq.com/corporate-wellness/mental-health/therapist-interviews)

@@ -2,8 +2,8 @@
 
 > What "employee benefit expenses" means in Indian company accounts, what it includes, and how health benefits are recorded.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/employee-benefit-expenses
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/employee-benefit-expenses
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -22,11 +22,11 @@ The accounting for employee benefits in India is set by Ind AS 19, Employee Bene
 
 ## Why it matters for health benefits
 
-Health benefits sit inside this line, usually under staff welfare. That makes them visible to finance teams at budget time, so HR should be ready to show what they deliver: usage, coverage and claims trends. See [planning the benefits budget](https://www.plumhq.com/corporate-health-and-wellness/benefits-budget-planning).
+Health benefits sit inside this line, usually under staff welfare. That makes them visible to finance teams at budget time, so HR should be ready to show what they deliver: usage, coverage and claims trends. See [planning the benefits budget](https://www.plumhq.com/corporate-wellness/benefits-budget-planning).
 
 ## Tax
 
-How health benefits are taxed for the company and the employee depends on the benefit. See [tax benefits of group health insurance](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-tax-benefits).
+How health benefits are taxed for the company and the employee depends on the benefit. See [tax benefits of group health insurance](https://www.plumhq.com/corporate-wellness/group-health-insurance-tax-benefits).
 
 ### How Plum does this
 
@@ -38,11 +38,11 @@ How health benefits are taxed for the company and the employee depends on the be
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [The cost of employee healthcare in India (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/cost-of-employee-healthcare)
--   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/types-of-employee-benefits)
--   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/statutory-vs-voluntary-benefits)
--   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/health-benefits-by-company-size)
--   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/employee-benefits-benchmarks)
--   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees)
--   [Health benefits for employees' parents (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/parents-health-cover-for-employees)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [The cost of employee healthcare in India (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/cost-of-employee-healthcare)
+-   [Types of employee benefits in India: the complete list (Employee health benefits)](https://www.plumhq.com/corporate-wellness/types-of-employee-benefits)
+-   [Statutory vs voluntary employee benefits in India (Employee health benefits)](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits)
+-   [The health benefits stack by company size (Employee health benefits)](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size)
+-   [Employee benefits benchmarks for India, 2027 (Employee health benefits)](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks)
+-   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees)
+-   [Health benefits for employees' parents (Employee health benefits)](https://www.plumhq.com/corporate-wellness/parents-health-cover-for-employees)

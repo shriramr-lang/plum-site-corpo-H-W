@@ -2,8 +2,8 @@
 
 > A comparison of three ways to give employees outpatient care in India: TeleHealth, OPD insurance cover and clinic visits paid by employees, on stated criteria.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -35,7 +35,7 @@
 3.  Do you want a fixed cost, or are you comfortable with a cost that follows use?
 4.  How much paperwork will employees put up with?
 
-See [how to choose a teleconsultation provider](https://www.plumhq.com/corporate-health-and-wellness/telehealth/how-to-choose-a-teleconsultation-provider) and [OPD benefits for employees](https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees).
+See [how to choose a teleconsultation provider](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider) and [OPD benefits for employees](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees).
 
 ### How Plum does this
 
@@ -45,11 +45,11 @@ See [how to choose a teleconsultation provider](https://www.plumhq.com/corporate
 
 ## Related
 
--   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/telehealth)
--   [OPD cover in health insurance, explained (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-cover-in-health-insurance)
--   [How to choose a teleconsultation provider for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
--   [What is teleconsultation, and is it allowed in India? (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-is-teleconsultation)
--   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form)
--   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/specialist-access-and-second-opinions)
--   [E-prescriptions, explained (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/e-prescriptions)
--   [Doctor on call for employees' families (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/doctor-on-call-for-families)
+-   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-wellness/telehealth)
+-   [OPD cover in health insurance, explained (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance)
+-   [How to choose a teleconsultation provider for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
+-   [What is teleconsultation, and is it allowed in India? (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/what-is-teleconsultation)
+-   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form)
+-   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/specialist-access-and-second-opinions)
+-   [E-prescriptions, explained (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/e-prescriptions)
+-   [Doctor on call for employees' families (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/doctor-on-call-for-families)

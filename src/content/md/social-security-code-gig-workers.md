@@ -2,8 +2,8 @@
 
 > Code on Social Security: health cover for gig workers: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/social-security-code-gig-workers
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/social-security-code-gig-workers
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -35,11 +35,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Health benefits for gig and contract workers (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/benefits-for-gig-workers)
--   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-codes-and-employee-health)
--   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained)
--   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker)
--   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-code-implementation-dates)
--   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/maternity-benefit-act-compliance)
--   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/esic-and-employee-health)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Health benefits for gig and contract workers (Employee health benefits)](https://www.plumhq.com/corporate-wellness/benefits-for-gig-workers)
+-   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-codes-and-employee-health)
+-   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/osh-code-explained)
+-   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker)
+-   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-code-implementation-dates)
+-   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/maternity-benefit-act-compliance)
+-   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/esic-and-employee-health)

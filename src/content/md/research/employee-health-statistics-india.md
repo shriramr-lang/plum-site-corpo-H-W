@@ -2,8 +2,8 @@
 
 > Sourced statistics on employee health in India: chronic disease, mental health, benefits coverage and claims, each with its source and year.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-statistics-india
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/research/employee-health-statistics-india
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -45,10 +45,10 @@
 
 ## Related
 
--   [Research and reports (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/research)
--   [Lifestyle diseases in India: what employers should know (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/lifestyle-diseases)
--   [Medical inflation in India, 2027 (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/medical-inflation-india)
--   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/used-benefits-report)
--   [The Standard of Employee Benefits 2026–27 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/standard-of-employee-benefits)
--   [Employee Health Report 2025 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-report)
--   [Methodology and data standards (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/methodology)
+-   [Research and reports (Hub page)](https://www.plumhq.com/corporate-wellness/research)
+-   [Lifestyle diseases in India: what employers should know (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/lifestyle-diseases)
+-   [Medical inflation in India, 2027 (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/medical-inflation-india)
+-   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-wellness/research/used-benefits-report)
+-   [The Standard of Employee Benefits 2026–27 (Research page)](https://www.plumhq.com/corporate-wellness/research/standard-of-employee-benefits)
+-   [Employee Health Report 2025 (Research page)](https://www.plumhq.com/corporate-wellness/research/employee-health-report)
+-   [Methodology and data standards (Research page)](https://www.plumhq.com/corporate-wellness/research/methodology)

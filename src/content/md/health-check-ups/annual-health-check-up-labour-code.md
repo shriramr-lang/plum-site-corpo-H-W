@@ -2,8 +2,8 @@
 
 > Whether employers in India must provide free annual health check-ups for employees above 40 under the labour codes, who it applies to, and what to do.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -25,10 +25,10 @@ For most private offices and factories, the state government writes the rules. W
 | --- | --- |
 | Dock work or building and construction | Required under the central rules |
 | Mines | Medical examinations under the mines provisions |
-| Offices and factories | Your state's OSH rules; check the [state tracker](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker) |
+| Offices and factories | Your state's OSH rules; check the [state tracker](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker) |
 | Not required where you are | Still good practice, and many employees expect it |
 
-Run the [40+ rule checker](https://www.plumhq.com/corporate-health-and-wellness/tools/40-plus-rule-checker) for each location.
+Run the [40+ rule checker](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker) for each location.
 
 ## Who pays
 
@@ -38,8 +38,8 @@ Where the rule applies, the employer pays and the check-up is free to the worker
 
 1.  Count employees aged 40 and above at each location.
 2.  Check which rules apply at each location.
-3.  Choose a test panel with a doctor ([tests by age](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)).
-4.  Choose camps, labs or home collection ([options compared](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)).
+3.  Choose a test panel with a doctor ([tests by age](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)).
+4.  Choose camps, labs or home collection ([options compared](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)).
 5.  Keep completion records, never results, in HR systems.
 
 ### How Plum does this
@@ -50,11 +50,11 @@ Where the rule applies, the employer pays and the check-up is free to the worker
 
 ## Related
 
--   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)
--   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker)
--   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained)
--   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-tests-by-age)
--   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/preventive-health-check-up)
--   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/master-vs-executive-health-check-up)
--   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
--   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/corporate-health-check-up-packages)
+-   [Annual health check-ups for employees: the India guide (Stack guide)](https://www.plumhq.com/corporate-wellness/health-check-ups)
+-   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker)
+-   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/osh-code-explained)
+-   [What a good health check-up includes, by age (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age)
+-   [Preventive health check-ups, explained (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/preventive-health-check-up)
+-   [Master vs executive vs full body check-up: what is the difference? (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/master-vs-executive-health-check-up)
+-   [Health check-up camps vs lab visits vs home collection (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-camps-vs-lab-visits)
+-   [Corporate health check-up packages and costs (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/corporate-health-check-up-packages)

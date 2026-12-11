@@ -188,4 +188,17 @@
       if (skip) skip.focus({ preventScroll: true });
     });
   }
+
+  // Checklists (.chk) can be ticked off while reading; nothing is stored.
+  document.querySelectorAll('.chk').forEach(function (li) {
+    li.setAttribute('role', 'checkbox');
+    li.setAttribute('aria-checked', 'false');
+    li.tabIndex = 0;
+    function toggle() {
+      var on = li.classList.toggle('is-done');
+      li.setAttribute('aria-checked', on ? 'true' : 'false');
+    }
+    li.addEventListener('click', function (e) { if (!e.target.closest('a')) toggle(); });
+    li.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); } });
+  });
 })();

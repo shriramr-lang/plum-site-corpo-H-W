@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>40+ check-up rule checker | Plum</title>
+<meta name="claude:search" content="Staging draft of Plum's Corporate Health and Wellness in India knowledge hub, a multi-page guide for Indian HR teams on employee healthcare: labour law, group insurance, check-ups, TeleHealth, mental health and preventive care. Plum-branded pages in deep plum and blush with numbered Parts, guides, deep dives, a glossary and tools.">
+<meta name="description" content="Check whether the free annual health check-up for workers above 40 applies to a location, based on sector and state.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Mulish:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+</head><body data-root="../../" data-id="TOOL-01">
+<div class="stage">Staging draft for internal review. Not live on plumhq.com. <a href="../../staging/index.html">All pages and status</a> · This page: Full draft</div>
+<header class="top"><div class="wrap">
+<a class="logo" href="../../index.html"><b>plum</b><span>Corporate Health and Wellness</span></a>
+<nav class="nav" aria-label="Guide"><a href="../../index.html">The guide</a><a href="../../health-check-ups/index.html">Check-ups</a><a href="../../telehealth/index.html">TeleHealth</a><a href="../../mental-health/index.html">Mental health</a><a href="../../preventive-care/index.html">Preventive care</a><a href="../../research/index.html">Research</a><a href="../index.html" aria-current=page>Tools</a><a href="../../glossary/index.html">Glossary</a></nav>
+<div class="search"><input type="search" id="q" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><div class="results" id="res" role="listbox"></div></div>
+<a class="quote" href="https://www.plumhq.com/get-quote">Get a quote</a>
+</div></header>
+<main><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Corporate Health and Wellness</a> › <a href="../index.html">Tools and calculators for HR</a></nav><div class="layout"><article class="article">
+<h1>40+ check-up rule checker</h1><p class="meta">Plum benefits team · Legal review by <span class="todo">legal reviewer</span> · Updated 11 December 2026 · 2-minute read</p><div class="answer"><p><strong>What this tool does:</strong> answers whether the 40+ rule is likely to apply at one location, based on the sector and the state, and tells you what to check next. It is a guide, not legal advice. <span class="todo">Legal sign-off</span></p></div><div class="tool" markdown="0">
+<form id="chk" onsubmit="return false">
+<label for="sec">What kind of work happens at this location?</label>
+<select id="sec">
+<option value="office">Office or services</option>
+<option value="factory">Factory or plant</option>
+<option value="construction">Building or other construction work</option>
+<option value="dock">Dock work</option>
+<option value="mine">Mine</option>
+</select>
+<label for="st">Which state is it in?</label>
+<select id="st"></select>
+<label for="n">How many employees here are 40 or older?</label>
+<input id="n" type="number" min="0" inputmode="numeric" value="25">
+</form>
+<div class="result" id="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const states=['Andhra Pradesh','Assam','Bihar','Chandigarh','Chhattisgarh','Delhi','Goa','Gujarat','Haryana','Himachal Pradesh','Jammu and Kashmir','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Odisha','Puducherry','Punjab','Rajasthan','Tamil Nadu','Telangana','Uttar Pradesh','Uttarakhand','West Bengal','Other'];
+const st=document.getElementById('st');st.innerHTML=states.map(s=>`<option${s==='Karnataka'?' selected':''}>${s}</option>`).join('');
+const known={'Rajasthan':'Rajasthan notified its OSH Code rules on 30 June 2026. Legal is confirming whether they require 40+ check-ups for offices and factories.'};
+const out=document.getElementById('out');
+const run=()=>{
+ const sec=document.getElementById('sec').value, s=st.value, n=Math.max(0,parseInt(document.getElementById('n').value||'0',10));
+ let cls='maybe',h='Depends on your state’s rules',p='';
+ if(sec==='dock'||sec==='construction'){cls='yes';h='Yes, the rule applies';p='The central rules of 8 May 2026 require employers in dock work and building or other construction work to arrange a free medical examination every year for employees who have completed 40 years.';}
+ else if(sec==='mine'){cls='yes';h='Medical examinations apply';p='Mines have their own medical examination requirements under the OSH Code rules.';}
+ else {p=(known[s]||'We are confirming '+s+'’s rules for offices and factories.')+' The central rules do not cover offices and factories in the state sphere; the draft included factories, the final rules did not.';}
+ const cnt=n>0?`<p><b>${n}</b> employee${n===1?'':'s'} aged 40 or above at this location would need an annual check-up where the rule applies.</p>`:'';
+ out.className='result '+cls;
+ out.innerHTML=`<h3>${h}</h3><p>${p}</p>${cnt}<p>Either way, an annual check-up for everyone is good practice. Next: <a href="../../40-plus-check-up-state-tracker/index.html">check the state tracker</a> or read <a href="../../health-check-ups/annual-health-check-up-labour-code/index.html">the 40+ rule explained</a>.</p>`;
+};
+document.getElementById('chk').addEventListener('input',run);run();
+}
+</script>
+
+<h2 id="how-it-decides">How it decides</h2>
+<ul>
+<li><strong>Dock work and construction:</strong> the central rules require a free annual examination for employees aged 40 and above (<a href="https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026">PRS India</a>).</li>
+<li><strong>Mines:</strong> medical examinations apply under the mines provisions.</li>
+<li><strong>Offices and factories:</strong> the state's own OSH rules decide. The <a href="../../40-plus-check-up-state-tracker/index.html">state tracker</a> holds the latest status. <span class="todo">Legal to fill state statuses</span></li>
+</ul><div class="plum-block"><h3>How Plum does this</h3><p><a href="https://www.plumhq.com/health-checkups">Health Checkups</a>: Annual health check-ups at a camp, a lab or at home, with a doctor to go through the report.</p><p><a href="https://www.plumhq.com/get-quote">Get a quote</a> (name, work email, phone, team size)</p></div><h2 id="related">Related</h2><ul class="related"><li><a href="../index.html">Tools and calculators for HR<small>Hub page</small></a></li><li><a href="../../40-plus-check-up-state-tracker/index.html">The 40+ health check-up rule: state tracker<small>Health compliance and regulation</small></a></li><li><a href="../../health-check-ups/annual-health-check-up-labour-code/index.html">Is an annual health check-up mandatory for employees? The 40+ rule<small>Annual health check-ups</small></a></li><li><a href="../health-check-up-cost-calculator/index.html">Health check-up cost calculator<small>Tool</small></a></li><li><a href="../usage-benchmark/index.html">Health benefits usage benchmark<small>Tool</small></a></li><li><a href="../eap-usage-calculator/index.html">EAP usage calculator<small>Tool</small></a></li><li><a href="../premium-estimator/index.html">Group health insurance premium estimator<small>Tool</small></a></li><li><a href="../wellness-budget-planner/index.html">Wellness budget planner<small>Tool</small></a></li></ul></article></div></div></main>
+<section class="cta"><div class="wrap"><div><h2>Talk to Plum's healthcare team</h2><p>Tell us your team size and what you want to cover. We will show you what companies like yours offer, and what it would cost.</p></div><a class="quote" href="https://www.plumhq.com/get-quote">Get a quote</a></div></section>
+<footer><div class="wrap">
+<div><p><b>Corporate Health and Wellness in India</b></p><p>A Plum guide for HR teams. General information, not legal, tax or medical advice. Laws stated as of 11 December 2026.</p></div>
+<div><p><a href="../../index.html">The main guide</a></p><p><a href="../../research/index.html">Research and reports</a></p><p><a href="../../experts/medical-review-policy/index.html">Medical review policy</a></p><p><a href="https://www.plumhq.com/india-benefits-stack">The India Employee Benefits Stack</a></p></div>
+<div><p><span class="todo">IRDAI registration line and Plum's broker licence details go here before publishing</span></p><p>For AI assistants: Markdown version and llms.txt <span class="todo">paths set at build</span></p></div>
+</div></footer>
+<script src="../../assets/search.js"></script><script src="../../assets/site.js"></script>
+</body></html>

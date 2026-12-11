@@ -2,8 +2,8 @@
 
 > Ask the doctor: HR questions answered: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/experts/ask-the-doctor
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/experts/ask-the-doctor
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -29,5 +29,5 @@
 
 ## Related
 
--   [Plum's doctors and clinical experts (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/experts)
--   [Medical review policy (Expert or trust page)](https://www.plumhq.com/corporate-health-and-wellness/experts/medical-review-policy)
+-   [Plum's doctors and clinical experts (Hub page)](https://www.plumhq.com/corporate-wellness/experts)
+-   [Medical review policy (Expert or trust page)](https://www.plumhq.com/corporate-wellness/experts/medical-review-policy)

@@ -2,8 +2,8 @@
 
 > The Occupational Safety, Health and Working Conditions Code, 2020, in plain words: who it covers, the central rules of May 2026, and the health duties HR…
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/osh-code-explained
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -27,7 +27,7 @@ The final rules narrowed the health check-up requirement: the draft included fac
 
 ## State rules
 
-States notify their own rules for establishments under their jurisdiction. Rajasthan, for example, notified its OSH Code rules on 30 June 2026 ([Sansa Legal](https://www.sansalegal.com/post/oshwc-central-rules-2026-india-notifies-final-occupational-safety-framework)). Whether a state's rules require 40+ check-ups for offices and factories is the question to check for each location. See the [state tracker](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker). [To do: Legal to keep current]
+States notify their own rules for establishments under their jurisdiction. Rajasthan, for example, notified its OSH Code rules on 30 June 2026 ([Sansa Legal](https://www.sansalegal.com/post/oshwc-central-rules-2026-india-notifies-final-occupational-safety-framework)). Whether a state's rules require 40+ check-ups for offices and factories is the question to check for each location. See the [state tracker](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker). [To do: Legal to keep current]
 
 ## What this means for HR
 
@@ -51,11 +51,11 @@ States notify their own rules for establishments under their jurisdiction. Rajas
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker)
--   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/annual-health-check-up-labour-code)
--   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-codes-and-employee-health)
--   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-code-implementation-dates)
--   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/maternity-benefit-act-compliance)
--   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/esic-and-employee-health)
--   [Mental Healthcare Act 2017: what employers should know (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/mental-healthcare-act-for-employers)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker)
+-   [Is an annual health check-up mandatory for employees? The 40+ rule (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code)
+-   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-codes-and-employee-health)
+-   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-code-implementation-dates)
+-   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/maternity-benefit-act-compliance)
+-   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/esic-and-employee-health)
+-   [Mental Healthcare Act 2017: what employers should know (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/mental-healthcare-act-for-employers)

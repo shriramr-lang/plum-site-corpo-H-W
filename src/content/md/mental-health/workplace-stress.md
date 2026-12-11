@@ -2,8 +2,8 @@
 
 > Workplace stress: causes and how to manage it: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/mental-health/workplace-stress
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/mental-health/workplace-stress
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -33,11 +33,11 @@
 
 ## Related
 
--   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/mental-health)
--   [Burnout at work: signs, causes and what employers can do (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/burnout-at-work)
--   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health)
--   [What is an employee assistance programme (EAP)? (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/what-is-an-eap)
--   [EAP vs in-house counsellor vs therapy platform (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/eap-vs-therapy-platform)
--   [A manager's guide to mental health conversations (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/manager-guide-mental-health)
--   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-policy)
--   [Mental health leave: policies and examples (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-leave)
+-   [Mental health at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/mental-health)
+-   [Burnout at work: signs, causes and what employers can do (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/burnout-at-work)
+-   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health)
+-   [What is an employee assistance programme (EAP)? (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/what-is-an-eap)
+-   [EAP vs in-house counsellor vs therapy platform (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform)
+-   [A manager's guide to mental health conversations (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/manager-guide-mental-health)
+-   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-policy)
+-   [Mental health leave: policies and examples (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-leave)

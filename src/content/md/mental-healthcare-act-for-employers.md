@@ -2,8 +2,8 @@
 
 > Mental Healthcare Act 2017: what employers should know: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/mental-healthcare-act-for-employers
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/mental-healthcare-act-for-employers
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -33,11 +33,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/mental-health-policy)
--   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-codes-and-employee-health)
--   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/osh-code-explained)
--   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/40-plus-check-up-state-tracker)
--   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/labour-code-implementation-dates)
--   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/maternity-benefit-act-compliance)
--   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-health-and-wellness/esic-and-employee-health)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [How to write a workplace mental health policy (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-policy)
+-   [The labour codes and employee health: what HR must do (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-codes-and-employee-health)
+-   [The OSH Code, explained for HR (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/osh-code-explained)
+-   [The 40+ health check-up rule: state tracker (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker)
+-   [Labour code implementation dates by state (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/labour-code-implementation-dates)
+-   [Maternity Benefit Act: employer compliance (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/maternity-benefit-act-compliance)
+-   [ESIC and employee health (Health compliance and regulation)](https://www.plumhq.com/corporate-wellness/esic-and-employee-health)

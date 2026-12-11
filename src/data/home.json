@@ -1,10 +1,10 @@
 {
- "title": "Corporate Health and Wellness in India: the complete guide",
- "ownDescription": "Everything HR needs on employee healthcare in India: the labour codes, group insurance, check-ups, TeleHealth, mental health and preventive care.",
+ "title": "Corporate Wellness Programs in India: The Complete Guide",
+ "ownDescription": "How to build a corporate wellness program in India that employees use: the labour codes, insurance, check-ups, TeleHealth, mental health, costs and ROI.",
  "h1": "Corporate <em>Health and Wellness</em> in India",
  "h1Text": "Corporate Health and Wellness in India",
- "lede": "The complete guide for Indian HR teams: what the law asks of you, what to offer, what it costs, and how to get people to use it.",
- "meta": "By <span class=\"todo\">Name, role</span>, Plum · Medically reviewed by <span class=\"todo\">doctor reviewer</span> · Updated 11 December 2026 · 45-minute read · Built on Plum data from 15,312 health plans and 5.2 lakh claims (<a href=\"https://www.plumhq.com/standard-of-employee-benefits\">The Standard of Employee Benefits 2026–27</a>)",
+ "lede": "The complete guide for Indian HR teams building a corporate wellness program: what the law asks of you, what to offer, what it costs, and how to get people to use it.",
+ "meta": "By <span class=\"todo\">Name, role</span>, Plum · Medically reviewed by <span class=\"todo\">doctor reviewer</span> · Updated 11 December 2026 · 17-minute read · Built on Plum data from 15,312 health plans and 5.2 lakh claims (<a href=\"https://www.plumhq.com/standard-of-employee-benefits\">The Standard of Employee Benefits 2026–27</a>)",
  "stats": [
   {
    "value": "11.4% · 35.5%",
@@ -148,7 +148,27 @@
  "faq": [
   {
    "q": "What is corporate wellness?",
-   "a": "The health support an employer gives beyond salary: insurance, check-ups, doctor access, mental health and preventive care, and the policies that make people use them. See Part 8."
+   "a": "The health support an employer gives beyond salary (insurance, check-ups, doctor access, mental health and preventive care) and the habits that make people use it. A corporate wellness program is how a company puts that support together. See Part 8."
+  },
+  {
+   "q": "What should a corporate wellness program in India include?",
+   "a": "Five layers on a legal floor: group health insurance, annual check-ups, TeleHealth, mental health support and preventive care, on top of maternity and the other duties the labour codes set. Add lifestyle activities and flexible benefits once those layers are used. See Part 8."
+  },
+  {
+   "q": "How much does a corporate wellness program cost in India?",
+   "a": "It depends on who you cover, which layers you add, how check-ups are delivered and whether services are priced per employee or by usage; group health premiums also carry 18% GST. The wellness budget planner gives a first estimate. See Part 8."
+  },
+  {
+   "q": "Do corporate wellness programs deliver a return on investment?",
+   "a": "The largest randomised trials found few measurable savings in the first year or two. Judge a program first by usage and follow-up, and expect savings on claims to come later. See Part 8."
+  },
+  {
+   "q": "How do you get employees to use a wellness program?",
+   "a": "Tell people what they have and that it is private, remind them at the moments they need care, include their families, and name one owner who reviews usage every month. See Part 8."
+  },
+  {
+   "q": "How do you choose a corporate wellness provider?",
+   "a": "Ask every provider the same questions: who the doctors are, what happens after an abnormal result, what HR can see, who is covered and what usage similar clients see. See Part 8."
   },
   {
    "q": "Is an annual health check-up mandatory for employees in India?",
@@ -187,9 +207,9 @@
    "a": "Group health insurance for employees and families, then TeleHealth and mental health support. See Part 9."
   }
  ],
- "words": 2468,
- "minutes": 45,
- "description": "Everything HR needs on employee healthcare in India: the labour codes, group insurance, check-ups, TeleHealth, mental health and preventive care.",
+ "words": 3762,
+ "minutes": 17,
+ "description": "How to build a corporate wellness program in India that employees use: the labour codes, insurance, check-ups, TeleHealth, mental health, costs and ROI.",
  "parts": [
   {
    "part": "Part 8",

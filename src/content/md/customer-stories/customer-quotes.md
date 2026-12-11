@@ -2,8 +2,8 @@
 
 > Customer quotes library: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/customer-stories/customer-quotes
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/customer-stories/customer-quotes
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -23,7 +23,7 @@
 
 ## Related
 
--   [Customer stories (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/customer-stories)
--   [Case study: a check-up programme with high uptake (Customer story)](https://www.plumhq.com/corporate-health-and-wellness/customer-stories/check-up-case-study)
--   [Case study: TeleHealth that employees use (Customer story)](https://www.plumhq.com/corporate-health-and-wellness/customer-stories/telehealth-case-study)
--   [Case study: a MindCare rollout (Customer story)](https://www.plumhq.com/corporate-health-and-wellness/customer-stories/mindcare-case-study)
+-   [Customer stories (Hub page)](https://www.plumhq.com/corporate-wellness/customer-stories)
+-   [Case study: a check-up programme with high uptake (Customer story)](https://www.plumhq.com/corporate-wellness/customer-stories/check-up-case-study)
+-   [Case study: TeleHealth that employees use (Customer story)](https://www.plumhq.com/corporate-wellness/customer-stories/telehealth-case-study)
+-   [Case study: a MindCare rollout (Customer story)](https://www.plumhq.com/corporate-wellness/customer-stories/mindcare-case-study)

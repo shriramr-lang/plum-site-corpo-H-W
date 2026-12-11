@@ -2,8 +2,8 @@
 
 > Group vs individual health insurance: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/group-vs-individual-health-insurance
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/group-vs-individual-health-insurance
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -34,11 +34,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [What happens to cover when an employee leaves: portability (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-portability)
--   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/what-group-health-insurance-covers)
--   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-cost)
--   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/how-to-choose-group-health-insurance)
--   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-providers)
--   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/maternity-cover-group-health-insurance)
--   [Sum insured, family floater and top-ups: plan design explained (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-plan-design)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [What happens to cover when an employee leaves: portability (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-portability)
+-   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers)
+-   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-cost)
+-   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-wellness/how-to-choose-group-health-insurance)
+-   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-providers)
+-   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance)
+-   [Sum insured, family floater and top-ups: plan design explained (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-plan-design)

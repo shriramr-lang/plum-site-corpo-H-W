@@ -2,8 +2,8 @@
 
 > Step challenges and activity programmes that work: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/preventive-care/workplace-fitness-challenges
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/preventive-care/workplace-fitness-challenges
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -27,11 +27,11 @@
 
 ## Related
 
--   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [Diabetes in the workforce: what employers can do (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/diabetes-at-work)
--   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/heart-health-at-work)
--   [Office ergonomics and back pain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/office-ergonomics)
--   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/eye-strain-at-work)
--   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/shift-work-and-health)
--   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health)
+-   [Preventive care at work: the India guide for employers (Stack guide)](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [Diabetes in the workforce: what employers can do (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/diabetes-at-work)
+-   [Hypertension and heart health at work (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/heart-health-at-work)
+-   [Office ergonomics and back pain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/office-ergonomics)
+-   [Screen time and eye strain (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/eye-strain-at-work)
+-   [Sleep, shift work and health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/shift-work-and-health)
+-   [Air pollution and employee health (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health)

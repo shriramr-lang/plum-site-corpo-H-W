@@ -2,8 +2,8 @@
 
 > How employers can find and follow up chronic health risks such as diabetes, hypertension and high cholesterol, with check-ups, doctor follow-up and chronic…
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/preventive-care
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/preventive-care
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 5 minutes
 - General information, not legal, tax or medical advice.
 
@@ -71,7 +71,7 @@ Source: ICMR-INDIAB national study, published in The Lancet Diabetes & Endocrino
 
 ## Beyond the clinic
 
-Preventive care also covers the conditions of work: [ergonomics and back pain](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/office-ergonomics), [screen time and eye strain](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/eye-strain-at-work), [sleep and shift work](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/shift-work-and-health), [air pollution](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health), [nutrition](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/nutrition-at-work), [activity programmes](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/workplace-fitness-challenges), [vaccination drives](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/corporate-vaccination-drive) and [seasonal illnesses such as dengue](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/seasonal-health-at-work).
+Preventive care also covers the conditions of work: [ergonomics and back pain](https://www.plumhq.com/corporate-wellness/preventive-care/office-ergonomics), [screen time and eye strain](https://www.plumhq.com/corporate-wellness/preventive-care/eye-strain-at-work), [sleep and shift work](https://www.plumhq.com/corporate-wellness/preventive-care/shift-work-and-health), [air pollution](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health), [nutrition](https://www.plumhq.com/corporate-wellness/preventive-care/nutrition-at-work), [activity programmes](https://www.plumhq.com/corporate-wellness/preventive-care/workplace-fitness-challenges), [vaccination drives](https://www.plumhq.com/corporate-wellness/preventive-care/corporate-vaccination-drive) and [seasonal illnesses such as dengue](https://www.plumhq.com/corporate-wellness/preventive-care/seasonal-health-at-work).
 
 ## By company type
 
@@ -82,17 +82,17 @@ Preventive care also covers the conditions of work: [ergonomics and back pain](h
 
 ## How to roll it out
 
-1.  **Screen** everyone who wants it, not only those above 40 ([check-ups guide](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)).
+1.  **Screen** everyone who wants it, not only those above 40 ([check-ups guide](https://www.plumhq.com/corporate-wellness/health-check-ups)).
 2.  **Flag risk:** a doctor reads every report and tells each person what it means.
-3.  **Follow up:** people at risk get a plan, reminders and a doctor to call ([TeleHealth](https://www.plumhq.com/corporate-health-and-wellness/telehealth)).
-4.  **Manage:** people with a condition get ongoing care if they opt in ([chronic care programmes](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/chronic-disease-management-program)).
+3.  **Follow up:** people at risk get a plan, reminders and a doctor to call ([TeleHealth](https://www.plumhq.com/corporate-wellness/telehealth)).
+4.  **Manage:** people with a condition get ongoing care if they opt in ([chronic care programmes](https://www.plumhq.com/corporate-wellness/preventive-care/chronic-disease-management-program)).
 5.  **Measure participation:** how many screened, followed up and enrolled; never who.
 
 ## The wider stack
 
--   [Part 3: check-ups](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups) to find risk
--   [Part 4: TeleHealth](https://www.plumhq.com/corporate-health-and-wellness/telehealth) for follow-up
--   [Part 10: costs](https://www.plumhq.com/corporate-health-and-wellness#costs) for what chronic conditions do to claims
+-   [Part 3: check-ups](https://www.plumhq.com/corporate-wellness/health-check-ups) to find risk
+-   [Part 4: TeleHealth](https://www.plumhq.com/corporate-wellness/telehealth) for follow-up
+-   [Part 10: costs](https://www.plumhq.com/corporate-wellness#costs) for what chronic conditions do to claims
 
 ## Questions
 
@@ -110,7 +110,7 @@ No. HR should see only how many people take part.
 
 ### ### Does preventive care reduce insurance costs?
 
-The evidence is mixed and effects take years. See [the ROI of preventive healthcare](https://www.plumhq.com/corporate-health-and-wellness/preventive-healthcare-roi). [To do: Source needed]
+The evidence is mixed and effects take years. See [the ROI of preventive healthcare](https://www.plumhq.com/corporate-wellness/preventive-healthcare-roi). [To do: Source needed]
 
 ### ### What is the first thing to do?
 
@@ -128,15 +128,15 @@ Make sure every check-up report gets explained by a doctor, with a next step for
 
 ## Further reading
 
--   [Diabetes in the workforce: what employers can do (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/diabetes-at-work)
--   [Hypertension and heart health at work (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/heart-health-at-work)
--   [Office ergonomics and back pain (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/office-ergonomics)
--   [Screen time and eye strain (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/eye-strain-at-work)
--   [Sleep, shift work and health (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/shift-work-and-health)
--   [Air pollution and employee health (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/air-pollution-and-employee-health)
--   [Nutrition at work: canteens, snacks and policies (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/nutrition-at-work)
--   [Step challenges and activity programmes that work (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/workplace-fitness-challenges)
--   [Chronic condition management programmes (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/chronic-disease-management-program)
--   [Vaccination drives at work (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/corporate-vaccination-drive)
--   [Lifestyle diseases in India: what employers should know (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/lifestyle-diseases)
--   [Seasonal health: monsoon, dengue and flu (Outline)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/seasonal-health-at-work)
+-   [Diabetes in the workforce: what employers can do (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/diabetes-at-work)
+-   [Hypertension and heart health at work (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/heart-health-at-work)
+-   [Office ergonomics and back pain (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/office-ergonomics)
+-   [Screen time and eye strain (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/eye-strain-at-work)
+-   [Sleep, shift work and health (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/shift-work-and-health)
+-   [Air pollution and employee health (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/air-pollution-and-employee-health)
+-   [Nutrition at work: canteens, snacks and policies (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/nutrition-at-work)
+-   [Step challenges and activity programmes that work (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/workplace-fitness-challenges)
+-   [Chronic condition management programmes (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/chronic-disease-management-program)
+-   [Vaccination drives at work (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/corporate-vaccination-drive)
+-   [Lifestyle diseases in India: what employers should know (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/lifestyle-diseases)
+-   [Seasonal health: monsoon, dengue and flu (Outline)](https://www.plumhq.com/corporate-wellness/preventive-care/seasonal-health-at-work)

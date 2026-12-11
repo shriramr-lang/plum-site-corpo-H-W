@@ -2,8 +2,8 @@
 
 > What drives group health insurance claims in India, by who claims and why, using Plum's claims data, and what employers can do about it.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/what-drives-group-health-claims
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/what-drives-group-health-claims
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -39,7 +39,7 @@ Source for both tables: Plum claims data, 18,000+ claims, January 2023 to Januar
 4.  **Catch problems early:** check-ups and TeleHealth for the outpatient care that can prevent admissions.
 5.  **Use a corporate buffer** for rare large claims instead of raising everyone's sum insured.
 
-See [lowering premiums without cutting cover](https://www.plumhq.com/corporate-health-and-wellness/reduce-group-health-insurance-premium).
+See [lowering premiums without cutting cover](https://www.plumhq.com/corporate-wellness/reduce-group-health-insurance-premium).
 
 ### How Plum does this
 
@@ -53,10 +53,10 @@ See [lowering premiums without cutting cover](https://www.plumhq.com/corporate-h
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [Chronic condition management programmes (Preventive care and chronic health)](https://www.plumhq.com/corporate-health-and-wellness/preventive-care/chronic-disease-management-program)
--   [How to lower group health premiums without cutting cover (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/reduce-group-health-insurance-premium)
--   [The cost of employee healthcare in India (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/cost-of-employee-healthcare)
--   [Medical inflation in India, 2027 (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/medical-inflation-india)
--   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/benefits-budget-planning)
--   [The ROI of preventive healthcare: what we know (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/preventive-healthcare-roi)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [Chronic condition management programmes (Preventive care and chronic health)](https://www.plumhq.com/corporate-wellness/preventive-care/chronic-disease-management-program)
+-   [How to lower group health premiums without cutting cover (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/reduce-group-health-insurance-premium)
+-   [The cost of employee healthcare in India (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/cost-of-employee-healthcare)
+-   [Medical inflation in India, 2027 (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/medical-inflation-india)
+-   [Planning the benefits budget (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/benefits-budget-planning)
+-   [The ROI of preventive healthcare: what we know (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/preventive-healthcare-roi)

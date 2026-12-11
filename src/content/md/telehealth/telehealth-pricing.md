@@ -2,8 +2,8 @@
 
 > TeleHealth plans and pricing, explained: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/telehealth/telehealth-pricing
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/telehealth/telehealth-pricing
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -33,11 +33,11 @@
 
 ## Related
 
--   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-health-and-wellness/telehealth)
--   [Wellness budget planner (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/wellness-budget-planner)
--   [What is teleconsultation, and is it allowed in India? (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-is-teleconsultation)
--   [OPD cover in health insurance, explained (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-cover-in-health-insurance)
--   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form)
--   [Teleconsultation vs OPD insurance vs clinic visits (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/teleconsultation-vs-opd-insurance)
--   [How to choose a teleconsultation provider for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
--   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/specialist-access-and-second-opinions)
+-   [TeleHealth for employees: the India guide to teleconsultation, OPD and specialists (Stack guide)](https://www.plumhq.com/corporate-wellness/telehealth)
+-   [Wellness budget planner (Tool)](https://www.plumhq.com/corporate-wellness/tools/wellness-budget-planner)
+-   [What is teleconsultation, and is it allowed in India? (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/what-is-teleconsultation)
+-   [OPD cover in health insurance, explained (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance)
+-   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form)
+-   [Teleconsultation vs OPD insurance vs clinic visits (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance)
+-   [How to choose a teleconsultation provider for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider)
+-   [Specialist access and second opinions for employees (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/specialist-access-and-second-opinions)

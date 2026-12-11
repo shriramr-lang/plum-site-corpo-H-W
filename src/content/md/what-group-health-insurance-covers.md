@@ -2,8 +2,8 @@
 
 > What a group health insurance policy in India typically covers, what it usually leaves out, and the policy terms HR should check.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/what-group-health-insurance-covers
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -18,15 +18,15 @@
 | Pre and post-hospitalisation | Tests and consultations shortly before and after an admission, for a set number of days |
 | Room and nursing | Room charges, often up to a limit |
 | Ambulance | Emergency transport, up to a limit |
-| Maternity | If included in the policy; see [maternity cover](https://www.plumhq.com/corporate-health-and-wellness/maternity-cover-group-health-insurance) |
+| Maternity | If included in the policy; see [maternity cover](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance) |
 | Pre-existing conditions | Often covered from day one in group policies; check the wording |
 
 ## What is usually left out
 
--   Outpatient care: doctor visits, tests and medicines without an admission ([OPD cover](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-cover-in-health-insurance)).
+-   Outpatient care: doctor visits, tests and medicines without an admission ([OPD cover](https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance)).
 -   Cosmetic treatment and treatment that is not medically necessary.
 -   Some treatments with waiting periods or limits set by the policy.
--   Costs above the sum insured, unless a [corporate buffer](https://www.plumhq.com/corporate-health-and-wellness/corporate-buffer) or top-up applies.
+-   Costs above the sum insured, unless a [corporate buffer](https://www.plumhq.com/corporate-wellness/corporate-buffer) or top-up applies.
 
 ## Policy terms that change what employees get
 
@@ -39,7 +39,7 @@
 | Waiting periods | Whether they are waived for the group |
 | Network hospitals | Where cashless treatment works |
 
-Plum's data shows parents account for 40% of claim value (Jan 2023 to Jan 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack)) [Verify], so whether parents are covered shapes the whole policy. See [covering parents](https://www.plumhq.com/corporate-health-and-wellness/parents-in-group-health-insurance).
+Plum's data shows parents account for 40% of claim value (Jan 2023 to Jan 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack)) [Verify], so whether parents are covered shapes the whole policy. See [covering parents](https://www.plumhq.com/corporate-wellness/parents-in-group-health-insurance).
 
 ### How Plum does this
 
@@ -55,11 +55,11 @@ Plum's data shows parents account for 40% of claim value (Jan 2023 to Jan 2024, 
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-health-and-wellness/opd-benefits-for-employees)
--   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/opd-full-form)
--   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-cost)
--   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/how-to-choose-group-health-insurance)
--   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-providers)
--   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/maternity-cover-group-health-insurance)
--   [Sum insured, family floater and top-ups: plan design explained (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/group-health-insurance-plan-design)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [OPD benefits for employees, explained (Employee health benefits)](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees)
+-   [OPD full form and meaning (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/opd-full-form)
+-   [How much does group health insurance cost per employee? (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-cost)
+-   [How to choose a group health insurance policy: checklist (Group health insurance)](https://www.plumhq.com/corporate-wellness/how-to-choose-group-health-insurance)
+-   [Group health insurance providers in India (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-providers)
+-   [Maternity cover in group health insurance (Group health insurance)](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance)
+-   [Sum insured, family floater and top-ups: plan design explained (Group health insurance)](https://www.plumhq.com/corporate-wellness/group-health-insurance-plan-design)

@@ -2,8 +2,8 @@
 
 > Day care procedures: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/glossary/day-care-procedures
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/glossary/day-care-procedures
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -22,11 +22,11 @@
 
 ## Related
 
--   [Corporate wellness and health insurance glossary (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/glossary)
--   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-health-and-wellness/what-group-health-insurance-covers)
--   [EAP (employee assistance programme) (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/eap)
--   [IPD (in-patient department) (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/ipd)
--   [TPA (third-party administrator) (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/tpa)
--   [Co-payment (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/co-payment)
--   [Room rent capping (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/room-rent-capping)
--   [Sum insured (Glossary term)](https://www.plumhq.com/corporate-health-and-wellness/glossary/sum-insured)
+-   [Corporate wellness and health insurance glossary (Hub page)](https://www.plumhq.com/corporate-wellness/glossary)
+-   [What does group health insurance cover, and what does it leave out? (Group health insurance)](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers)
+-   [EAP (employee assistance programme) (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/eap)
+-   [IPD (in-patient department) (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/ipd)
+-   [TPA (third-party administrator) (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/tpa)
+-   [Co-payment (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/co-payment)
+-   [Room rent capping (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/room-rent-capping)
+-   [Sum insured (Glossary term)](https://www.plumhq.com/corporate-wellness/glossary/sum-insured)

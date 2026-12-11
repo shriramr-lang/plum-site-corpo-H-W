@@ -2,8 +2,8 @@
 
 > Rolling out health benefits: the employee communication playbook: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/benefits-communication-playbook
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/benefits-communication-playbook
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -28,11 +28,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [After the report: follow-up care that works (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/health-check-up-follow-up)
--   [What employees ask doctors: a data story (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-employees-ask-doctors)
--   [How to choose a mental health or EAP provider (Mental health at work)](https://www.plumhq.com/corporate-health-and-wellness/mental-health/how-to-choose-an-eap-provider)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [After the report: follow-up care that works (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up)
+-   [What employees ask doctors: a data story (TeleHealth and doctor consultations)](https://www.plumhq.com/corporate-wellness/telehealth/what-employees-ask-doctors)
+-   [How to choose a mental health or EAP provider (Mental health at work)](https://www.plumhq.com/corporate-wellness/mental-health/how-to-choose-an-eap-provider)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)

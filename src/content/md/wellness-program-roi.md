@@ -2,8 +2,8 @@
 
 > Measuring the ROI of a wellness program: a planned page in Plum's guide to corporate health and wellness in India.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/wellness-program-roi
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/wellness-program-roi
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Status: outline (a planned page; the brief below is for the writer)
 - General information, not legal, tax or medical advice.
 
@@ -36,11 +36,11 @@
 
 ## Related
 
--   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-health-and-wellness)
--   [The ROI of preventive healthcare: what we know (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-health-and-wellness/preventive-healthcare-roi)
--   [Wellness ROI calculator (Tool)](https://www.plumhq.com/corporate-health-and-wellness/tools/wellness-roi-calculator)
--   [How to measure employee wellbeing and benefit usage (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/how-to-measure-employee-wellbeing)
--   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/benefits-of-corporate-wellness-programs)
--   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/types-of-wellness-programs)
--   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/wellness-ideas-for-employees)
--   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-health-and-wellness/corporate-wellness-program-cost)
+-   [Corporate Health and Wellness in India: the complete guide (Main guide)](https://www.plumhq.com/corporate-wellness)
+-   [The ROI of preventive healthcare: what we know (Healthcare costs, claims and ROI)](https://www.plumhq.com/corporate-wellness/preventive-healthcare-roi)
+-   [Wellness ROI calculator (Tool)](https://www.plumhq.com/corporate-wellness/tools/wellness-roi-calculator)
+-   [How to measure employee wellbeing and benefit usage (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/how-to-measure-employee-wellbeing)
+-   [Benefits of corporate wellness programs: what the evidence says (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs)
+-   [Types of corporate wellness programs (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
+-   [Corporate wellness ideas employees actually use (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees)
+-   [How much does a corporate wellness program cost in India? (Building a wellness programme)](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost)

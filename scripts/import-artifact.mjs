@@ -42,7 +42,11 @@ if (!SRC || !fs.existsSync(path.join(SRC, 'index.html'))) {
   console.error('usage: npm run import -- <export-dir>   (the folder with the artifact\'s index.html)');
   process.exit(1);
 }
-const ROOT = 'https://www.plumhq.com/corporate-health-and-wellness';
+const ROOT = 'https://www.plumhq.com/corporate-wellness';
+// Pages rewritten in this repo, in the export's own format. A file here wins over the
+// export's copy, so re-importing a newer artifact never loses these edits.
+const OVERRIDES = path.join(APP, 'content-src/overrides');
+const readSrc = (rel) => fs.readFileSync(fs.existsSync(path.join(OVERRIDES, rel)) ? path.join(OVERRIDES, rel) : path.join(SRC, rel), 'utf8');
 const OUT_PAGES = path.join(APP, 'src/content/pages');
 const OUT_MD = path.join(APP, 'src/content/md');
 const OUT_DATA = path.join(APP, 'src/data');
@@ -78,7 +82,7 @@ const hrefFor = (r) => `%BASE%${r.path ? `/${r.path}` : ''}${r.hash}`;
 const staging = new Map();
 const parts = [];          // Parts that live inside the main guide (no page of their own)
 {
-  const { document } = parseHTML(fs.readFileSync(path.join(SRC, 'staging/index.html'), 'utf8'));
+  const { document } = parseHTML(readSrc('staging/index.html'));
   for (const tr of document.querySelectorAll('table tbody tr')) {
     const td = [...tr.querySelectorAll('td')];
     const a = td[2]?.querySelector('a');
@@ -244,7 +248,7 @@ const write = (dir, rel, body) => { const p = path.join(dir, rel); fs.mkdirSync(
 
 for (const file of files.sort()) {
   const pagePath = file.replace(/\/index\.html$/, '');
-  const { document } = parseHTML(fs.readFileSync(path.join(SRC, file), 'utf8'));
+  const { document } = parseHTML(readSrc(file));
   const article = document.querySelector('article.article');
   const h1 = article.querySelector('h1');
   const metaEl = [...article.children].find((c) => c.tagName === 'P' && c.classList.contains('meta'));
@@ -309,7 +313,7 @@ for (const file of files.sort()) {
 const home = {};
 {
   const file = 'index.html';
-  const { document } = parseHTML(fs.readFileSync(path.join(SRC, file), 'utf8'));
+  const { document } = parseHTML(readSrc(file));
   const hero = document.querySelector('section.hero');
   transformLinks(hero, file);
   home.title = text(document.querySelector('title')).replace(/\s*\|\s*Plum$/, '');

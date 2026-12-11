@@ -1,7 +1,7 @@
 # Corporate Health and Wellness in India
 
 Plum's guide for HR teams on employee healthcare in India, built as an Astro app for
-**Webflow Cloud**, to be mounted at `https://www.plumhq.com/corporate-health-and-wellness`.
+**Webflow Cloud**, to be mounted at `https://www.plumhq.com/corporate-wellness`.
 
 It is a rebuild of the staging artifact *Corporate Health and Wellness in India (staging)*
 (182 pages: the main guide, 59 full drafts and hubs, 122 outline pages) in the design of
@@ -19,7 +19,7 @@ Needs Node 22.12 or later.
 
 ```bash
 npm install
-npm run dev        # http://localhost:4321/corporate-health-and-wellness
+npm run dev        # http://localhost:4321/corporate-wellness
 ```
 
 ```bash
@@ -62,6 +62,16 @@ section labels, accordions, card lists and table labels, and leaves every word (
 `todo`/`verify` marker) as written. Commit what it writes: Webflow Cloud runs only
 `astro build`.
 
+The export used for the current build is kept in `content-src/export/`, so
+`npm run import -- content-src/export` rebuilds the content without the artifact.
+
+Pages rewritten in this repo live in `content-src/overrides/`, in the export's own
+format (same path, e.g. `content-src/overrides/index.html` for the main guide). A file
+there wins over the export's copy, so a newer export never overwrites those edits. The
+main guide (UMB-00) is edited there: the short answer, the starting-point cards, the
+expanded Part 8 (what a program includes, why programs go unused, ten questions for
+providers, costs, evidence) and five more quick answers.
+
 After editing anything in `public/*.css` or `public/site.js`, run `npm run assets` and
 commit `src/lib/asset-versions.json` (plumhq.com's Cloudflare caches every URL for hours;
 the `?v=` hash gives changed files a new URL). `npm run og` redraws the share images.
@@ -102,6 +112,6 @@ GTM needs a Custom Event trigger for these four names before they reach GA4.
 Follow the webflow-cloud-app skill's phases 5 and 6 when the copy is signed off: turn
 `REVIEW` off, `npm run build && npm run check`, push to the branch the Webflow Cloud
 environment deploys, create the app and environment with mount
-`/corporate-health-and-wellness`, publish the Webflow site once, then add the sitemap line
+`/corporate-wellness`, publish the Webflow site once, then add the sitemap line
 to robots.txt and this app to the root llms.txt, and submit the sitemap in Search Console.
 `TODO.md` has the full list.

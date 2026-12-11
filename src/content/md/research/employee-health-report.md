@@ -2,8 +2,8 @@
 
 > Plum's Employee Health Report 2025: what health camps and teleconsultations reveal about the health of Indian employees.
 
-- Page: https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-report
-- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-health-and-wellness)
+- Page: https://www.plumhq.com/corporate-wellness/research/employee-health-report
+- Part of: Corporate Health and Wellness in India, a Plum guide for HR teams (https://www.plumhq.com/corporate-wellness)
 - Reading time: 2 minutes
 - General information, not legal, tax or medical advice.
 
@@ -26,9 +26,9 @@ Source: Plum Employee Health Report 2025; health camp findings cover about 2,000
 
 ## Where these findings are used
 
--   [Annual health check-ups](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups)
--   [Preventive care](https://www.plumhq.com/corporate-health-and-wellness/preventive-care)
--   [What employees ask doctors](https://www.plumhq.com/corporate-health-and-wellness/telehealth/what-employees-ask-doctors)
+-   [Annual health check-ups](https://www.plumhq.com/corporate-wellness/health-check-ups)
+-   [Preventive care](https://www.plumhq.com/corporate-wellness/preventive-care)
+-   [What employees ask doctors](https://www.plumhq.com/corporate-wellness/telehealth/what-employees-ask-doctors)
 
 ### How Plum does this
 
@@ -38,9 +38,9 @@ Source: Plum Employee Health Report 2025; health camp findings cover about 2,000
 
 ## Related
 
--   [Research and reports (Hub page)](https://www.plumhq.com/corporate-health-and-wellness/research)
--   [What Indian employees' check-ups reveal (Annual health check-ups)](https://www.plumhq.com/corporate-health-and-wellness/health-check-ups/employee-health-check-up-findings)
--   [Employee health statistics for India, 2027 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/employee-health-statistics-india)
--   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/used-benefits-report)
--   [The Standard of Employee Benefits 2026–27 (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/standard-of-employee-benefits)
--   [Methodology and data standards (Research page)](https://www.plumhq.com/corporate-health-and-wellness/research/methodology)
+-   [Research and reports (Hub page)](https://www.plumhq.com/corporate-wellness/research)
+-   [What Indian employees' check-ups reveal (Annual health check-ups)](https://www.plumhq.com/corporate-wellness/health-check-ups/employee-health-check-up-findings)
+-   [Employee health statistics for India, 2027 (Research page)](https://www.plumhq.com/corporate-wellness/research/employee-health-statistics-india)
+-   [The Used Benefits Report (Research page)](https://www.plumhq.com/corporate-wellness/research/used-benefits-report)
+-   [The Standard of Employee Benefits 2026–27 (Research page)](https://www.plumhq.com/corporate-wellness/research/standard-of-employee-benefits)
+-   [Methodology and data standards (Research page)](https://www.plumhq.com/corporate-wellness/research/methodology)
