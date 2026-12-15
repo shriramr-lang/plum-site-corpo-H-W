@@ -3,7 +3,7 @@
 > How to build a corporate wellness program in India that employees use: the labour codes, insurance, check-ups, TeleHealth, mental health, costs and ROI.
 
 - Page: https://www.plumhq.com/corporate-wellness
-- Reading time: 17 minutes
+- Reading time: 15 minutes
 - Built on Plum data from 15,312 health plans and 5.2 lakh claims (The Standard of Employee Benefits 2026–27: https://www.plumhq.com/standard-of-employee-benefits)
 - General information, not legal, tax or medical advice.
 
@@ -20,332 +20,364 @@
 - [Mental health at work](https://www.plumhq.com/corporate-wellness/mental-health): EAPs, therapy platforms, manager training and how to tell if support is used.
 - [Preventive care](https://www.plumhq.com/corporate-wellness/preventive-care): Diabetes, heart health and lifestyle risks, caught early and followed up.
 
-**The short answer:** a corporate wellness program is the health support an employer gives beyond salary, and the habits that make people use it. In India, a complete program has five layers on a legal floor: group health insurance for hospital stays, annual health check-ups, doctor access through TeleHealth, mental health support, and preventive care for long-term conditions. Meet the law first ([Part 1](#the-law)), cover hospital costs ([Part 2](#group-health-insurance)), then add the layers people use every week, and measure whether they do ([Part 8](#programmes)).
+**The short answer:** corporate health and wellness is everything an employer does to help people **get care, pay for it and stay well**: group health insurance for the big hospital bills, OPD and telehealth for everyday care, health check-ups to catch problems early, mental health support, and help for families.
 
-Find your starting point [To do: Plum benefits team to confirm each card]
+Since 21 November 2025, the OSH Code also makes free annual health check-ups a legal duty for the workers the rules prescribe ([Ministry of Labour](https://labour.gov.in/sites/default/files/pib2192463.pdf)).
 
-[**A startup**_Offer first_Group health insurance for employees and families_Add next_TeleHealth, then mental health support_Law to check_ESIC for anyone earning up to ₹21,000 a month](https://www.plumhq.com/corporate-wellness/for-startups) [**A small or mid-size business**_Offer first_Group health insurance, with parents as a paid option_Add next_Check-ups and TeleHealth_Law to check_Crèche access at 50 or more employees](https://www.plumhq.com/corporate-wellness/for-smes) [**A GCC or MNC**_Offer first_Cover benchmarked against peers_Add next_Mental health support across every site_Law to check_Health data duties under the DPDP Rules, phased in by May 2027](https://www.plumhq.com/corporate-wellness/for-gccs-and-mncs) [**Plants, field and frontline teams**_Offer first_On-site check-ups and ESIC_Add next_TeleHealth and home sample collection_Law to check_The 40+ health check-up rule in your state](https://www.plumhq.com/corporate-wellness/for-manufacturing)
+Where to start: insurance that works at the hospital desk, then the everyday care your people actually need. Judge the program by how many people use it, not by how long the list is.
 
-## Key facts
+Jump to what you need
 
-Labour codes in force21 November 2025, replacing 29 labour laws [Ministry of Labour](https://labour.gov.in/sites/default/files/pib2192463.pdf)
+[**New to this?**_Start with_What corporate health and wellness actually means](#what-it-means) [**Renewal coming up?**_Start with_The eight building blocks and what to check before you buy](#building-blocks) [**Checking compliance?**_Start with_What you must provide, and what you choose to](#the-law) [**Justifying budget?**_Start with_Why Indian employers are investing now](#why-now)
 
-Central rules under the codesOSH Code (Central) Rules notified 8 May 2026 [PRS India](https://prsindia.org/billtrack/prs-products/rules-and-regulations-review-1793162567)
+## Sound familiar?
 
-40+ health check-upFree annual check-up for workers above 40. The central rules apply it to dock work, mines and construction; state rules decide the rest. [PRS India](https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026)
+Renewal is six weeks away. Finance wants to know why the premium went up again. Employees want better cover. Leadership wants to know what everyone else offers. And you're meant to turn all of that into a health program people actually value.
 
-Maternity26 weeks' paid leave; crèche for establishments with 50 or more employees [PIB](https://pib.gov.in/FactsheetDetails.aspx?Id=150473)
+So you start looking. Group health insurance? Obviously. OPD? Maybe. Check-ups? You have those. Mental health? You should probably look into it. Parents' cover, teleconsultations, dental, gym memberships…
 
-ESIC wage ceiling₹21,000 a month (₹25,000 for persons with disabilities) [ESIC](https://esic.gov.in/coverage)
+Before long you have ten tabs open, three vendor decks in your inbox and a spreadsheet that needs its own spreadsheet.
 
-GST on group health18%; individual policies exempt since 22 September 2025 [Department of Financial Services](https://financialservices.gov.in/node/3332)
+The problem isn't a shortage of options. It's too many, and no clear way to tell which ones your people need.
 
-TeleconsultationAllowed for registered medical practitioners under the Telemedicine Practice Guidelines, 25 March 2020 [Indian Journal of Psychiatry](https://pmc.ncbi.nlm.nih.gov/articles/PMC8106416)
+This guide fixes that. It walks through the benefits, the law, the costs, the providers and how to tell what's working. We'll keep one idea in front of us throughout: **the best program isn't the one with the longest list. It's the one people use when they need it.**
 
-Health dataDPDP Rules notified 14 November 2025, with compliance phased over 18 months [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
+## What corporate health and wellness actually means
 
-Plum data behind this guide15,312 plans and 5.2 lakh claims [The Standard of Employee Benefits 2026–27](https://www.plumhq.com/standard-of-employee-benefits)
+**Corporate health and wellness** is the set of health benefits, services and workplace practices an employer puts in place to support employees' physical and mental health. In practice, it does four jobs:
 
-**Part 1**
+1.  Helps people **get care** when they need it
+2.  Helps them **pay for it**
+3.  Helps them **catch problems early**
+4.  Helps them **stay well** day to day
 
-## The law: what employers must provide
+### Why an insurance card isn't enough
 
-India's four labour codes took effect on 21 November 2025 and replaced 29 older laws ([Ministry of Labour and Employment](https://labour.gov.in/sites/default/files/pib2192463.pdf)). For employee health, five duties matter most. The 40+ health check-up is the one HR teams ask about most, and the one that varies most by state.
+Say an employee has a ₹5 lakh group health policy. Here's what it typically pays for, and what it doesn't.
 
-| Duty | Who it applies to | What HR should do |
-| --- | --- | --- |
-| Free annual health check-up for workers above 40 | Announced for all workers above 40. The central rules (8 May 2026) apply it to dock work, mines and building or construction; state rules decide for other establishments. | Map employees by age and state, then check your state's rules in the [tracker](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker). |
-| Maternity benefit | Women employees, under the Code on Social Security, 2020 | 26 weeks' paid leave, a work-from-home option where the work allows, crèche access at 50 or more employees. |
-| ESIC | Employees earning up to ₹21,000 a month | Register and contribute; know which employees sit inside and outside ESIC. |
-| Mental health cover in insurance | Group health policies, under the Mental Healthcare Act, 2017 | Check the policy covers mental illness on the same basis as physical illness. [To do: Legal to confirm section] |
-| Health data protection | Any employer holding health data: check-up reports, claims, consultation records | Limit what HR sees, collect consent, and plan for the DPDP obligations that phase in by May 2027. |
-
-**The 40+ rule in one paragraph.** The government said employers must give all workers above 40 a free annual health check-up ([PIB](https://labour.gov.in/sites/default/files/pib2192463.pdf)). The central rules notified on 8 May 2026 require it for dock work and building or construction employees aged 40 or above, and narrowed it from the draft, which also included factories ([PRS India](https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026), [Corporate Professionals](https://www.corporateprofessionals.com/articles/final-osh-rules-key-changes-employers-should-note/)). For most offices and factories, the state's own rules apply, so the answer depends on where your people work. [To do: Legal sign-off]
-
-Go deeper: [The labour codes and employee health](https://www.plumhq.com/corporate-wellness/labour-codes-and-employee-health) · [The OSH Code, explained for HR](https://www.plumhq.com/corporate-wellness/osh-code-explained) · [The 40+ rule: state tracker](https://www.plumhq.com/corporate-wellness/40-plus-check-up-state-tracker) · [Implementation dates by state](https://www.plumhq.com/corporate-wellness/labour-code-implementation-dates) · [Maternity Benefit Act compliance](https://www.plumhq.com/corporate-wellness/maternity-benefit-act-compliance) · [ESIC and employee health](https://www.plumhq.com/corporate-wellness/esic-and-employee-health) · [Mental Healthcare Act 2017](https://www.plumhq.com/corporate-wellness/mental-healthcare-act-for-employers) · [Occupational health centres](https://www.plumhq.com/corporate-wellness/occupational-health-centre-requirements) · [Health data and the DPDP Act](https://www.plumhq.com/corporate-wellness/dpdp-act-employee-health-data) · [Gig workers and the Social Security Code](https://www.plumhq.com/corporate-wellness/social-security-code-gig-workers) · [Compliance checklist](https://www.plumhq.com/corporate-wellness/employee-health-compliance-checklist) · Tool: [40+ rule checker](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker)
-
-**Part 2**
-
-## Group health insurance
-
-Group health insurance is the base layer of employee healthcare in India: it pays for hospital stays, and it is where most of the benefits budget goes. Most of the care employees use day to day (doctor visits, tests, medicines, therapy) sits outside it, which is why Parts 3 to 6 exist.
-
-| Number | Detail | Source |
-| --- | --- | --- |
-| 7 employees | Minimum group size for a group policy with most insurers | [India Benefits Stack](https://www.plumhq.com/india-benefits-stack) |
-| ₹5 lakh | India median sum insured | [India Benefits Stack](https://www.plumhq.com/india-benefits-stack) |
-| ₹7.5 lakh | MNC and GCC median sum insured with parents covered | [The Standard of Employee Benefits 2026–27](https://www.plumhq.com/standard-of-employee-benefits) |
-| 40% | Share of claim value from employees' parents | Plum claims data, Jan 2023 to Jan 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack) [Verify] |
-| 18% | GST on group health premiums | [Department of Financial Services](https://financialservices.gov.in/node/3332) |
-
-**The design choices HR makes:** the sum insured (flat or graded), who is covered (and whether parents are in, or a paid option), maternity, waiting periods and pre-existing conditions, limits inside the policy (room rent caps, co-pays), a corporate buffer for large claims, and add-ons such as OPD cover and top-ups.
-
-Plum's [India Benefits Stack](https://www.plumhq.com/india-benefits-stack) covers group health, accident and life cover in full for companies setting up in India. This Part covers what HR needs to run health insurance well.
-
-[To do: IRDAI line]
-
-Go deeper: [What group health insurance covers](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers) · [Cost per employee](https://www.plumhq.com/corporate-wellness/group-health-insurance-cost) · [How to choose a policy](https://www.plumhq.com/corporate-wellness/how-to-choose-group-health-insurance) · [Plan design](https://www.plumhq.com/corporate-wellness/group-health-insurance-plan-design) · [Maternity cover](https://www.plumhq.com/corporate-wellness/maternity-cover-group-health-insurance) · [Covering parents](https://www.plumhq.com/corporate-wellness/parents-in-group-health-insurance) · [Cashless vs reimbursement](https://www.plumhq.com/corporate-wellness/cashless-vs-reimbursement-claims) · [Claim settlement ratios](https://www.plumhq.com/corporate-wellness/claim-settlement-ratio) · [Corporate buffer](https://www.plumhq.com/corporate-wellness/corporate-buffer) · [Pre-existing diseases](https://www.plumhq.com/corporate-wellness/pre-existing-diseases-group-cover) · [Tax benefits](https://www.plumhq.com/corporate-wellness/group-health-insurance-tax-benefits) · [Group vs individual](https://www.plumhq.com/corporate-wellness/group-vs-individual-health-insurance) · [For startups](https://www.plumhq.com/corporate-wellness/group-health-insurance-for-startups) · [Providers in India](https://www.plumhq.com/corporate-wellness/group-health-insurance-providers) · [Portability](https://www.plumhq.com/corporate-wellness/group-health-insurance-portability) · [Renewal checklist](https://www.plumhq.com/corporate-wellness/group-health-insurance-renewal)
-
-**Part 3**
-
-## Annual health check-ups
-
-An annual health check-up finds risk before it becomes a claim, and for workers above 40 it is now part of the labour codes (Part 1). The hard part is rarely booking the tests. It is getting people to turn up, and making sure someone acts on what the report finds.
-
-At Plum health camps, 71% of screened employees were at moderate risk of chronic disease, and 62% had no regular screening before (Plum Employee Health Report 2025, about 2,000 employees) [Verify].
-
-There are three ways to run check-ups: an on-site camp (high turnout on the day, a limited test panel), lab visits (a full panel, but people must make time), or home sample collection (most convenient, higher cost per person).
-
-**[Read the full guide: Annual health check-ups for employees](https://www.plumhq.com/corporate-wellness/health-check-ups)**
-
-**Part 4**
-
-## TeleHealth and doctor consultations
-
-Most of the healthcare employees need in a year is a doctor's opinion, not a hospital bed, and group insurance does not pay for that. TeleHealth gives employees and their families a doctor on call, with prescriptions and specialist referrals, for a fixed cost per person. Registered medical practitioners have been able to consult and prescribe remotely since the Telemedicine Practice Guidelines of 25 March 2020 ([Indian Journal of Psychiatry](https://pmc.ncbi.nlm.nih.gov/articles/PMC8106416)).
-
-About 1 in 5 Plum teleconsultations (19%) are about mental health, and 18% are about skin ([India Benefits Stack](https://www.plumhq.com/india-benefits-stack)) [Verify].
-
-**[Read the full guide: TeleHealth for employees](https://www.plumhq.com/corporate-wellness/telehealth)**
-
-**Part 5**
-
-## Mental health at work
-
-Offering support is the easy part; the harder question is whether anyone uses it. Globally, an estimated 12 billion working days are lost every year to depression and anxiety, at a cost of US$1 trillion in lost productivity ([WHO](https://who.int/news-room/fact-sheets/detail/mental-health-at-work)). In India, 10.6% of adults live with a diagnosable mental disorder ([National Mental Health Survey, via PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188003)).
-
-WHO's guidelines ask employers to act on working conditions themselves, and for the first time recommend training managers ([UN News](https://news.un.org/en/story/2022/09/1128171)).
-
-**[Read the full guide: Mental health at work](https://www.plumhq.com/corporate-wellness/mental-health)**
-
-**Part 6**
-
-## Preventive care and chronic health
-
-The conditions behind most long-term health costs, such as diabetes, high blood pressure and high cholesterol, often build up for years with no symptoms. Among Indian adults, 11.4% have diabetes, 15.3% have prediabetes and 35.5% have hypertension (ICMR-INDIAB, via [Down To Earth](https://www.downtoearth.org.in/news/health/india-s-diabetes-epidemic-just-got-more-grim-lancet-report-reveals-why-89946)). Preventive care means finding that risk early and following it up, not just running an annual camp.
-
-**[Read the full guide: Preventive care at work](https://www.plumhq.com/corporate-wellness/preventive-care)**
-
-**Part 7**
-
-## Women's health at work
-
-Women's health benefits start with maternity, which the law sets, and go on to fertility, menstrual health, menopause and the return to work, which each company decides for itself.
-
-| Entitlement | Detail | Source |
-| --- | --- | --- |
-| Paid maternity leave | Up to 26 weeks, of which up to 8 can be taken before delivery | [PIB](https://pib.gov.in/FactsheetDetails.aspx?Id=150473), [Taxguru](https://taxguru.in/corporate-law/code-social-security-2020-expands-coverage-workers.html) |
-| Adopting and commissioning mothers | 12 weeks | [Mondaq](https://webiis08.mondaq.com/india/employee-benefits-compensation/1720136/labour-codes-16-decoding-maternity-benefits-a-comparison-of-the-old-and-new-provisions) |
-| Work from home | Allowed after maternity leave where the work permits, on agreed terms | [PIB](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251127708501.pdf) |
-| Crèche | For establishments with 50 or more employees | [PIB](https://pib.gov.in/FactsheetDetails.aspx?Id=150473) |
-
-A Supreme Court ruling on 17 March 2026 widened maternity leave rights for adoptive mothers ([India Briefing](https://www.india-briefing.com/news/maternity-benefits-india-5765.html)). [To do: Legal sign-off]
-
-Plum's [Maternity in Corporate India](https://www.plumhq.com/corporate-wellness/maternity-in-corporate-india), a DataLabs edition published in November 2026, looks at how Indian companies support new mothers.
-
-Go deeper: [Maternity benefits: what the law requires](https://www.plumhq.com/corporate-wellness/maternity-benefits-in-india) · [Fertility and IVF benefits](https://www.plumhq.com/corporate-wellness/fertility-benefits) · [Menstrual leave policies](https://www.plumhq.com/corporate-wellness/menstrual-leave-policy) · [Menopause at work](https://www.plumhq.com/corporate-wellness/menopause-at-work) · [Returning to work after maternity](https://www.plumhq.com/corporate-wellness/return-to-work-after-maternity)
-
-**Part 8**
-
-## Building a wellness programme
-
-A wellness programme works when people use it, so design it around usage from the first day. Over half of employees do not know what benefits they have, and 76% say the quality of benefits affects whether they stay (Plum State of Employee Benefits 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack)) [Verify].
-
-| Step | What HR does | What to measure |
-| --- | --- | --- |
-| 1\. Needs | Look at claims, check-up findings, a short survey and the age and location mix | The three health issues that matter most for your people |
-| 2\. Design | Choose the layers: insurance, check-ups, doctor access, mental health, preventive care | Cost per employee, and what each layer covers |
-| 3\. Launch | Tell people what they have, how to use it and that it is private | Share of employees who activate in the first month |
-| 4\. Usage | Remind at the right moments: after a claim, a check-up, a new joiner's first week | Monthly users and returning users, per service |
-| 5\. Review | Each year, keep what is used, fix what is not, cut what nobody opens | Usage by service, satisfaction, renewal cost |
-
-### What a corporate wellness program includes
-
-Most programs in India are built from the same eight layers. The first five are the core; the last three work best once the core is in use.
-
-| Layer | What it provides | Why people use it | Read more |
-| --- | --- | --- | --- |
-| Group health insurance | Hospital stays and day-care procedures, for employees and usually their families | Few people claim in a year, but it is the cover they ask about first | [Part 2](#group-health-insurance) |
-| Annual health check-ups | Screening tests by age, with a doctor to review the results | It finds risk before it becomes a claim | [Check-ups guide](https://www.plumhq.com/corporate-wellness/health-check-ups) |
-| TeleHealth | Doctor consultations, prescriptions and specialist referrals | Most care in a year is a doctor's opinion, not a hospital bed | [TeleHealth guide](https://www.plumhq.com/corporate-wellness/telehealth) |
-| Mental health support | Counselling or therapy, through an EAP or a therapy platform | Private help, without going through a manager | [Mental health guide](https://www.plumhq.com/corporate-wellness/mental-health) |
-| Preventive and chronic care | Follow-up for diabetes, blood pressure, cholesterol and other long-term risks | It turns a check-up finding into care | [Preventive care guide](https://www.plumhq.com/corporate-wellness/preventive-care) |
-| Women's health | Maternity, fertility, menstrual health, menopause and the return to work | Maternity is set by law; the rest each company decides | [Part 7](#womens-health) |
-| Lifestyle activities | Fitness challenges, yoga, nutrition and ergonomics | They build habits and visibility, and work best when tied to the layers above | [Fitness challenges](https://www.plumhq.com/corporate-wellness/preventive-care/workplace-fitness-challenges) |
-| Flexible benefits and health wallets | A budget employees spend on the care they choose | People pick what they will actually use | [Health wallets](https://www.plumhq.com/corporate-wellness/flexible-benefits-and-health-wallets) |
-
-### Why programs go unused, and what to do instead
-
-| What goes wrong | What to do instead |
+| What happens | Covered by a standard group health policy? |
 | --- | --- |
-| Launch week is treated as the finish line | Plan reminders for the moments people need care: a new joiner's first week, after a claim, after a check-up report. |
-| Benefits are chosen because they look good in a deck | Start from your claims, check-up findings and a short survey (step 1 above). |
-| Nobody owns the program once it is live | Name one person who reviews usage every month and fixes what nobody opens. |
-| Employees do not trust that it is private | Show them what HR can and cannot see: usage counts, never consultation or therapy notes. |
-| Check-up reports arrive and nothing happens | Have a doctor call everyone with an abnormal result, and book the recheck. |
-| Only employees are covered | Include families: 37% of doctor consultations in Plum's data are for dependants ([The Standard of Employee Benefits 2026–27](https://www.plumhq.com/standard-of-employee-benefits)) [Verify]. |
+| Admitted for three days with dengue | **Yes**, usually cashless at a network hospital |
+| Sees a dermatologist about a rash | Usually **no**: that's outpatient care |
+| Gets a routine blood test | Usually **no**, unless it's linked to a hospital stay |
+| Books therapy sessions | Usually **no** as outpatient care, unless the plan adds it |
+| Visits a doctor three times for back pain | Usually **no** |
 
-### Choosing a provider: ten questions to ask
+_Every policy is different. Check your own benefit schedule._
 
-Provider proposals often look alike. Ask every provider the same questions, compare the answers side by side, and ask for usage data from clients like you. The full RFP checklist is in the [buyer's guide](https://www.plumhq.com/corporate-wellness/how-to-choose-a-corporate-wellness-provider).
+Insurance pays for the bad week. Everyday care is what people need the other 51. A good program covers both.
 
--   Who are the doctors, and can we speak to the one who will review our employees' reports?
--   What happens after an abnormal result: who calls the employee, how soon, and what share get a follow-up?
--   What exactly will HR see? Ask for a live view of the dashboard, and check that no individual appears.
--   Are spouses, children and parents covered, and in which languages can people be seen?
--   Does the service reach every city we work in, our remote staff and people on shifts or in the field?
--   How does mental health support connect to medical care, so nobody is passed between providers?
--   What share of employees at companies like ours use the service in the first month, and after a year?
--   How does it work with our group health policy and TPA, and who answers claims questions?
--   Who is our single owner, and what happens when something goes wrong?
--   What is the cost per employee per year, what is priced by usage, and what is not included?
+### Health, wellness and wellbeing: what's the difference?
 
-### What a program costs
+People use these words interchangeably. They overlap, but they aren't the same thing.
 
-Cost follows five choices: who you cover (employees only, or families and parents too), which layers you add, how check-ups are delivered (an on-site camp, lab visits or home collection), whether each service is priced per employee or by usage, and tax: group health premiums carry 18% GST. Plan a first budget with the [wellness budget planner](https://www.plumhq.com/corporate-wellness/tools/wellness-budget-planner), estimate premiums with the [premium estimator](https://www.plumhq.com/corporate-wellness/tools/premium-estimator) and price check-ups with the [check-up cost calculator](https://www.plumhq.com/corporate-wellness/tools/health-check-up-cost-calculator).
-
-### What the evidence says about results
-
-Treat large return figures with care. The two largest randomised trials of workplace wellness programs, both in the US, found no significant change in medical spending, absenteeism or clinical measures in the first year or two, though some health habits improved ([Jones, Molitor and Reif, 2019](https://doi.org/10.1093/qje/qjz023); [Song and Baicker, 2019](https://doi.org/10.1001/jama.2019.3307)) [Verify]. The higher returns often quoted come from companies measuring their own programs.
-
-So judge a program first by what you can see within months: how many people use each layer, how many abnormal check-up results get a follow-up, and how many people return to support. Savings on claims come later, from the layers that catch illness early. Plum's own model estimates ₹296 saved for every ₹100 spent on preventive care, a modelled figure rather than a measured one ([Employee Health Report 2025](https://www.plumhq.com/employee-health-report-2025)) [Verify].
-
-Go deeper: [Types of programmes](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs) · [Ideas employees actually use](https://www.plumhq.com/corporate-wellness/wellness-ideas-for-employees) · [What the evidence says](https://www.plumhq.com/corporate-wellness/benefits-of-corporate-wellness-programs) · [Programme costs](https://www.plumhq.com/corporate-wellness/corporate-wellness-program-cost) · [Measuring wellbeing and usage](https://www.plumhq.com/corporate-wellness/how-to-measure-employee-wellbeing) · [ROI](https://www.plumhq.com/corporate-wellness/wellness-program-roi) · [Wellbeing survey template](https://www.plumhq.com/corporate-wellness/employee-wellbeing-survey) · [Communication playbook](https://www.plumhq.com/corporate-wellness/benefits-communication-playbook) · [Buyer's guide and RFP checklist](https://www.plumhq.com/corporate-wellness/how-to-choose-a-corporate-wellness-provider) · [Health awareness calendar 2027](https://www.plumhq.com/corporate-wellness/health-awareness-calendar) · [Wellbeing vs engagement](https://www.plumhq.com/corporate-wellness/employee-wellbeing-vs-engagement) · [Remote and hybrid teams](https://www.plumhq.com/corporate-wellness/remote-employee-wellness)
-
-**Part 9**
-
-## Employee health benefits by company size
-
-What a company offers grows in layers. Statutory benefits come first, then group health insurance, then the services people use every week. The gap between Indian companies and global ones is widest in that last layer.
-
-| Benefit | India median | Global startups in India |
+|  | What it's about | Examples |
 | --- | --- | --- |
-| OPD cover | 16% | 60% |
-| Maternity cover | 60% | 95% |
-| Group term life | 14% | 30% |
+| **Corporate health** | Getting and paying for care | Insurance, doctor consultations, diagnostics, screenings |
+| **Corporate wellness** | Building healthier habits | Fitness, nutrition, stress management, lifestyle programs |
+| **Employee wellbeing** | The whole experience of work | Physical and mental health, money worries, workload, psychological safety |
 
-Source: Plum State of Employee Benefits 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack) [Verify]. The Benefits Stack covers statutory benefits, tax and leave in full.
+One example covers all three. Giving people access to a therapist is a **health** benefit. Running a mental health awareness week is a **wellness** initiative. Making sure people can say "I'm struggling" without it hurting their career is **wellbeing**. You need all three, and they work best when they're connected.
 
-Go deeper: [Types of employee benefits](https://www.plumhq.com/corporate-wellness/types-of-employee-benefits) · [Statutory vs voluntary](https://www.plumhq.com/corporate-wellness/statutory-vs-voluntary-benefits) · [The stack by company size](https://www.plumhq.com/corporate-wellness/health-benefits-by-company-size) · [Benchmarks 2027](https://www.plumhq.com/corporate-wellness/employee-benefits-benchmarks) · [OPD benefits](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees) · [Parents' cover](https://www.plumhq.com/corporate-wellness/parents-health-cover-for-employees) · [Flexible benefits and health wallets](https://www.plumhq.com/corporate-wellness/flexible-benefits-and-health-wallets) · [Frontline workers](https://www.plumhq.com/corporate-wellness/benefits-for-blue-collar-workers) · [Gig and contract workers](https://www.plumhq.com/corporate-wellness/benefits-for-gig-workers) · [What employees want](https://www.plumhq.com/corporate-wellness/what-benefits-employees-want) · [Employee benefit expenses](https://www.plumhq.com/corporate-wellness/employee-benefit-expenses)
+Go deeper: [What is corporate wellness?](https://www.plumhq.com/corporate-wellness/glossary/corporate-wellness) · [Types of wellness programs](https://www.plumhq.com/corporate-wellness/types-of-wellness-programs)
 
-**Part 10**
+## Why Indian employers are investing now
 
-## Costs, claims and ROI
+If you're making the case for a bigger health budget, you're in good company. WTW's 2026 India Benefits Landscape survey of 419 employers (covering more than a million employees) found that **62% have built wellbeing into their total rewards strategy, up from 26% in 2015**, and 87% actively support employee wellbeing. [Verify]
 
-Group health premiums follow claims, and claims follow who is covered and what they fall ill with. In Plum's claims data, parents account for 40% of claim value at an average of ₹73,000 a claim, against 29% and ₹58,000 for employees themselves (Jan 2023 to Jan 2024, via [India Benefits Stack](https://www.plumhq.com/india-benefits-stack)) [Verify].
+Six things are driving the shift.
 
-The levers that lower cost without cutting cover: parents as a voluntary, employee-paid option; fewer limits that shift cost to employees at the worst moment; a corporate buffer instead of a higher sum insured for everyone; outpatient care that catches problems early; and negotiating renewals with your own claims data.
+### 1\. People need care all year, not just when they're admitted
 
-Go deeper: [The cost of employee healthcare](https://www.plumhq.com/corporate-wellness/cost-of-employee-healthcare) · [What drives group health claims](https://www.plumhq.com/corporate-wellness/what-drives-group-health-claims) · [Lowering premiums without cutting cover](https://www.plumhq.com/corporate-wellness/reduce-group-health-insurance-premium) · [Medical inflation 2027](https://www.plumhq.com/corporate-wellness/medical-inflation-india) · [Planning the benefits budget](https://www.plumhq.com/corporate-wellness/benefits-budget-planning) · [The ROI of preventive healthcare](https://www.plumhq.com/corporate-wellness/preventive-healthcare-roi)
+A cough that won't go away. A specialist visit. A blood test. A follow-up. None of these needs a hospital bed, but all of them cost money and time. When people handle each one alone, they delay, pay out of pocket or skip care.
 
-**Part 11**
+**What this means for you:** OPD, telehealth and check-ups cover the gap that insurance leaves.
 
-## Healthcare by company type
+### 2\. Health costs keep rising on both sides
 
-The right benefits depend on who your people are and where they work. [To do: Plum benefits team to confirm each row]
+Employees feel it in their household budgets. You feel it at every renewal. [To do: Add one sourced medical-inflation figure, or keep the link only] See [medical inflation in India](https://www.plumhq.com/corporate-wellness/medical-inflation-india).
 
-| Company type | The question HR asks first | Where to start |
+**What this means for you:** the answer isn't to spend more on everything. It's to know where the money goes and what people actually use.
+
+### 3\. Mental health is now part of health
+
+Someone can be at their desk every day and still be having a hard time. The World Health Organization recommends a mix of changes to how work is organised, manager training and individual support ([WHO](https://who.int/news-room/fact-sheets/detail/mental-health-at-work)).
+
+**What this means for you:** a meditation app doesn't fix unreasonable workloads. Support and workplace practice have to go together.
+
+### 4\. One size fits nobody
+
+A 23-year-old living alone, a new parent and someone caring for ageing parents need very different things from the same budget.
+
+**What this means for you:** family cover and flexible choices make the same spend matter to more people. See [flexible benefits and health wallets](https://www.plumhq.com/corporate-wellness/flexible-benefits-and-health-wallets).
+
+### 5\. Offering a benefit isn't the same as people using it
+
+How many of your employees could tell you, right now, how to book a doctor through work? If people don't know what's covered, find booking a hassle or worry about who sees their health data, the benefit sits unused.
+
+**What this means for you:** the experience matters as much as the benefit. We come back to this in the next part, on building the program.
+
+### 6\. The law changed
+
+The four labour codes came into force on 21 November 2025 and replaced 29 older laws ([Ministry of Labour](https://labour.gov.in/sites/default/files/pib2192463.pdf)). The OSH Code makes free annual health check-ups a duty for prescribed workers, and the Code on Social Security now covers ESI, employee compensation and maternity benefit ([PIB](https://pib.gov.in/FactsheetDetails.aspx?Id=150473)).
+
+**What this means for you:** some of what used to be a "nice to have" is now a compliance item. See [what the law requires](#the-law).
+
+## The eight building blocks
+
+If you're putting a health package together, bookmark this section. Here are the eight benefits most programs are built from, at a glance. Each one is explained below.
+
+| Benefit | What it does | Best for | Go deeper |
+| --- | --- | --- | --- |
+| [Group health insurance](#bb-insurance) | Pays for hospital stays and surgery | Every employer | [What it covers](https://www.plumhq.com/corporate-wellness/what-group-health-insurance-covers) |
+| [OPD](#bb-opd) | Pays for everyday care: doctor visits, tests, medicines | Teams with frequent outpatient needs | [OPD benefits](https://www.plumhq.com/corporate-wellness/opd-benefits-for-employees) |
+| [Telehealth](#bb-telehealth) | Lets people talk to a doctor from anywhere | Hybrid, remote, field and busy teams | [What is teleconsultation?](https://www.plumhq.com/corporate-wellness/telehealth/what-is-teleconsultation) |
+| [Health check-ups](#bb-check-ups) | Catches health risks early | Every employer; required for some | [Health check-ups](https://www.plumhq.com/corporate-wellness/health-check-ups) |
+| [Mental health support](#bb-mental-health) | Gives access to therapists, psychiatrists, EAPs | Every employer serious about wellbeing | [Mental health](https://www.plumhq.com/corporate-wellness/mental-health) |
+| [Fitness and nutrition](#bb-fitness) | Builds healthier habits | Teams wanting low-cost, inclusive programs | [Fitness challenges](https://www.plumhq.com/corporate-wellness/preventive-care/workplace-fitness-challenges) |
+| [Chronic care](#bb-chronic) | Supports people with diabetes, hypertension and similar | Teams where check-ups show long-term conditions | [Chronic care programs](https://www.plumhq.com/corporate-wellness/preventive-care/chronic-disease-management-program) |
+| [Family cover](#bb-family) | Extends care to spouses, children and parents | Teams at every life stage | [Parents' cover](https://www.plumhq.com/corporate-wellness/parents-health-cover-for-employees) |
+
+You don't need all eight on day one. The section after this one shows where to start.
+
+### 1\. Group health insurance
+
+**What it is:** one policy that covers a defined group, usually your employees and often their families, for hospital stays, surgery, maternity and other treatment the policy lists.
+
+**Why offer it:** a single hospital stay can wipe out years of savings. Group cover protects people from that, and it usually comes on better terms than people could buy alone.
+
+**Check before you buy**
+
+-   **Sum insured:** how much cover per employee or family, and is there a [corporate buffer](https://www.plumhq.com/corporate-wellness/corporate-buffer) for big claims?
+-   **Room-rent limits:** a cap can cut the whole claim proportionately, not just the room charge
+-   **Waiting periods and pre-existing conditions:** group policies can often waive both from day one. Get it in writing
+-   **Maternity:** is it included, with what limit, and from when?
+-   **Family:** spouse, children, parents? Is there a co-pay on parents?
+-   **Mental illness:** the Mental Healthcare Act, 2017 requires insurers to cover it on the same basis as physical illness. Check how the policy handles it [Verify]
+-   **Network hospitals:** are good hospitals near where your people actually live?
+-   **Claims:** who handles them, how fast are they settled, and who picks up when a claim gets stuck at 2 a.m.?
+
+**Watch out for:** a cheap premium that comes from room-rent caps and parent co-pays. Employees only find out at the hospital billing desk.
+
+Go deeper: [How to choose group health insurance](https://www.plumhq.com/corporate-wellness/how-to-choose-group-health-insurance) · [Group health insurance cost](https://www.plumhq.com/corporate-wellness/group-health-insurance-cost) · [Cashless vs reimbursement](https://www.plumhq.com/corporate-wellness/cashless-vs-reimbursement-claims)
+
+[To do: IRDAI registration line and Plum's broker licence details go here before publishing]
+
+### 2\. OPD benefits
+
+**What it is:** cover for care that doesn't need a hospital admission (OPD stands for outpatient department), such as doctor visits, diagnostic tests and medicines.
+
+**Why offer it:** people see doctors far more often than they're admitted to hospital. OPD covers the bills that come up in an ordinary year.
+
+**Check before you buy**
+
+-   What exactly is covered: consultations, tests, medicines, dental, vision?
+-   What's the annual limit, and does it cover family members?
+-   Is it cashless, reimbursement, or both?
+-   Can people consult online and in person?
+-   How long does a reimbursement take to pay out?
+
+**Watch out for:** reimbursement-only plans that need paper bills. They look good in a proposal and get used very little.
+
+OPD isn't a standard product. It can be an insurance add-on, a wallet or a telehealth-led plan, and limits and exclusions vary widely. Always read the benefit schedule.
+
+Go deeper: [OPD cover in health insurance](https://www.plumhq.com/corporate-wellness/telehealth/opd-cover-in-health-insurance) · [Teleconsultation vs OPD insurance](https://www.plumhq.com/corporate-wellness/telehealth/teleconsultation-vs-opd-insurance)
+
+### 3\. Telehealth
+
+**What it is:** doctor consultations by phone, video or chat, from general physicians through to specialists.
+
+**Why offer it:** most health questions don't need a clinic visit. Telehealth gets people a doctor in minutes, wherever they are: at home, on the road, or in a town without the specialist they need.
+
+**Check before you buy**
+
+-   Which specialities, in which languages?
+-   Hours: is it really 24×7, and how long is the wait to reach a doctor?
+-   Are doctors registered medical practitioners working under India's [Telemedicine Practice Guidelines](https://covid19dashboard.mohfw.gov.in/pdf/Telemedicine.pdf) (25 March 2020)?
+-   Are e-prescriptions accepted by pharmacies and labs?
+-   Can family members use it?
+-   What happens when someone needs to be seen in person?
+
+**Watch out for:** a chatbot or a long triage form standing between the employee and a doctor.
+
+Telehealth is great for many needs, but it doesn't replace a physical exam or emergency care.
+
+Go deeper: [How to choose a teleconsultation provider](https://www.plumhq.com/corporate-wellness/telehealth/how-to-choose-a-teleconsultation-provider) · [Telehealth pricing](https://www.plumhq.com/corporate-wellness/telehealth/telehealth-pricing) · [Increase telehealth usage](https://www.plumhq.com/corporate-wellness/telehealth/increase-telehealth-usage)
+
+### 4\. Health check-ups
+
+**What it is:** regular screenings that show where someone's health stands, such as blood tests, blood pressure and diabetes checks, chosen by age and history.
+
+**Why offer it:** many common conditions have no symptoms early on. A check-up catches them while they're easier to manage. For some workers it's now a legal requirement (see [the law](#the-law)).
+
+**Check before you buy**
+
+-   Are packages different by age and sex, not one list for everyone?
+-   Are the tests clinically relevant, or padded to look bigger?
+-   Does a doctor explain the results?
+-   Is booking easy: home collection, nearby labs, camps on site?
+-   Are reports stored and shared securely?
+-   What happens after an abnormal result?
+
+**Watch out for:** the same package for a 24-year-old and a 54-year-old, and reports that arrive with nobody to explain them.
+
+A check-up is only the start. What happens after the report arrives matters just as much.
+
+Go deeper: [Tests by age](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-tests-by-age) · [Check-up follow-up](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-follow-up) · [40-plus rule checker](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker)
+
+### 5\. Mental health support
+
+**What it is:** confidential access to therapists, clinical psychologists, psychiatrists and counsellors, often through an employee assistance program (EAP).
+
+**Why offer it:** stress, anxiety, grief, relationship trouble and burnout are part of ordinary life. Easy, private access to a professional lowers the barrier to asking for help.
+
+**Check before you buy**
+
+-   Are the professionals qualified and licensed, and is psychiatry included?
+-   Can people pick a therapist in their own language?
+-   Online and in person? How long is the wait for a first session?
+-   How many sessions, and for family too?
+-   What's the crisis pathway when someone needs urgent help?
+-   **What does the employer see?** It should be aggregate numbers only, never names.
+
+**Watch out for:** "unlimited sessions" with a two-week wait, or reports that could identify individuals.
+
+A good sign is people coming back: a second session, then a third. That means they found someone who fits.
+
+Go deeper: [What is an EAP?](https://www.plumhq.com/corporate-wellness/mental-health/what-is-an-eap) · [EAP vs therapy platform](https://www.plumhq.com/corporate-wellness/mental-health/eap-vs-therapy-platform) · [How to choose an EAP provider](https://www.plumhq.com/corporate-wellness/mental-health/how-to-choose-an-eap-provider)
+
+### 6\. Fitness, nutrition and lifestyle
+
+**What it is:** programs that make healthy habits easier, such as gym access, classes, nutrition consults, walking challenges and coaching.
+
+**Why offer it:** they're low-cost, visible and help people look after themselves before anything goes wrong.
+
+**Check before you buy**
+
+-   Does it work for every fitness level, and for people with disabilities or health conditions?
+-   Can remote and field staff join?
+-   Are trainers and nutritionists qualified?
+-   Can people take part at times that suit shifts and caregiving?
+
+**Watch out for:** step-count leaderboards that reward the already-fit and quietly shame everyone else.
+
+Go deeper: [Workplace fitness challenges](https://www.plumhq.com/corporate-wellness/preventive-care/workplace-fitness-challenges) · [Nutrition at work](https://www.plumhq.com/corporate-wellness/preventive-care/nutrition-at-work)
+
+### 7\. Chronic care
+
+**What it is:** ongoing support for long-term conditions such as diabetes, hypertension and heart disease, including regular monitoring, doctor reviews, tests and lifestyle help.
+
+**Why offer it:** these conditions need steady attention, not one-off visits. A program puts the pieces in one place so people don't have to manage every appointment alone.
+
+**Check before you buy**
+
+-   Is it built around specific conditions?
+-   Is a doctor involved, not just an app?
+-   Are follow-ups and tests included?
+-   How is progress tracked, and who can see the data?
+
+**Watch out for:** app-only coaching with no doctor behind it.
+
+Go deeper: [Chronic disease management programs](https://www.plumhq.com/corporate-wellness/preventive-care/chronic-disease-management-program) · [Diabetes at work](https://www.plumhq.com/corporate-wellness/preventive-care/diabetes-at-work) · [Heart health at work](https://www.plumhq.com/corporate-wellness/preventive-care/heart-health-at-work)
+
+### 8\. Family cover
+
+**What it is:** extending insurance, consultations and check-ups to spouses, children and parents.
+
+**Why offer it:** an employee's health worries don't stop at their own. Often the biggest one is a parent or a child. In Plum's data, 37% of doctor consultations are for dependants ([The Standard of Employee Benefits 2026–27](https://www.plumhq.com/standard-of-employee-benefits)). [Verify]
+
+**Check before you buy**
+
+-   Who counts as family: spouse, children, parents, parents-in-law?
+-   Who pays for parents: employer, employee, or a split?
+-   Do family members get the same telehealth and check-up access?
+-   Are there age limits or exclusions?
+
+**Watch out for:** parents' cover with steep co-pays and low limits. It shows up on paper, but it helps little when it's needed.
+
+Go deeper: [Parents in group health insurance](https://www.plumhq.com/corporate-wellness/parents-in-group-health-insurance) · [Doctor on call for families](https://www.plumhq.com/corporate-wellness/telehealth/doctor-on-call-for-families) · [Health check-ups for parents](https://www.plumhq.com/corporate-wellness/health-check-ups/health-check-up-for-parents)
+
+## Where to start: the three-step ladder
+
+You don't launch all eight at once. Trying to do so is how programs end up expensive and unused. Climb in this order instead.
+
+| Step | What to put in place | Why first |
 | --- | --- | --- |
-| [Startups](https://www.plumhq.com/corporate-wellness/for-startups) | What is the least we must do, and the most we can afford? | Group health insurance, then TeleHealth |
-| [Small and mid-size businesses](https://www.plumhq.com/corporate-wellness/for-smes) | How do we match larger employers on a smaller budget? | Parents as a paid option, check-ups, TeleHealth |
-| [GCCs and MNCs](https://www.plumhq.com/corporate-wellness/for-gccs-and-mncs) | How do we meet global standards and Indian rules at once? | Benchmarked cover, mental health, the India Benefits Stack |
-| [Manufacturing and plants](https://www.plumhq.com/corporate-wellness/for-manufacturing) | Which health duties apply on the shop floor? | Part 1, the 40+ rule, on-site check-ups, ESIC |
-| [IT and tech companies](https://www.plumhq.com/corporate-wellness/for-tech-companies) | How do we support people at screens all day? | Mental health, ergonomics, eye care |
-| [Field and sales teams](https://www.plumhq.com/corporate-wellness/for-field-teams) | How do we reach people who are never in the office? | TeleHealth and home sample collection |
-| [Remote and hybrid teams](https://www.plumhq.com/corporate-wellness/for-remote-teams) | How do we offer the same care in every city? | TeleHealth, MindCare, lab networks |
+| **1\. Foundation** | Group health insurance that works at the hospital desk · statutory check-ups where they apply · ESI where it applies | It protects people from the biggest bills and keeps you compliant |
+| **2\. Everyday care** | Telehealth for employees and family · OPD · mental health support | This is where people need help most often |
+| **3\. When you're ready** | Chronic care · fitness and nutrition · flexible benefits and health wallets | It builds on the data and habits from steps 1 and 2 |
 
-**Part 12**
+Your size, industry and workforce change the order. That's what the next part covers, company by company.
 
-## Benchmarks and research
+## The legal side: what you must provide, and what you choose to
 
-Every number in this guide has a named source, and Plum's own data is published with its method.
+Most of what's in a corporate health program is voluntary. Some of it isn't. It's worth knowing exactly where the line is.
 
-| Report | What it covers | Status |
-| --- | --- | --- |
-| [The Standard of Employee Benefits 2026–27](https://www.plumhq.com/corporate-wellness/research/standard-of-employee-benefits) | Benefits benchmarks from 15,312 plans and 5.2 lakh claims | Published |
-| [Employee Health Report 2025](https://www.plumhq.com/corporate-wellness/research/employee-health-report) | What check-ups and consultations reveal about employee health | Published |
-| [Maternity in Corporate India](https://www.plumhq.com/corporate-wellness/maternity-in-corporate-india) | How Indian companies support new mothers | Published November 2026 |
-| [Mental health at work in India](https://www.plumhq.com/corporate-wellness/mental-health/mental-health-at-work-report) | Built with HR leaders on how companies support mental health | Coming 2027 |
-| [The Used Benefits Report](https://www.plumhq.com/corporate-wellness/research/used-benefits-report) | Which benefits employees actually use | Coming 2027 |
-| [Employee health statistics for India](https://www.plumhq.com/corporate-wellness/research/employee-health-statistics-india) | Every statistic HR needs, sourced and dated | Live with this guide |
+### Must provide (where it applies) vs choose to provide
 
-## Quick answers
+| You must provide this, where it applies | You choose to provide this |
+| --- | --- |
+| Free annual health check-ups for prescribed workers (OSH Code) | Group health insurance (for most private employers) |
+| ESI cover for eligible employees in covered establishments | OPD and telehealth |
+| Compensation for workplace injury and occupational disease | Mental health support and EAPs |
+| Maternity benefit | Fitness, nutrition and chronic care |
+| Occupational health measures in factories and hazardous work | Parents' cover and flexible benefits |
 
-### ### What is corporate wellness?
+[To do: Legal team to confirm each row]
 
-The health support an employer gives beyond salary (insurance, check-ups, doctor access, mental health and preventive care) and the habits that make people use it. A corporate wellness program is how a company puts that support together. See [Part 8](#programmes).
+### The Occupational Safety, Health and Working Conditions Code, 2020
 
-### ### What should a corporate wellness program in India include?
+In force from **21 November 2025**. Section 6 sets out employer duties, including:
 
-Five layers on a legal floor: group health insurance, annual check-ups, TeleHealth, mental health support and preventive care, on top of maternity and the other duties the labour codes set. Add lifestyle activities and flexible benefits once those layers are used. See [Part 8](#what-to-include).
+-   keeping the workplace free from hazards that could cause injury or occupational disease
+-   following the safety and health standards that apply
+-   giving **free annual health examinations or tests** to the workers, or classes of establishment, the government prescribes
 
-### ### How much does a corporate wellness program cost in India?
+That last duty doesn't mean every employee at every company gets the same check-up. The OSH (Central) Rules, notified on 8 May 2026, apply the free annual check-up to workers above 40 in dock work, mines and construction. State rules decide who else is covered ([PRS India](https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026)).
 
-It depends on who you cover, which layers you add, how check-ups are delivered and whether services are priced per employee or by usage; group health premiums also carry 18% GST. The [wellness budget planner](https://www.plumhq.com/corporate-wellness/tools/wellness-budget-planner) gives a first estimate. See [Part 8](#programme-cost).
+Go deeper: [The OSH Code explained](https://www.plumhq.com/corporate-wellness/osh-code-explained) · [Annual check-up under the labour code](https://www.plumhq.com/corporate-wellness/health-check-ups/annual-health-check-up-labour-code) · [40-plus rule checker](https://www.plumhq.com/corporate-wellness/tools/40-plus-rule-checker) · [Occupational health centre requirements](https://www.plumhq.com/corporate-wellness/occupational-health-centre-requirements)
 
-### ### Do corporate wellness programs deliver a return on investment?
+### The Code on Social Security, 2020
 
-The largest randomised trials found few measurable savings in the first year or two. Judge a program first by usage and follow-up, and expect savings on claims to come later. See [Part 8](#evidence).
+This code now brings several older laws under one roof ([PIB](https://pib.gov.in/FactsheetDetails.aspx?Id=150473)):
 
-### ### How do you get employees to use a wellness program?
+-   **ESI:** medical and cash benefits for eligible employees in covered establishments, currently those earning up to ₹21,000 a month, or ₹25,000 for persons with disabilities ([ESIC](https://esic.gov.in/coverage)). See [ESIC and employee health](https://www.plumhq.com/corporate-wellness/esic-and-employee-health).
+-   **Employee compensation:** employer liability for workplace injury and occupational disease.
+-   **Maternity benefit:** 26 weeks of paid leave, and crèche access in establishments with 50 or more employees. See [maternity benefits in India](https://www.plumhq.com/corporate-wellness/maternity-benefits-in-india).
 
-Tell people what they have and that it is private, remind them at the moments they need care, include their families, and name one owner who reviews usage every month. See [Part 8](#why-programmes-fail).
+### Two more laws that shape your health program
 
-### ### How do you choose a corporate wellness provider?
+-   **Mental Healthcare Act, 2017:** insurers must cover mental illness on the same basis as physical illness. See [the Mental Healthcare Act for employers](https://www.plumhq.com/corporate-wellness/mental-healthcare-act-for-employers).
+-   **Digital Personal Data Protection Act, 2023:** health data is personal data. You need clear consent and tight access, and providers shouldn't share identifiable health information with you. The DPDP Rules were notified on 14 November 2025, with compliance phased in over 18 months ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)). See [the DPDP Act and employee health data](https://www.plumhq.com/corporate-wellness/dpdp-act-employee-health-data).
 
-Ask every provider the same questions: who the doctors are, what happens after an abnormal result, what HR can see, who is covered and what usage similar clients see. See [Part 8](#choosing-a-provider).
+For statutory benefits beyond health, such as tax treatment, leave and provident fund, see [the India Benefits Stack](https://www.plumhq.com/india-benefits-stack).
 
-### ### Is an annual health check-up mandatory for employees in India?
+**A note for employers:** what applies to you depends on your type of establishment, employee categories, headcount, location, and central and state rules. Use this section as a starting point, not as legal advice or a compliance review.
 
-For workers above 40, the labour codes provide for a free annual check-up. The central rules apply it to dock work, mines and construction; state rules decide for other workplaces. See [Part 1](#the-law).
+Go deeper: [Employee health compliance checklist](https://www.plumhq.com/corporate-wellness/employee-health-compliance-checklist) · [Labour code implementation dates](https://www.plumhq.com/corporate-wellness/labour-code-implementation-dates)
 
-### ### Is group health insurance mandatory?
+## Next: How to build a corporate wellness program in India
 
-Not for most private employers; employees earning up to ₹21,000 a month are covered through ESIC. [To do: Legal to confirm] See [Part 1](#the-law).
+[To do: PRG-00 is part of this page and is still to be written] It will cover:
 
-### ### What does group health insurance usually leave out?
-
-Day-to-day outpatient care such as doctor visits, tests and medicines, unless OPD cover is added. See [Part 2](#group-health-insurance).
-
-### ### Is teleconsultation legal in India?
-
-Yes. Registered medical practitioners can consult and prescribe remotely under the Telemedicine Practice Guidelines of March 2020. See [Part 4](#telehealth).
-
-### ### What is an EAP?
-
-An employee assistance programme: a counselling service the employer pays for, usually a helpline plus a few short-term sessions. See [Part 5](#mental-health).
-
-### ### How long is maternity leave in India?
-
-Up to 26 weeks' paid leave, of which up to 8 weeks can come before delivery; 12 weeks for adopting and commissioning mothers. See [Part 7](#womens-health).
-
-### ### Can HR see employees' health data?
-
-HR should see only what it needs, such as how many people use a service. With Plum, HR sees usage, never consultation or therapy notes. See [Part 1](#the-law).
-
-### ### How much GST applies to group health insurance?
-
-18%. Individual health policies have been exempt since 22 September 2025. See [Part 2](#group-health-insurance).
-
-### ### What should a small company offer first?
-
-Group health insurance for employees and families, then TeleHealth and mental health support. See [Part 9](#benefits).
+-   What to offer at your size: startups, SMEs, GCCs and MNCs, plants and field teams
+-   What it costs, including GST, and how to set a budget
+-   How to choose a provider: the questions to ask
+-   Rolling it out so people actually use it
+-   Measuring what's working
 
 ## Sources
 
 -   [Ministry of Labour and Employment: implementation of the four labour codes (21 November 2025)](https://labour.gov.in/sites/default/files/pib2192463.pdf)
 -   [PRS India: OSH (Central) Rules, 2026](https://prsindia.org/billtrack/the-occupational-safety-health-and-working-conditions-central-rules-2026)
--   [Corporate Professionals: final OSH rules, key changes](https://www.corporateprofessionals.com/articles/final-osh-rules-key-changes-employers-should-note/)
 -   [PIB: Code on Social Security, 2020](https://pib.gov.in/FactsheetDetails.aspx?Id=150473)
 -   [ESIC: coverage](https://esic.gov.in/coverage)
--   [Department of Financial Services: GST on insurance](https://financialservices.gov.in/node/3332)
 -   [PIB: DPDP Rules, 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655)
 -   [Telemedicine Practice Guidelines, 2020](https://covid19dashboard.mohfw.gov.in/pdf/Telemedicine.pdf)
 -   [WHO: mental health at work](https://who.int/news-room/fact-sheets/detail/mental-health-at-work)
 -   [PIB: National Mental Health Survey findings](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188003)
 -   [Down To Earth: ICMR-INDIAB findings](https://www.downtoearth.org.in/news/health/india-s-diabetes-epidemic-just-got-more-grim-lancet-report-reveals-why-89946)
+-   WTW: India Benefits Landscape 2026 [To do: Add link]
 -   [Plum: the India Employee Benefits Stack](https://www.plumhq.com/india-benefits-stack)
 -   [Plum: The Standard of Employee Benefits 2026–27](https://www.plumhq.com/standard-of-employee-benefits)
 -   [Plum: Employee Health Report 2025](https://www.plumhq.com/employee-health-report-2025)
--   [Jones, Molitor and Reif: What do workplace wellness programs do? Evidence from the Illinois Workplace Wellness Study, Quarterly Journal of Economics, 2019](https://doi.org/10.1093/qje/qjz023)
--   [Song and Baicker: Effect of a workplace wellness program on employee health and economic outcomes, JAMA, 2019](https://doi.org/10.1001/jama.2019.3307)

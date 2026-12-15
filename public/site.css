@@ -537,3 +537,9 @@ html { scroll-padding-top: calc(var(--chrome-nav-h) + var(--strip-h) + 16px); }
 .chk.is-done { color: var(--fg-2); }
 .chk.is-done::before { background: var(--plum-red); box-shadow: inset 0 0 0 3px #fff; }
 .chk:focus-visible { outline: 2px solid var(--plum-red); outline-offset: 2px; }
+
+/* Main guide: "What this means for you", "Watch out for" and "Go deeper" lines */
+.article .sowhat { border-left: 3px solid var(--accent-purple); padding: .1em 0 .1em .9em; }
+.article .watch { background: var(--accent-coral-light); border-radius: var(--r-card); padding: .75em 1em; }
+.article .watch strong:first-child { color: var(--plum-red-deep); }
+.article .deeper { font-size: .92em; opacity: .9; }

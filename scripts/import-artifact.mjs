@@ -321,7 +321,7 @@ const home = {};
   home.h1 = hero.querySelector('h1').innerHTML.trim();
   home.h1Text = text(hero.querySelector('h1'));
   home.lede = hero.querySelector('.lede').innerHTML.trim();
-  home.meta = hero.querySelector('p.meta').innerHTML.trim();
+  home.meta = hero.querySelector('p.meta')?.innerHTML.trim() || '';
   home.stats = [...hero.querySelectorAll('.num')].map((n) => {
     const b = n.querySelector('b'), s = n.querySelector('span:not(.verify)');
     const value = text(b), label = text(s);
@@ -351,7 +351,7 @@ const home = {};
     if (b) b.outerHTML = `<span class="fact-k">${b.innerHTML}</span>`;
   });
   home.words = cleanText(article).split(/\s+/).filter(Boolean).length;
-  home.minutes = Number((home.meta.match(/(\d+)-minute read/) || [])[1]) || 45;
+  home.minutes = Number((home.meta.match(/(\d+)-minute read/) || [])[1]) || Math.max(1, Math.round(home.words / 220));
   home.description = clip(home.ownDescription.length >= 70 ? home.ownDescription : `${cleanText(hero.querySelector('.lede'))}`);
   home.parts = parts.map((p) => ({ ...p, hash: p.hash.replace(/^#/, '') }));
   write(OUT_PAGES, 'index.html', article.innerHTML.trim() + '\n');

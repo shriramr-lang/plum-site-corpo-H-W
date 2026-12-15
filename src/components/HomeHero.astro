@@ -41,7 +41,7 @@ const ARROW = `<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true
       <div class="ibs-hero-title"><h1 set:html={home.h1} /></div>
       <div class="ibs-hero-side">
         <p class="ibs-lede" set:html={render(home.lede)} />
-        <p class="hero-meta" set:html={render(home.meta)} />
+        {home.meta && <p class="hero-meta" set:html={render(home.meta)} />}
         <Search />
       </div>
     </div>
